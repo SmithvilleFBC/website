@@ -1,0 +1,35 @@
+---
+layout: layouts/base.njk
+title: Resources
+section: connect
+description: Free Bible study resources from First Baptist Church Smithville, including RightNow Media and Logos.
+---
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Resources</div>
+    <div class="rule"></div>
+    <h1>Grow in<br>God's Word</h1>
+    <p class="lead">Our church provides these Bible study tools <b>free for you and your family</b>. Sign up and dig in.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid-3" style="margin-top:0">
+      {% for r in resources %}
+      <div class="card card-tint card-top resource" id="{{ r.id }}">
+        {% if r.logo %}<img class="resource-logo" src="/assets/img/resources/{{ r.logo }}" alt="{{ r.name }} logo" width="56" height="56">{% endif %}
+        <div class="eyebrow" style="font-size:15px">{{ r.tagline }}</div>
+        <h2 style="font-size:30px;margin-top:6px">{{ r.name }}</h2>
+        <p>{{ r.description }}</p>
+        <div class="btn-row" style="margin-top:22px">
+          <a class="btn btn-blue" href="{{ r.url }}">{{ r.signupLabel }}</a>
+        </div>
+        {% if r.alsoText %}<p class="muted" style="margin-top:14px">{{ r.alsoText | safe }}</p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <p class="muted" style="margin-top:32px">Need help signing up? Call the church office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>. We're glad to walk you through it.</p>
+  </div>
+</section>

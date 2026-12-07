@@ -1,0 +1,22 @@
+[
+  {
+    "id": "rightnow",
+    "name": "RightNow Media",
+    "logo": "rightnow-media.png",
+    "tagline": "Video Bible studies for every age",
+    "description": "A streaming library of Bible studies, kids' shows, conferences and sermons from trusted pastors. Watch on your own, with your family, or with your small group.",
+    "signupLabel": "Sign up for RightNow Media",
+    "url": "https://app.rightnowmedia.org/en/user/SMITHVILLE",
+    "alsoText": "Or text <b>RightNow Smithville</b> to <b>41411</b>."
+  },
+  {
+    "id": "logos",
+    "name": "Logos",
+    "logo": "logos.svg",
+    "tagline": "Bible study tools on any device",
+    "description": "A Bible study app with commentaries, Bible dictionaries and reading plans. Use it on your phone, tablet or computer to dig deeper into Scripture.",
+    "signupLabel": "Claim your Logos access",
+    "url": "https://logos.com/church/sfbc-k9/BGDHCQ/claim",
+    "alsoText": ""
+  }
+]
