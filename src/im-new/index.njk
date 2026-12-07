@@ -1,0 +1,74 @@
+---
+layout: layouts/base.njk
+title: I'm New
+section: new
+description: Planning your first visit to First Baptist Church Smithville? Here's when, where, and what to expect.
+---
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Guests</div>
+    <div class="rule"></div>
+    <h1>We're so glad<br>you're here</h1>
+    <p class="lead">Let us know you're coming and <b>we'll meet you at the door</b>, walk you in, and help get your kids checked in.</p>
+    <div class="btn-row">
+      <a class="btn btn-green" href="{{ site.links.planVisit }}">Plan my visit</a>
+      <a class="btn btn-outline-light" href="{{ site.worship.directions }}">Get directions</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="h2">What to expect</h2>
+    <div class="grid grid-3" style="margin-top:30px">
+      <div class="card card-tint">
+        <div class="eyebrow" style="font-size:15px">When</div>
+        <h3 style="font-size:24px;margin-top:6px;text-transform:none">Sunday mornings</h3>
+        <p>Small groups at 9:00 AM across campus. Worship at 10:00 AM in the LEC.</p>
+        <p>Wednesday nights: FaithKids (meal at 5:30), FBC Students, Jesus &amp; Joe for adults, and ELL classes.</p>
+        <p class="muted">There's also an early service at 8:00 AM in the Chapel (no childcare).</p>
+      </div>
+      <div class="card card-tint">
+        <div class="eyebrow" style="font-size:15px">Where</div>
+        <h3 style="font-size:24px;margin-top:6px;text-transform:none">The LEC, {{ site.worship.address }}</h3>
+        <p>{{ site.worship.cityStateZip }}. Look for the covered entrance on Church St. Park in the main lot on Church St or behind the LEC. Accessible parking is on College St, right by the step-free kitchen door.</p>
+        <p style="margin-top:10px;font-weight:700;letter-spacing:.08em;font-size:16px"><a href="{{ site.worship.directions }}">GET DIRECTIONS →</a><br><a href="/campus-map/">SEE THE CAMPUS MAP →</a></p>
+      </div>
+      <div class="card card-tint">
+        <div class="eyebrow" style="font-size:15px">Kids</div>
+        <h3 style="font-size:24px;margin-top:6px;text-transform:none">FaithKids &amp; PreK</h3>
+        <p>Kids through 5th grade have their own time on Sundays and Wednesdays. Check in at the kids' station in the LEC foyer.</p>
+        <p><span class="placeholder">[How check-in works on a first visit.]</span></p>
+      </div>
+      <div class="card card-tint">
+        <div class="eyebrow" style="font-size:15px">Worship</div>
+        <h3 style="font-size:24px;margin-top:6px;text-transform:none">About <span class="placeholder">[XX]</span> minutes</h3>
+        <p><span class="placeholder">[Music style and what people usually wear.]</span> Come as you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Plan a visit</div>
+      <div class="rule"></div>
+      <h2 class="h2">We'll save you a seat</h2>
+      <p class="lead">Tell us which Sunday you're coming and whether you're bringing kids. Someone will meet you at the door and help with check-in.</p>
+      <div class="btn-row" style="margin-top:26px">
+        <a class="btn btn-green" href="{{ site.links.planVisit }}">Plan my visit</a>
+      </div>
+      <p style="margin-top:16px;font-size:16px">Been here already? <a href="{{ site.links.connectCard }}">Fill out a connect card</a></p>
+    </div>
+    <div class="callout">
+      <div class="eyebrow">Can't make it Sunday?</div>
+      <div class="big">Watch live at 10:00 AM</div>
+      <p style="margin-top:12px;color:var(--text-on-dark)">Or catch up on the latest message any time.</p>
+      <div class="btn-row" style="margin-top:20px">
+        <a class="btn btn-green" href="{{ site.links.watch }}">Watch online</a>
+      </div>
+    </div>
+  </div>
+</section>

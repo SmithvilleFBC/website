@@ -1,0 +1,55 @@
+# SmithvilleFBC website — how to update it
+
+This is the website for First Baptist Church Smithville (smithvillefbc.org). Church staff update it by asking Claude in plain words. Follow these rules for every change.
+
+## The approval rule
+
+- **Never push to `main`.** Make every change on a new branch named for it (for example `update-wednesday-times`) and open a pull request.
+- The pull request gets a preview link from the host. A church approver reviews it and merges. Merging is what puts it live.
+- In the pull request description, say in plain words what changed and why, and who asked for it. Include the preview link once the host posts it.
+- One request = one pull request. Don't bundle unrelated changes.
+
+## Where things live
+
+| To change… | Edit this file |
+|---|---|
+| Phone number, addresses, service times, the "current series", links (giving, forms, calendar, social) | `src/_data/site.json` |
+| Staff names, roles, photos | `src/_data/staff.json` (photos go in `src/assets/img/staff/`) |
+| Small groups (leaders, rooms, descriptions) and the "Updated" date | `src/_data/smallGroups.json` |
+| Wednesday night schedule | `src/_data/wednesday.json` |
+| Home page sections and wording | `src/index.njk` |
+| I'm New, Small Groups, About, Español pages | `src/<page>/index.njk` |
+| Campus map and LEC floor plan | `src/_includes/maps/` (drawn as SVG) and `src/campus-map/` |
+| Top strip, menu, footer, phone bar | `src/_includes/partials/` and `src/_includes/layouts/base.njk` |
+| Colors, fonts, spacing | `src/assets/css/site.css` (colors come from the Smithville FBC design system) |
+| Old Subsplash links that should still work | `src/_redirects` |
+
+Prefer editing the data files. A change like "Jesus & Joe now starts at 6:15" is one line in `wednesday.json`, and it updates the home page automatically.
+
+## Facts that must stay right
+
+- **Sunday worship is in the LEC, 201 W. Church St.** Every "Get directions" link goes there (`site.worship.directions`). The church office is 101 W. Church St. Never send guests to 101 for worship.
+- Sunday: Small Groups 9:00 AM, Worship 10:00 AM in the LEC. The 8:00 AM Chapel service is listed but not promoted to guests (no childcare, not streamed). Don't put it in the big green labels.
+- Live stream and sermons: Resi (`https://sites.resi.io/smithvillefbc`). Giving, forms and registrations: Planning Center / Church Center.
+- Bible quotes use the CSB translation. Check any quoted verse word for word before publishing.
+
+## Voice and design
+
+- Follow the Smithville FBC design system (blue `#0f76b5`, green `#8dc63f`, ink `#0a3557`, Blue Highway type). Use the existing CSS classes; don't add new colors.
+- Write warmly and plainly, the way the church talks: "We'd love to get you connected." "We'll meet you at the door." Short sentences. No jargon.
+- Spanish text: mark it with `lang="es"`, use the polite "usted" form, and note in the pull request that a Spanish speaker (Rich and Perla Rico or the Spanish ministry) should read it.
+- Every image needs real alt text. Text must stay readable (contrast 4.5:1).
+
+## Placeholders
+
+Anything in `[square brackets]` or a link starting with `#TODO` is still missing real content. Don't invent facts to fill them. If a request supplies the missing fact, replace the placeholder.
+
+## Checking a change
+
+```
+npm install
+npm run build      # builds the site into _site/
+npm start          # local preview at http://localhost:8080
+```
+
+Before opening the pull request: build with no errors, and look at the changed page at phone width (about 390px) and desktop width.

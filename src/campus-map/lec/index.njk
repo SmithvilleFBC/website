@@ -1,0 +1,45 @@
+---
+layout: layouts/base.njk
+title: The LEC
+section: new
+description: Floor plan of the LEC at 201 W. Church St., where Sunday worship, kids' check-in and the nursery are.
+---
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <a href="/campus-map/" style="color:var(--text-on-dark);font-weight:700;font-size:16px;letter-spacing:.08em">← CAMPUS MAP</a>
+    <div class="eyebrow" style="margin-top:22px">Building 1</div>
+    <div class="rule"></div>
+    <h1>The LEC</h1>
+    <p class="lead"><b>{{ site.worship.address }}</b> Sunday worship, kids' check-in and the nursery. Every door is step-free. Closest to accessible parking: the kitchen door on the east side.</p>
+    <div class="btn-row"><a class="btn btn-green" href="{{ site.worship.directions }}">Get directions</a></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:56px">
+  <div class="wrap map-layout">
+    <div class="map-box">
+      <div class="map-scroll">{% include "maps/lec-plan.njk" %}</div>
+      <p class="swipe-hint">Swipe to see the whole floor plan →</p>
+      <div class="legend">
+        <span><span class="sw-dot" style="background:#8dc63f;border:3px solid #0a3557"></span>Step-free door to outside</span>
+        <span><span style="width:26px;height:8px;border-radius:3px;background:#8dc63f;display:inline-block"></span>Main doors</span>
+        <span><span class="sw-dot" style="background:#fff;border:3px dashed #8dc63f"></span>Future connection (Easter 2027)</span>
+        <span>North is at the top</span>
+      </div>
+    </div>
+    <div class="map-side">
+      <div class="eyebrow" style="font-size:15px">Find your way</div>
+      <div class="rows" style="margin-top:6px">
+        <div><h3>Foyer</h3><p>Come in the main doors on Church St. Kids' check-in, the men's and women's restrooms, and two sets of doors into worship with the Legacy wall between them.</p></div>
+        <div><h3>Worship</h3><p>Straight ahead through either set of doors. Sundays at 10:00. FaithKids meets here on Wednesdays.</p></div>
+        <div><h3>Cry Room</h3><p>Inside worship, on the right-hand wall near the back. It has a window so you can still follow along.</p></div>
+        <div><h3>Stage Room</h3><p>Double doors just past the stage on the right. Women's Group meets here Sundays at 9:00.</p></div>
+        <div><h3>Toddler Zone</h3><p>Glass door on the left-hand wall of worship. Runners (2–3 years), the Walkers nursery, a family restroom and its own check-in station.</p></div>
+        <div><h3>Kitchen door</h3><p>Step-free side door right by the accessible parking on College St. Its hallway leads past the kitchen into worship.</p></div>
+        <div><h3>Exits</h3><p>Two doors on the south wall and one in the Walkers room lead out to the Harvester lot.</p></div>
+      </div>
+      <a class="btn btn-blue" style="margin-top:22px" href="/campus-map/">Back to campus map</a>
+    </div>
+  </div>
+</section>

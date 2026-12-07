@@ -1,0 +1,35 @@
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="/" style="flex-grow:0"><img src="/assets/img/logo-96.png" alt="" width="44" height="44"><span class="wordmark">SMITHVILLE<span>FBC</span></span></a>
+      <p style="margin-top:16px"><b style="color:#fff">{% if lang == 'es' %}Adoración los domingos{% else %}Sunday worship{% endif %}</b><br>The LEC, {{ site.worship.address }}<br>{{ site.worship.cityStateZip }}<br><a class="green" href="{{ site.worship.directions }}">{% if lang == 'es' %}Cómo llegar →{% else %}Get directions →{% endif %}</a></p>
+      <p style="margin-top:14px"><b style="color:#fff">{% if lang == 'es' %}Oficina{% else %}Church office{% endif %}</b><br>{{ site.office.address }} · <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
+    </div>
+    <div>
+      <h2>{% if lang == 'es' %}Domingos{% else %}Sundays{% endif %}</h2>
+      <p>Early Worship 8:00 AM in the Chapel<br>Small Groups 9:00 AM<br>Worship 10:00 AM in the LEC</p>
+      <h2 style="margin-top:18px">{% if lang == 'es' %}Miércoles{% else %}Wednesdays{% endif %}</h2>
+      <p>FaithKids, Students, Jesus &amp; Joe<br>and ELL classes from 5:30 PM</p>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="/im-new/">I'm New</a></li>
+        <li><a href="/campus-map/">Campus Map</a></li>
+        <li><a href="/small-groups/">Small Groups</a></li>
+        <li><a href="/about/#leadership">Staff</a></li>
+        <li><a href="/espanol/" lang="es">Español</a></li>
+        <li><a href="{{ site.links.calendar }}">Calendar</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Follow @smithvillefbc</h2>
+      <ul>
+        <li><a href="{{ site.links.facebook }}">Facebook</a></li>
+        <li><a href="{{ site.links.instagram }}">Instagram</a></li>
+        <li><a href="{{ site.links.watch }}">Sermons on Resi</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">© {{ "now" | year }} First Baptist Church Smithville</div>
+</footer>

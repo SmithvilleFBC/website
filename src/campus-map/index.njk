@@ -1,0 +1,47 @@
+---
+layout: layouts/base.njk
+title: Campus Map
+section: new
+description: Find your way around the SmithvilleFBC campus in downtown Smithville. Sunday worship is in the LEC, 201 W. Church St.
+---
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Campus map</div>
+    <div class="rule"></div>
+    <h1>Find your way around</h1>
+    <p class="lead">We're a downtown church spread across a few buildings. Sunday worship is in <b>the LEC, {{ site.worship.address }}</b> If you get turned around, just ask anyone. We'll walk you there.</p>
+    <div class="btn-row"><a class="btn btn-green" href="{{ site.worship.directions }}">Directions to Sunday worship</a></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:56px">
+  <div class="wrap map-layout">
+    <div class="map-box">
+      <p style="margin-bottom:14px;font-size:17px;font-weight:700;color:var(--blue)">Tap the LEC to see inside. More floor plans coming soon.</p>
+      <div class="map-scroll">{% include "maps/campus-map.njk" %}</div>
+      <p class="swipe-hint">Swipe to see the whole map →</p>
+      <div class="legend">
+        <span><span class="sw-dot" style="background:#8dc63f;border:3px solid #0a3557"></span>Step-free entrance</span>
+        <span><span class="sw-dot" style="background:#fff;border:3px solid #0a3557"></span>Step-free door, steep ramp inside</span>
+        <span><span class="sw-dot" style="background:#0f76b5;border:3px solid #fff;box-shadow:0 0 0 1px #0f76b5"></span>Other entrance</span>
+        <span><span style="width:22px;height:16px;border-radius:4px;border:2px solid #8dc63f;background:#e8f3d8;display:inline-block"></span>P · Church parking</span>
+        <span><span style="width:22px;height:16px;border-radius:4px;border:2px dashed #9fb3c4;background:#f1f3f5;display:inline-block"></span>B · First Bank lot, Sundays &amp; after hours</span>
+      </div>
+    </div>
+    <div class="map-side">
+      <div class="eyebrow" style="font-size:15px">What's where</div>
+      <div class="rows" style="margin-top:6px">
+        <div class="numbered"><span class="num">1</span><div><h3>The LEC</h3><p>201 W. Church St. Sunday 10:00 worship · Kids' check-in · Nursery · Women's Group (Stage Room) · FaithKids on Wednesdays</p><p style="font-weight:700;color:var(--blue);font-size:16px">Front doors on Church St; step-free kitchen door by the accessible parking · <a href="/campus-map/lec/">See inside →</a></p></div></div>
+        <div class="numbered"><span class="num">2</span><div><h3>Main Building</h3><p>Kids' small groups upstairs (Pre-K, K–2, 3rd–5th) · Café · Explorer · Estudio Bíblico · Sowers</p><p style="font-weight:700;color:var(--blue);font-size:16px">Corner door off the main lot, check-in up the stairs</p></div></div>
+        <div class="numbered"><span class="num">3</span><div><h3>Chapel</h3><p>8:00 early worship · Jesus &amp; Joe on Wednesdays</p><p style="font-weight:700;color:var(--blue);font-size:16px">Door on Church St</p></div></div>
+        <div class="numbered"><span class="num">4</span><div><h3>Activities Building</h3><p>Boomers · Open Door · ELL classes on Wednesdays</p><p style="font-weight:700;color:var(--blue);font-size:16px">East end, off the main lot. The ramp inside is steep, so bring a helper if you use a wheelchair.</p></div></div>
+        <div class="numbered"><span class="num">5</span><div><h3>The Harvester</h3><p>FBC Students · Journey · Mustard Seed · College &amp; Careers · High school groups</p><p style="font-weight:700;color:var(--blue);font-size:16px">North doors, facing its lot on Walnut St</p></div></div>
+        <div class="numbered"><span class="num">6</span><div><h3>Basement</h3><p>Old Youth Room (Middle School Boys)</p><p style="font-weight:700;color:var(--blue);font-size:16px">Covered door at the southwest corner of the Main Building</p></div></div>
+        <div class="numbered"><span class="num">7</span><div><h3>Sullivan Walter Homes Office</h3><p>Men's Group</p><p style="font-weight:700;color:var(--blue);font-size:16px">Just south of the basement door</p></div></div>
+        <div class="numbered"><span class="num">8</span><div><h3>State Farm Office</h3><p>Middle School Girls</p><p style="font-weight:700;color:var(--blue);font-size:16px">Southeast corner of College &amp; Walnut</p></div></div>
+      </div>
+      <div class="card card-tint" style="margin-top:22px;font-size:17px"><b>Accessible parking</b> is along the east side of the LEC on College St, right by its step-free kitchen door.</div>
+    </div>
+  </div>
+</section>

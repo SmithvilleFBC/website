@@ -1,0 +1,15 @@
+# Old Subsplash links -> new pages (works on Netlify and Cloudflare Pages)
+/imnew              /im-new/                 301
+/im-new             /im-new/                 301
+/smallgroups        /small-groups/           301
+/small-groups       /small-groups/           301
+/missionandvalues   /about/#mission          301
+/whatwebelieve      /about/#beliefs          301
+/staff              /about/#leadership       301
+/legacy             /about/#story            301
+/about              /about/                  301
+/espanol            /espanol/                301
+/campusmap          /campus-map/             301
+/campus-map         /campus-map/             301
+/watch              https://sites.resi.io/smithvillefbc   302
+/sermons            https://sites.resi.io/smithvillefbc   302

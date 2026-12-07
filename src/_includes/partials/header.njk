@@ -1,0 +1,26 @@
+<div class="topbar">
+  <div class="wrap">
+    <span class="hide-sm"><b>SUNDAYS</b> · Early Worship 8:00 AM in the Chapel · Small Groups 9:00 AM · Worship 10:00 AM in the LEC</span>
+    <span><b>WORSHIP:</b> The LEC, {{ site.worship.address }} · <a href="{{ site.worship.directions }}">Get directions</a> · <a class="es" href="/espanol/" lang="es">Español</a></span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SmithvilleFBC home">
+      <img src="/assets/img/logo-96.png" alt="" width="50" height="50">
+      <span class="wordmark">SMITHVILLE<span>FBC</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a3557" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/im-new/" {% if section == 'new' %}aria-current="page"{% endif %}>I'm New</a>
+      <a href="/about/" {% if section == 'about' %}aria-current="page"{% endif %}>About</a>
+      <a href="/small-groups/" {% if section == 'connect' %}aria-current="page"{% endif %}>Get Connected</a>
+      <a href="{{ site.links.watch }}">Sermons</a>
+      <a href="{{ site.links.calendar }}">Events</a>
+      <a href="{{ site.links.give }}">Give</a>
+    </nav>
+    <a class="live-btn" href="{{ site.links.watch }}"><span class="live-dot"></span>WATCH LIVE</a>
+  </div>
+</header>

@@ -1,0 +1,6 @@
+[
+  { "name": "FaithKids", "where": "The LEC", "who": "Kids through 5th grade", "times": [["5:30", "Meal"], ["6:00", "Program"], ["7:25", "Parent check-out"]] },
+  { "name": "FBC Students", "where": "The Harvester", "who": "6th–12th grade", "times": [["6:00", "Meal"], ["6:30", "Student-led worship"]] },
+  { "name": "Jesus & Joe", "where": "The Chapel", "who": "Adult Bible study. We make the coffee.", "times": [["6:00", "About an hour"]] },
+  { "name": "ELL Classes", "where": "Activities Building", "who": "English Language Learners. Friendly people who want to help you learn English.", "times": [["6:00", "Class"]], "es": "¿Quiere aprender inglés? Clases los miércoles a las 6:00 p. m." }
+]

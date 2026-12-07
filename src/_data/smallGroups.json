@@ -1,0 +1,29 @@
+{
+  "updated": "November 2026",
+  "sections": [
+    { "id": "kids", "label": "Kids", "groups": [
+      { "name": "Walkers & Runners", "who": "Nursery. Walkers and Runners combine for this hour.", "leader": "Our volunteers", "where": "Walkers Room, LEC" },
+      { "name": "Pre-K", "who": "Preschoolers", "leader": "Sherri Lind", "where": "Large Preschool Room, upstairs in the Main Building" },
+      { "name": "K–2nd Grade", "who": "Kindergarten through 2nd grade", "leader": "Michelle Burklow", "where": "Children's Church Room, upstairs in the Main Building" },
+      { "name": "3rd–5th Grade", "who": "3rd through 5th grade", "leader": "Rita Bell", "where": "Room between Pre-K and K–2, upstairs in the Main Building" }
+    ]},
+    { "id": "students", "label": "Students", "groups": [
+      { "name": "Middle School Girls", "who": "Middle school girls", "leader": "Bethany Rigsby & Teresa Adams", "where": "State Farm Office" },
+      { "name": "Middle School Boys", "who": "Middle school boys", "leader": "Jacob Stegall", "where": "Old Youth Room" },
+      { "name": "High School Girls", "who": "High school girls", "leader": "Madison Vaden", "where": "Stage Room, The Harvester" },
+      { "name": "High School Boys", "who": "High school boys", "leader": "Blane Elkins", "where": "Loft, The Harvester" },
+      { "name": "College & Careers", "who": "Anyone college-aged. High school seniors are welcome too.", "leader": "Kevin Rigsby", "where": "Center Classroom, The Harvester" }
+    ]},
+    { "id": "adults", "label": "Adults", "groups": [
+      { "name": "Men's Group", "who": "For men", "leader": "Bill Mielke", "where": "Sullivan Walter Homes Office" },
+      { "name": "Women's Group", "who": "For women", "leader": "Cassie Brown", "where": "Stage Room, LEC" },
+      { "name": "Journey", "who": "Anyone ready to take the next step in their faith and get plugged into a ministry at the church", "leader": "Jordan Atnip & Ryan Vaden", "where": "The Harvester" },
+      { "name": "Explorer", "who": "Anyone looking to dive deeper into their faith and grow closer to God", "leader": "Pastor Chad", "where": "Café, Main Building" },
+      { "name": "Estudio Bíblico", "who": "Our Spanish-speaking group, for anyone who speaks Spanish", "leader": "Rich & Perla Rico", "where": "Main Building", "lang": "es" },
+      { "name": "Sowers", "who": "Mostly working-age adults, many with teenage kids", "leader": "Brad Brown & Tim Tobitt", "where": "Main Building" },
+      { "name": "Mustard Seed", "who": "Mostly adults with grown children, some nearing retirement", "leader": "John Quintero & Bill Conger", "where": "The Harvester" },
+      { "name": "Boomers", "who": "Mostly adults who are recently retired or close to it", "leader": "Tom Groom", "where": "Activities Building" },
+      { "name": "Open Door", "who": "Mostly adults who are well retired", "leader": "Jay Conner", "where": "Activities Building" }
+    ]}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "First Baptist Church Smithville",
+  "shortName": "SmithvilleFBC",
+  "url": "https://smithvillefbc.org",
+  "phone": "(615) 597-4275",
+  "phoneLink": "tel:+16155974275",
+  "worship": {
+    "building": "the LEC",
+    "address": "201 W. Church St.",
+    "cityStateZip": "Smithville, TN 37166",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=201+W.+Church+St.,+Smithville,+TN+37166"
+  },
+  "office": {
+    "address": "101 W. Church St.",
+    "cityStateZip": "Smithville, TN 37166"
+  },
+  "sunday": [
+    { "time": "8:00 AM", "what": "Early Worship", "where": "the Chapel", "note": "no childcare", "guestFacing": false },
+    { "time": "9:00 AM", "what": "Small Groups", "where": "across campus", "guestFacing": true },
+    { "time": "10:00 AM", "what": "Worship", "where": "the LEC", "guestFacing": true }
+  ],
+  "links": {
+    "watch": "https://sites.resi.io/smithvillefbc",
+    "give": "#TODO-church-center-giving",
+    "connectCard": "#TODO-church-center-connect-card",
+    "prayer": "#TODO-church-center-prayer",
+    "planVisit": "#TODO-church-center-plan-a-visit",
+    "calendar": "#TODO-church-center-calendar",
+    "cafe": "http://fbc-cafe.square.site/",
+    "facebook": "#TODO-facebook",
+    "instagram": "#TODO-instagram",
+    "bfm": "https://bfm.sbc.net/bfm2000/"
+  },
+  "currentSeries": {
+    "name": "Teleios",
+    "blurb": "[One or two sentences on what the series is about.]",
+    "recent": ["When In Romans", "Back to Basics", "Pursuing the King"]
+  }
+}

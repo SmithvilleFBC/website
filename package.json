@@ -1,0 +1,13 @@
+{
+  "name": "smithvillefbc-website",
+  "private": true,
+  "description": "Website for First Baptist Church Smithville (smithvillefbc.org)",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  },
+  "type": "module"
+}

@@ -1,0 +1,104 @@
+---
+layout: layouts/base.njk
+title: About
+section: about
+description: Our mission, what we believe, our staff and our story.
+---
+<section class="hero on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">About us</div>
+    <div class="rule"></div>
+    <h1>Love God.<br>Love others.</h1>
+    <p class="lead">We're a Baptist church in downtown Smithville. No church is perfect, but we serve a perfect God, and <b>we'd love for you to know him</b>.</p>
+    <div class="btn-row" style="font-weight:700;letter-spacing:.1em;gap:12px 26px">
+      <a href="#mission" style="color:#fff">OUR MISSION</a><a href="#beliefs" style="color:#fff">WHAT WE BELIEVE</a><a href="#leadership" style="color:#fff">LEADERSHIP</a><a href="#story" style="color:#fff">OUR STORY</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="mission">
+  <div class="wrap split" style="align-items:flex-start">
+    <div>
+      <div class="eyebrow">Our mission</div>
+      <div class="rule"></div>
+      <h2 class="h2">Love God, love others</h2>
+      <p class="lead">Our mission comes straight from the two commandments Jesus called the greatest: love the Lord your God with all your heart, and love your neighbor as yourself (Matthew 22:37–39).</p>
+      <p class="lead">Loving God starts with a real relationship with Jesus, not just knowing about him. Loving others means telling people what Jesus did on the cross, and serving them the way he served us.</p>
+    </div>
+    <div class="callout">
+      <div class="eyebrow">Why we're here</div>
+      <div class="big">We don't want to fill a room. We want to fill heaven.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="eyebrow">Our values</div>
+    <div class="rule"></div>
+    <h2 class="h2">Live. Grow. Go.</h2>
+    <p class="lead">Every believer gets to be part of this: being a disciple of Jesus, and helping others become disciples too.</p>
+    <div class="grid grid-3">
+      <div class="card card-top"><h3 style="font-size:44px">Live</h3><p><span class="placeholder">[One sentence on what “Live” means at Smithville FBC.]</span></p></div>
+      <div class="card card-top"><h3 style="font-size:44px">Grow</h3><p><span class="placeholder">[One sentence on what “Grow” means.]</span></p></div>
+      <div class="card card-top"><h3 style="font-size:44px">Go</h3><p><span class="placeholder">[One sentence on what “Go” means.]</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="beliefs">
+  <div class="wrap split" style="align-items:flex-start">
+    <div style="flex:1 1 340px">
+      <div class="eyebrow">What we believe</div>
+      <div class="rule"></div>
+      <h2 class="h2">What we believe</h2>
+      <p class="lead">We hold to the <b>Baptist Faith &amp; Message 2000</b>. Here's the heart of it in plain words.</p>
+      <a class="btn btn-blue" style="margin-top:24px" href="{{ site.links.bfm }}">Read the full statement</a>
+    </div>
+    <div class="rows" style="flex:2 1 560px">
+      <div><h3>The Bible</h3><p>God's Word is true and trustworthy, without error. It's our final authority for what we believe and how we live, and it points to Jesus.</p></div>
+      <div><h3>God</h3><p>There is one living God, the Creator and ruler of everything, who exists as Father, Son and Holy Spirit.</p></div>
+      <div><h3>Jesus</h3><p>Jesus is fully God and fully man. He lived without sin, died on the cross in our place, rose bodily from the grave, and is coming back.</p></div>
+      <div><h3>Salvation</h3><p>Everyone has sinned, and only God's grace can make us right with him. Salvation is offered freely to all who turn from sin and trust Jesus as Lord and Savior.</p></div>
+      <div><h3>The church</h3><p>A local church is a family of baptized believers, led by Christ, who worship together, practice baptism and the Lord's Supper, and carry the gospel to the world.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="leadership">
+  <div class="wrap">
+    <div class="eyebrow">Leadership</div>
+    <div class="rule"></div>
+    <h2 class="h2">Meet our staff</h2>
+    <div class="staff">
+      {% for p in staff %}
+      <div><div class="photo">{% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}">{% else %}[Photo]{% endif %}</div><div class="name">{{ p.name }}</div><div class="role">{{ p.role }}</div></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Our story</div>
+      <div class="rule"></div>
+      <h2 class="h2">Our legacy</h2>
+      <p class="lead"><span class="placeholder">[A short history: when the church began, key moments, and what “Legacy” means for Smithville FBC today.]</span></p>
+      <div class="card" style="margin-top:28px;border:3px dashed var(--green);background:#f3f9ea">
+        <div class="eyebrow" style="font-size:15px">What's next</div>
+        <h3 style="font-size:28px;margin-top:6px">New Kids Building · Easter 2027</h3>
+        <p>A new home for our kids, connected to the LEC. <a href="/campus-map/" style="font-weight:700">See it on the campus map →</a></p>
+      </div>
+    </div>
+    <div class="art art-sm" style="aspect-ratio:4/3">[Historic photo of the church]</div>
+  </div>
+</section>
+
+<section class="band-green cta-band">
+  <div class="wrap">
+    <div><div class="eyebrow">Come see for yourself</div><div class="big">Sundays at the LEC · 10:00</div></div>
+    <a class="btn btn-ink" href="/im-new/">Plan a visit</a>
+  </div>
+</section>
