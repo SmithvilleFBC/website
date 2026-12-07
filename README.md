@@ -34,4 +34,13 @@ The rules Claude follows are in [CLAUDE.md](CLAUDE.md).
 
 ## Technical notes
 
-Built with [Eleventy](https://www.11ty.dev/). `npm run build` outputs the site to `_site/`. Hosting settings: build command `npm run build`, output folder `_site`.
+Built with [Eleventy](https://www.11ty.dev/). `npm run build` outputs the site to `_site/`.
+
+Hosted on Cloudflare Workers, connected to this repository. Settings in the Cloudflare dashboard:
+
+- Production branch: `main`
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+- Builds for non-production branches: on (this is what posts a preview link on each pull request)
+
+The rest of the hosting settings are in `wrangler.jsonc`.

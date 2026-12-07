@@ -1,0 +1,11 @@
+// Cloudflare hosting settings. Cloudflare runs `npm run build`, then serves
+// the finished site from _site/. Old Subsplash links are handled by
+// src/_redirects, and missing pages show src/404.njk.
+{
+  "name": "smithvillefbc",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page"
+  }
+}
