@@ -19,6 +19,7 @@ description: Free Bible study resources from First Baptist Church Smithville, in
     <div class="grid grid-3" style="margin-top:0">
       {% for r in resources %}
       <div class="card card-tint card-top resource" id="{{ r.id }}">
+        {% if r.logo %}<img class="resource-logo" src="/assets/img/resources/{{ r.logo }}" alt="{{ r.name }}">{% endif %}
         <div class="eyebrow" style="font-size:15px">{{ r.tagline }}</div>
         <h2 style="font-size:30px;margin-top:6px">{{ r.name }}</h2>
         <p>{{ r.description }}</p>
