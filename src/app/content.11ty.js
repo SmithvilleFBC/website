@@ -1,0 +1,95 @@
+// The SmithvilleFBC app reads this file (smithvillefbc.org/app/content.json)
+// every time it opens. It is built from the same data files as the website,
+// so a change to site.json, wednesday.json or events.json updates both.
+// Placeholders ([brackets] or #TODO links) are left out so the app never
+// shows them.
+
+const real = (v) => typeof v === "string" && v.trim() && !v.includes("[") && !v.startsWith("#TODO");
+const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
+const shortTime = (t) => t.replace(/:00 (AM|PM)$/, ":00").replace(/ (AM|PM)$/, "");
+
+export const data = {
+  permalink: "/app/content.json",
+  eleventyExcludeFromCollections: true,
+};
+
+export function render({ site, wednesday, events }) {
+  const sunday = site.sunday || [];
+  const worship = sunday.find((s) => /worship/i.test(s.what) && s.guestFacing) || sunday[sunday.length - 1];
+  const others = sunday.filter((s) => s !== worship).sort((a, b) => Number(b.guestFacing) - Number(a.guestFacing)).map((s) => `${s.what} ${shortTime(s.time)}${s.guestFacing ? "" : ` in ${s.where.replace(/^the /, "the ")}`}`);
+  const firstWed = wednesday.map((w) => w.times[0][0]).sort()[0];
+  const watch = site.links.watch;
+  const page = (path) => `${site.url}${path}`;
+
+  const content = {
+    updated: new Date().toISOString().slice(0, 10),
+    sunday: {
+      headline: `Worship at ${shortTime(worship.time)}`,
+      place: site.worship.building.replace(/^the /, "The "),
+      address: site.worship.address,
+      note: others.join(" · "),
+    },
+    links: clean({
+      watch,
+      give: site.links.give,
+      giveManage: real(site.links.give) ? `${site.links.give.replace(/\/$/, "")}/profile` : undefined,
+      directions: site.worship.directions,
+      podcastApple: real(site.links.podcastApple) ? site.links.podcastApple : undefined,
+      podcastSpotify: real(site.links.podcastSpotify) ? site.links.podcastSpotify : undefined,
+    }),
+    currentSeries: clean({
+      title: site.currentSeries.name,
+      blurb: real(site.currentSeries.blurb) ? site.currentSeries.blurb : undefined,
+      url: watch,
+    }),
+    moreSeries: (site.currentSeries.recent || []).map((title) => ({ title, url: watch })),
+    episodes: [],
+    events: (events || []).map(clean),
+    weekly: [
+      {
+        day: "WED",
+        time: firstWed,
+        title: "Wednesday Nights",
+        detail: wednesday.map((w) => w.name.replace(/ Classes$/, "").replace(/^FBC /, "")).join(" · "),
+      },
+      {
+        day: "SUN",
+        time: shortTime(worship.time),
+        title: "Sunday Worship",
+        detail: [site.worship.building.replace(/^the /, "The "), ...sunday.filter((s) => s.guestFacing && s !== worship).map((s) => `${s.what} at ${shortTime(s.time)}`)].join(" · "),
+      },
+    ],
+    more: [
+      {
+        section: "GET CONNECTED",
+        items: [
+          { title: "Plan a visit", detail: "We'll meet you at the door", url: site.links.planVisit, icon: "visit" },
+          { title: "Small groups", detail: "Sundays at 9:00", url: page("/small-groups/"), icon: "groups" },
+          { title: "Prayer request", url: site.links.prayer, icon: "prayer" },
+          { title: "Connect card", url: site.links.connectCard, icon: "card" },
+        ].filter((i) => real(i.url)),
+      },
+      {
+        section: "FIND YOUR WAY",
+        items: [
+          { title: "I'm new", detail: "What to expect on Sunday", url: page("/im-new/"), icon: "info" },
+          { title: "Campus map", detail: "Tap a building to see inside", url: page("/campus-map/"), icon: "map" },
+          { title: "Español", url: page("/espanol/"), icon: "globe" },
+        ],
+      },
+      {
+        section: "ABOUT",
+        items: [
+          { title: "About us", detail: "Mission, beliefs, staff", url: page("/about/"), icon: "info" },
+          { title: "Resources", detail: "RightNow Media, Logos and more", url: page("/resources/"), icon: "play" },
+          { title: "Contact", detail: site.phone, url: site.phoneLink, icon: "phone" },
+        ],
+      },
+    ],
+    giving: {
+      inPerson: `During worship at ${site.worship.building.replace(/^the /, "the ")}`,
+      byMail: `${site.name}, ${site.office.address}, ${site.office.cityStateZip}`,
+    },
+  };
+  return JSON.stringify(content, null, 2);
+}
