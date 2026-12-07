@@ -32,6 +32,22 @@
       b.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   })();
+  // Dropdowns in the menu (Get Connected)
+  (function () {
+    var groups = document.querySelectorAll('.nav-group');
+    function close(g) { g.classList.remove('open'); g.querySelector('.nav-parent').setAttribute('aria-expanded', 'false'); }
+    groups.forEach(function (g) {
+      var btn = g.querySelector('.nav-parent');
+      btn.addEventListener('click', function () {
+        var open = g.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      g.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(g); btn.focus(); } });
+    });
+    document.addEventListener('click', function (e) {
+      groups.forEach(function (g) { if (!g.contains(e.target)) close(g); });
+    });
+  })();
 </script>
 {% block scripts %}{% endblock %}
 </body>

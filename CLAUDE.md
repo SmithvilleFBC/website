@@ -17,8 +17,9 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Staff names, roles, photos | `src/_data/staff.json` (photos go in `src/assets/img/staff/`) |
 | Small groups (leaders, rooms, descriptions) and the "Updated" date | `src/_data/smallGroups.json` |
 | Wednesday night schedule | `src/_data/wednesday.json` |
+| Resources page (RightNow Media, Logos, and any new ones) | `src/_data/resources.json` |
 | Home page sections and wording | `src/index.njk` |
-| I'm New, Small Groups, About, Español pages | `src/<page>/index.njk` |
+| I'm New, Small Groups, Resources, About, Español pages | `src/<page>/index.njk` |
 | Campus map and LEC floor plan | `src/_includes/maps/` (drawn as SVG) and `src/campus-map/` |
 | Top strip, menu, footer, phone bar | `src/_includes/partials/` and `src/_includes/layouts/base.njk` |
 | Colors, fonts, spacing | `src/assets/css/site.css` (colors come from the Smithville FBC design system) |

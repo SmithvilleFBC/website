@@ -16,7 +16,13 @@
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="/im-new/" {% if section == 'new' %}aria-current="page"{% endif %}>I'm New</a>
       <a href="/about/" {% if section == 'about' %}aria-current="page"{% endif %}>About</a>
-      <a href="/small-groups/" {% if section == 'connect' %}aria-current="page"{% endif %}>Get Connected</a>
+      <div class="nav-group">
+        <button type="button" class="nav-parent{% if section == 'connect' %} is-current{% endif %}" aria-expanded="false" aria-controls="sub-connect">Get Connected<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="subnav" id="sub-connect">
+          <a href="/small-groups/" {% if page.url == '/small-groups/' %}aria-current="page"{% endif %}>Small Groups</a>
+          <a href="/resources/" {% if page.url == '/resources/' %}aria-current="page"{% endif %}>Resources</a>
+        </div>
+      </div>
       <a href="{{ site.links.watch }}">Sermons</a>
       <a href="{{ site.links.calendar }}">Events</a>
       <a href="{{ site.links.give }}">Give</a>
