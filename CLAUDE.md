@@ -17,6 +17,7 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Staff names, roles, photos | `src/_data/staff.json` (photos go in `src/assets/img/staff/`) |
 | Small groups (leaders, rooms, descriptions) and the "Updated" date | `src/_data/smallGroups.json` |
 | Wednesday night schedule | `src/_data/wednesday.json` |
+| Events shown in the app (date, time, place, register link) | `src/_data/events.json` |
 | Resources page (RightNow Media, Logos, and any new ones) | `src/_data/resources.json` |
 | Home page sections and wording | `src/index.njk` |
 | I'm New, Small Groups, Resources, About, Español pages | `src/<page>/index.njk` |
@@ -24,8 +25,9 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Top strip, menu, footer, phone bar | `src/_includes/partials/` and `src/_includes/layouts/base.njk` |
 | Colors, fonts, spacing | `src/assets/css/site.css` (colors come from the Smithville FBC design system) |
 | Old Subsplash links that should still work | `src/_redirects` |
+| The app's content file (`/app/content.json`) | Built automatically from the data files above by `src/app/content.11ty.js`. Edit the data files, not this. |
 
-Prefer editing the data files. A change like "Jesus & Joe now starts at 6:15" is one line in `wednesday.json`, and it updates the home page automatically.
+Prefer editing the data files. The SmithvilleFBC app reads the same data, so a change here updates the app too (the next time someone opens it). A change like "Jesus & Joe now starts at 6:15" is one line in `wednesday.json`, and it updates the home page automatically.
 
 ## Facts that must stay right
 

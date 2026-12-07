@@ -1,0 +1,71 @@
+[
+  {
+    "id": "christmas-backpacks-2026",
+    "title": "Christmas Backpacks",
+    "start": "2026-12-12T00:00:00",
+    "allDay": true,
+    "summary": "Missions · for children & teens",
+    "category": "Missions"
+  },
+  {
+    "id": "lottie-moon-dinner-2026",
+    "title": "Lottie Moon Christmas Dinner",
+    "start": "2026-12-13T17:00:00",
+    "location": "The LEC",
+    "address": "201 W. Church St., Smithville, TN 37166",
+    "summary": "5:00 PM · The LEC",
+    "category": "Adults"
+  },
+  {
+    "id": "detroit-jan-2027",
+    "title": "Detroit Construction Trip",
+    "start": "2027-01-09T00:00:00",
+    "end": "2027-01-15T23:59:00",
+    "allDay": true,
+    "summary": "Mission trip · 201",
+    "category": "Missions"
+  },
+  {
+    "id": "new-tazewell-2027",
+    "title": "New Tazewell Medical Trip",
+    "start": "2027-01-28T00:00:00",
+    "allDay": true,
+    "location": "New Tazewell, TN",
+    "summary": "Mission trip · 201",
+    "category": "Missions"
+  },
+  {
+    "id": "mens-community-day-2027",
+    "title": "Men's Community Day",
+    "start": "2027-03-13T00:00:00",
+    "allDay": true,
+    "summary": "Oil changes and car washes · 101",
+    "category": "Missions"
+  },
+  {
+    "id": "copper-basin-2027",
+    "title": "Copper Basin Trip",
+    "start": "2027-04-12T00:00:00",
+    "end": "2027-04-13T23:59:00",
+    "allDay": true,
+    "summary": "Mission trip · 101",
+    "category": "Missions"
+  },
+  {
+    "id": "colorado-2027",
+    "title": "Colorado Construction Trip",
+    "start": "2027-04-24T00:00:00",
+    "end": "2027-04-30T23:59:00",
+    "allDay": true,
+    "summary": "Mission trip · 201",
+    "category": "Missions"
+  },
+  {
+    "id": "womens-community-day-2027",
+    "title": "Women's Community Day",
+    "start": "2027-05-08T00:00:00",
+    "allDay": true,
+    "summary": "Pregnancy center, diapers, resources for families · 101",
+    "category": "Missions"
+  }
+]
