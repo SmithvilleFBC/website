@@ -19,7 +19,10 @@ export function render({ site, wednesday, events }) {
   const others = sunday.filter((s) => s !== worship).sort((a, b) => Number(b.guestFacing) - Number(a.guestFacing)).map((s) => `${s.what} ${shortTime(s.time)}${s.guestFacing ? "" : ` in ${s.where.replace(/^the /, "the ")}`}`);
   const firstWed = wednesday.map((w) => w.times[0][0]).sort()[0];
   const watch = site.links.watch;
-  const page = (path) => `${site.url}${path}`;
+  // Until smithvillefbc.org moves off Subsplash, app links to website pages
+  // go to the new site's Cloudflare address. At launch, delete appPagesUrl
+  // from site.json and they switch to smithvillefbc.org.
+  const page = (path) => `${site.appPagesUrl || site.url}${path}`;
 
   const content = {
     updated: new Date().toISOString().slice(0, 10),

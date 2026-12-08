@@ -43,6 +43,10 @@ Prefer editing the data files. The SmithvilleFBC app reads the same data, so a c
 - Spanish text: mark it with `lang="es"`, use the polite "usted" form, and note in the pull request that a Spanish speaker (Rich and Perla Rico or the Spanish ministry) should read it.
 - Every image needs real alt text. Text must stay readable (contrast 4.5:1).
 
+## At launch (when smithvillefbc.org moves here)
+
+- Delete `appPagesUrl` from `src/_data/site.json`. Until then, the app's links to website pages go to the Cloudflare address, because smithvillefbc.org still shows the old Subsplash site.
+
 ## Placeholders
 
 Anything in `[square brackets]` or a link starting with `#TODO` is still missing real content. Don't invent facts to fill them. If a request supplies the missing fact, replace the placeholder.
