@@ -23,10 +23,10 @@
           <a href="/resources/" {% if page.url == '/resources/' %}aria-current="page"{% endif %}>Resources</a>
         </div>
       </div>
-      <a href="{{ site.links.watch }}">Sermons</a>
+      <a href="{{ site.links.watchPage }}" {% if section == 'watch' %}aria-current="page"{% endif %}>Sermons</a>
       <a href="{{ site.links.calendar }}">Events</a>
       <a href="{{ site.links.give }}">Give</a>
     </nav>
-    <a class="live-btn" href="{{ site.links.watch }}"><span class="live-dot"></span>WATCH LIVE</a>
+    <a class="live-btn" href="{{ site.links.watchPage }}"><span class="live-dot"></span>WATCH LIVE</a>
   </div>
 </header>
