@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+title: Watch
+section: watch
+description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, or catch up on past sermons and series.
+---
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Watch</div>
+    <div class="rule"></div>
+    <h1>Worship<br>with us online</h1>
+    <p class="lead">We stream live every Sunday at <b>10:00 AM</b>. Missed a week? Every message is here to watch or listen.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {# Resi Media Site embed (from Resi Studio → Media → Sites → Embed). The live stream and sermon library update on their own from Resi Studio. #}
+    <iframe allow="fullscreen" id="resi-sites-iframe" title="Smithville FBC live stream and sermons" width="100%" height="1080px" style="border:0;display:block"></iframe><script>const script=document.createElement("script");script.onload=function(){window.addEventListener("message",e=>{"resi-sites-ready"===e.data&&window.resiSitesIframeUpdater("resi-sites-iframe","https://sites.resi.io","smithvillefbc","embed=true")})},script.src="https://sites.resi.io/sites-script/loader.js",script.type="text/javascript",script.defer=!0,script.id="iframe-updater-script";const target=document.getElementById("resi-sites-iframe");target?.parentElement?.insertBefore(script,target);</script>
+    <p class="muted" style="margin-top:24px">Trouble watching here? <a href="{{ site.links.watch }}">Open the stream and sermons on Resi</a>.</p>
+  </div>
+</section>

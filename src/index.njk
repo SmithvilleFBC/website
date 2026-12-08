@@ -17,7 +17,7 @@ section: home
       </div>
       <div class="btn-row">
         <a class="btn btn-white" href="/im-new/">Plan a visit</a>
-        <a class="btn btn-outline-light" href="{{ site.links.watch }}">Watch online</a>
+        <a class="btn btn-outline-light" href="{{ site.links.watchPage }}">Watch online</a>
       </div>
       <a class="where-chip" href="{{ site.worship.directions }}">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
@@ -31,7 +31,7 @@ section: home
 <div class="wrap quicklinks">
   <div class="inner">
     <a href="/im-new/"><strong>Plan a visit</strong><span>We'll meet you at the door →</span></a>
-    <a href="{{ site.links.watch }}"><strong>Latest message</strong><span>Watch or listen →</span></a>
+    <a href="{{ site.links.watchPage }}"><strong>Latest message</strong><span>Watch or listen →</span></a>
     <a href="{{ site.links.give }}"><strong>Give online</strong><span>Secure and simple →</span></a>
     <a href="{{ site.links.prayer }}"><strong>Prayer request</strong><span>We'd love to pray with you →</span></a>
   </div>
@@ -43,7 +43,7 @@ section: home
     <div class="rule"></div>
     <div class="section-head">
       <h2 class="h2">Current series</h2>
-      <a href="{{ site.links.watch }}" style="font-weight:700;letter-spacing:.08em">ALL MESSAGES ON RESI →</a>
+      <a href="{{ site.links.watchPage }}" style="font-weight:700;letter-spacing:.08em">ALL MESSAGES →</a>
     </div>
     <div class="split" style="margin-top:40px">
       <div class="art" style="flex:1 1 560px">[Series artwork]</div>
@@ -52,14 +52,14 @@ section: home
         <h3 style="font-size:46px;margin-top:10px">{{ site.currentSeries.name }}</h3>
         <p class="lead"><span class="placeholder">{{ site.currentSeries.blurb }}</span></p>
         <div class="btn-row" style="margin-top:24px">
-          <a class="btn btn-blue" href="{{ site.links.watch }}">Watch latest</a>
-          <a class="btn btn-outline" href="{{ site.links.watch }}">Listen</a>
+          <a class="btn btn-blue" href="{{ site.links.watchPage }}">Watch latest</a>
+          <a class="btn btn-outline" href="{{ site.links.watchPage }}">Listen</a>
         </div>
       </div>
     </div>
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
       {% for s in site.currentSeries.recent %}
-      <a href="{{ site.links.watch }}" style="color:var(--ink)"><div class="art art-sm">[Series art]</div><div style="font-weight:700;font-size:21px;margin-top:12px">{{ s }}</div></a>
+      <a href="{{ site.links.watchPage }}" style="color:var(--ink)"><div class="art art-sm">[Series art]</div><div style="font-weight:700;font-size:21px;margin-top:12px">{{ s }}</div></a>
       {% endfor %}
     </div>
   </div>
