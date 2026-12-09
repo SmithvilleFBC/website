@@ -39,6 +39,8 @@ export function render({ site, wednesday, events }) {
       directions: site.worship.directions,
       podcastApple: real(site.links.podcastApple) ? site.links.podcastApple : undefined,
       podcastSpotify: real(site.links.podcastSpotify) ? site.links.podcastSpotify : undefined,
+      // Home screen "FBC Café" card. Remove the link to hide the card.
+      cafe: real(site.links.cafe) ? site.links.cafe : undefined,
     }),
     currentSeries: clean({
       title: site.currentSeries.name,
