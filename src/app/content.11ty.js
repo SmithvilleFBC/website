@@ -45,9 +45,9 @@ export function render({ site, wednesday, events }) {
     currentSeries: clean({
       title: site.currentSeries.name,
       blurb: real(site.currentSeries.blurb) ? site.currentSeries.blurb : undefined,
-      url: watch,
+      url: site.currentSeries.url || watch,
     }),
-    moreSeries: (site.currentSeries.recent || []).map((title) => ({ title, url: watch })),
+    moreSeries: (site.currentSeries.recent || []).map((s) => ({ title: s.name, url: s.url || watch })),
     episodes: [],
     events: (events || []).map(clean),
     weekly: [
