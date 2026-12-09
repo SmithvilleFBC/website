@@ -156,6 +156,16 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .staff .name { font-weight: 700; font-size: 20px; margin-top: 14px; text-align: center; }
 .staff .role { font-size: 16px; text-align: center; color: var(--blue); }
 
+/* ---------- Photo strip (I'm New) ---------- */
+.photo-strip { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.photo-strip figure { margin: 0; }
+.photo-strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.photo-strip figcaption { margin-top: 12px; font-weight: 700; font-size: 19px; }
+@media (max-width: 760px) {
+  .photo-strip { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-right: -18px; padding-right: 18px; }
+  .photo-strip li { scroll-snap-align: start; }
+}
+
 /* ---------- Our story: timeline ---------- */
 .timeline { list-style: none; margin: 48px 0 0; padding: 0; position: relative; }
 .timeline::before { content: ""; position: absolute; left: 8px; top: 12px; bottom: 12px; width: 3px; border-radius: 2px; background: var(--tint-2); }
