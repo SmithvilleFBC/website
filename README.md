@@ -22,6 +22,7 @@ The rules Claude follows are in [CLAUDE.md](CLAUDE.md).
 | Small Groups | `/small-groups/` |
 | Campus Map | `/campus-map/` |
 | LEC floor plan | `/campus-map/lec/` |
+| New kids building floor plan | `/campus-map/kids-building/` |
 | About | `/about/` |
 | Español | `/espanol/` |
 
