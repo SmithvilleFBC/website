@@ -21,7 +21,7 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Resources page (RightNow Media, Logos, and any new ones) | `src/_data/resources.json` |
 | Home page sections and wording | `src/index.njk` |
 | I'm New, Small Groups, Resources, About, Español pages | `src/<page>/index.njk` |
-| Campus map and LEC floor plan | `src/_includes/maps/` (drawn as SVG) and `src/campus-map/` |
+| Campus map and floor plans (LEC, new kids building) | `src/_includes/maps/` (drawn as SVG) and `src/campus-map/` |
 | Top strip, menu, footer, phone bar | `src/_includes/partials/` and `src/_includes/layouts/base.njk` |
 | Colors, fonts, spacing | `src/assets/css/site.css` (colors come from the Smithville FBC design system) |
 | Old Subsplash links that should still work | `src/_redirects` |
