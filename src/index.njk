@@ -46,20 +46,21 @@ section: home
       <a href="{{ site.links.watchPage }}" style="font-weight:700;letter-spacing:.08em">ALL MESSAGES →</a>
     </div>
     <div class="split" style="margin-top:40px">
-      <div class="art" style="flex:1 1 560px">[Series artwork]</div>
+      <a class="art series-art" href="{{ site.currentSeries.url }}" style="flex:1 1 560px">{% if site.currentSeries.art %}<img src="{{ site.currentSeries.art }}" alt="{{ site.currentSeries.artAlt }}" loading="lazy">{% else %}[Series artwork]{% endif %}</a>
       <div style="flex:1 1 340px">
         <div class="eyebrow">Current series</div>
         <h3 style="font-size:46px;margin-top:10px">{{ site.currentSeries.name }}</h3>
         <p class="lead"><span class="placeholder">{{ site.currentSeries.blurb }}</span></p>
         <div class="btn-row" style="margin-top:24px">
-          <a class="btn btn-blue" href="{{ site.links.watchPage }}">Watch latest</a>
+          <a class="btn btn-blue" href="{{ site.currentSeries.url }}">Watch the series</a>
           <a class="btn btn-outline" href="{{ site.links.watchPage }}">Listen</a>
         </div>
       </div>
     </div>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    {% if site.currentSeries.recent.length %}<div class="eyebrow" style="margin-top:48px">Past series</div>{% endif %}
+    <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin-top:16px">
       {% for s in site.currentSeries.recent %}
-      <a href="{{ site.links.watchPage }}" style="color:var(--ink)"><div class="art art-sm">[Series art]</div><div style="font-weight:700;font-size:21px;margin-top:12px">{{ s }}</div></a>
+      <a href="{{ s.url }}" style="color:var(--ink)"><div class="art art-sm series-art">{% if s.art %}<img src="{{ s.art }}" alt="{{ s.artAlt }}" loading="lazy">{% else %}[Series art]{% endif %}</div><div style="font-weight:700;font-size:21px;margin-top:12px">{{ s.name }}</div></a>
       {% endfor %}
     </div>
   </div>
