@@ -40,7 +40,7 @@ p { margin: 0; }
 
 /* ---------- Text pieces ---------- */
 .eyebrow { font-weight: 700; font-size: 17px; letter-spacing: .2em; color: var(--blue); text-transform: uppercase; }
-.on-dark .eyebrow { color: var(--green); }
+.on-dark .eyebrow, .callout .eyebrow { color: var(--green); }
 .rule { width: 70px; height: 6px; border-radius: 5px; background: var(--green); margin: 16px 0 20px; }
 .h2 { font-size: clamp(36px, 5vw, 56px); }
 .lead { font-size: clamp(19px, 2vw, 21px); max-width: 680px; margin-top: 18px; }
