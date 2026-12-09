@@ -1,8 +1,8 @@
 [
-  { "name": "Chad Ramsey", "role": "Lead Pastor", "photo": "" },
-  { "name": "Jordan Atnip", "role": "Student & Worship Pastor, Choir Director", "photo": "" },
-  { "name": "Daniel Leslie", "role": "Discipleship Pastor", "photo": "" },
-  { "name": "Jennifer Herndon", "role": "Children's Director", "photo": "" },
-  { "name": "Peyton Harris", "role": "Middle School Minister", "photo": "" },
-  { "name": "Julia Gendreau", "role": "Church Secretary", "photo": "" }
+  {"name": "Chad Ramsey", "role": "Lead Pastor", "photo": "/assets/img/staff/chad-ramsey.jpg"},
+  {"name": "Jordan Atnip", "role": "Student & Worship Pastor, Choir Director", "photo": "/assets/img/staff/jordan-atnip.jpg"},
+  {"name": "Daniel Leslie", "role": "Discipleship Pastor", "photo": "/assets/img/staff/daniel-leslie.jpg"},
+  {"name": "Jennifer Herndon", "role": "Children's Director", "photo": ""},
+  {"name": "Peyton Harris", "role": "Middle School Minister", "photo": "/assets/img/staff/peyton-harris.jpg"},
+  {"name": "Julia Gendreau", "role": "Church Secretary", "photo": "/assets/img/staff/julia-gendreau.jpg"}
 ]
