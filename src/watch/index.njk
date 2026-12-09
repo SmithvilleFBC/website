@@ -48,3 +48,149 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
     <p class="muted" style="margin-top:20px">Trouble watching here? <a href="{{ site.links.watch }}">Open the stream and sermons on Resi</a>.</p>
   </div>
 </section>
+
+<section class="section section-tint" id="listen">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Podcast</div>
+        <div class="rule"></div>
+        <h2 class="h2">Listen anywhere</h2>
+        <p class="lead">Every Sunday message, plus Jesus &amp; Joe, our Wednesday night Bible study. Play it right here, or follow along in your podcast app.</p>
+      </div>
+    </div>
+    <div class="btn-row" style="margin-top:22px">
+      <a class="btn btn-ink" href="{{ site.links.podcastApple }}">Apple Podcasts</a>
+      <a class="btn btn-green" href="{{ site.links.podcastSpotify }}">Spotify</a>
+    </div>
+
+    <div class="pod" data-feed="{{ site.links.podcastFeed }}">
+      <div class="pod-tabs" role="tablist" aria-label="Podcast episodes">
+        <button type="button" role="tab" aria-selected="true" data-show="sundays">Sundays</button>
+        <button type="button" role="tab" aria-selected="false" data-show="jj">Jesus &amp; Joe</button>
+      </div>
+      <div class="pod-player" hidden>
+        <img class="pod-player-art" alt="">
+        <div class="pod-player-main">
+          <div class="pod-now">Now playing</div>
+          <div class="pod-player-title"></div>
+          <audio controls preload="none"></audio>
+        </div>
+      </div>
+      <ol class="pod-list" aria-live="polite"><li class="pod-status">Loading episodes…</li></ol>
+      <button type="button" class="btn btn-outline pod-more" hidden>Show more episodes</button>
+      <noscript><p>Listen on <a href="{{ site.links.podcastApple }}">Apple Podcasts</a> or <a href="{{ site.links.podcastSpotify }}">Spotify</a>.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<script>
+(() => {
+  const box = document.querySelector('.pod');
+  if (!box) return;
+  const list = box.querySelector('.pod-list'), more = box.querySelector('.pod-more');
+  const player = box.querySelector('.pod-player'), audio = player.querySelector('audio');
+  const PAGE = 6;
+  let episodes = [], tab = 'sundays', shown = PAGE, current = null;
+
+  const store = {
+    get(k) { try { return JSON.parse(localStorage.getItem('pod:' + k)); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem('pod:' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+  const secs = (d) => {
+    if (!d) return 0;
+    if (/^\d+$/.test(d)) return +d;
+    return d.split(':').reduce((t, n) => t * 60 + (+n || 0), 0);
+  };
+  const mins = (s) => s >= 3600 ? `${Math.floor(s / 3600)} hr ${Math.round((s % 3600) / 60)} min` : `${Math.max(1, Math.round(s / 60))} min`;
+  const lines = (html) => {
+    const tmp = document.createElement('div');
+    tmp.innerHTML = (html || '').replace(/<\/(p|div)>|<br\s*\/?>/gi, '\n');
+    return tmp.textContent.split('\n').map((l) => l.trim()).filter(Boolean);
+  };
+  const tag = (name, cls, text) => { const e = document.createElement(name); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+
+  function render() {
+    const rows = episodes.filter((e) => (tab === 'jj') === e.jj);
+    list.textContent = '';
+    if (!rows.length) { list.append(tag('li', 'pod-status', 'No episodes yet.')); more.hidden = true; return; }
+    rows.slice(0, shown).forEach((ep) => {
+      const li = tag('li', 'pod-ep');
+      const img = tag('img'); img.src = ep.art; img.alt = ''; img.loading = 'lazy'; img.width = 72; img.height = 72;
+      const body = tag('div', 'pod-ep-body');
+      body.append(tag('div', 'pod-ep-title', ep.title));
+      const left = store.get(ep.id);
+      const meta = [...ep.meta, ep.len ? mins(left && left < ep.len - 30 ? ep.len - left : ep.len) + (left && left < ep.len - 30 ? ' left' : '') : ''].filter(Boolean).join(' · ');
+      body.append(tag('div', 'pod-ep-meta', meta));
+      const btn = tag('button', 'pod-play');
+      btn.type = 'button';
+      btn.setAttribute('aria-label', `Play ${ep.title}`);
+      btn.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
+      btn.addEventListener('click', () => play(ep));
+      if (current && current.id === ep.id) li.classList.add('is-current');
+      li.append(img, body, btn);
+      list.append(li);
+    });
+    more.hidden = rows.length <= shown;
+  }
+
+  function play(ep) {
+    if (current && current.id === ep.id) { audio.paused ? audio.play() : audio.pause(); return; }
+    current = ep;
+    player.hidden = false;
+    player.querySelector('.pod-player-art').src = ep.art;
+    player.querySelector('.pod-player-title').textContent = ep.title;
+    audio.src = ep.url;
+    const at = store.get(ep.id);
+    audio.addEventListener('loadedmetadata', () => { if (at && at < audio.duration - 30) audio.currentTime = at; }, { once: true });
+    audio.play().catch(() => {});
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: ep.title, artist: 'SmithvilleFBC', artwork: [{ src: ep.art, sizes: '512x512' }] });
+    }
+    render();
+    player.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  let lastSave = 0;
+  audio.addEventListener('timeupdate', () => {
+    if (!current || Date.now() - lastSave < 5000) return;
+    lastSave = Date.now();
+    store.set(current.id, Math.floor(audio.currentTime));
+  });
+  audio.addEventListener('pause', () => { if (current) store.set(current.id, Math.floor(audio.currentTime)); });
+
+  box.querySelectorAll('[role=tab]').forEach((b) => b.addEventListener('click', () => {
+    tab = b.dataset.show; shown = PAGE;
+    box.querySelectorAll('[role=tab]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    render();
+  }));
+  more.addEventListener('click', () => { shown += PAGE; render(); });
+
+  fetch(box.dataset.feed)
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then((xml) => {
+      const doc = new DOMParser().parseFromString(xml, 'text/xml');
+      const cover = doc.querySelector('channel > image > url')?.textContent || '';
+      episodes = [...doc.querySelectorAll('item')].map((it, i) => {
+        const title = it.querySelector('title')?.textContent?.trim() || 'Episode';
+        return {
+          i, title,
+          id: it.querySelector('guid')?.textContent || title,
+          jj: /^jesus\s*&\s*joe/i.test(title),
+          url: it.querySelector('enclosure')?.getAttribute('url'),
+          art: it.getElementsByTagName('itunes:image')[0]?.getAttribute('href') || cover,
+          len: secs(it.getElementsByTagName('itunes:duration')[0]?.textContent),
+          date: new Date(it.querySelector('pubDate')?.textContent || 0).getTime() || 0,
+          meta: lines(it.querySelector('description')?.textContent).slice(0, 3)
+        };
+      }).filter((e) => e.url).sort((a, b) => b.date - a.date || a.i - b.i);
+      render();
+    })
+    .catch(() => {
+      list.textContent = '';
+      const li = tag('li', 'pod-status');
+      li.innerHTML = 'We couldn’t load the episodes right now. Listen on <a href="{{ site.links.podcastApple }}">Apple Podcasts</a> or <a href="{{ site.links.podcastSpotify }}">Spotify</a>.';
+      list.append(li);
+    });
+})();
+</script>
