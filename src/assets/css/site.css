@@ -40,7 +40,7 @@ p { margin: 0; }
 
 /* ---------- Text pieces ---------- */
 .eyebrow { font-weight: 700; font-size: 17px; letter-spacing: .2em; color: var(--blue); text-transform: uppercase; }
-.on-dark .eyebrow { color: var(--green); }
+.on-dark .eyebrow, .callout .eyebrow { color: var(--green); }
 .rule { width: 70px; height: 6px; border-radius: 5px; background: var(--green); margin: 16px 0 20px; }
 .h2 { font-size: clamp(36px, 5vw, 56px); }
 .lead { font-size: clamp(19px, 2vw, 21px); max-width: 680px; margin-top: 18px; }
@@ -135,6 +135,9 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .quicklinks span { font-size: 16px; color: var(--blue); }
 .art { aspect-ratio: 16 / 9; border-radius: var(--radius); background: linear-gradient(to top right, var(--navy-900), var(--navy-700) 50%, var(--blue-400)); display: flex; align-items: center; justify-content: center; color: var(--text-on-dark); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .series-art { overflow: hidden; padding: 0; }
+.series-card { display: flex; flex-direction: column; text-decoration: none; transition: box-shadow .15s; }
+.series-card:hover { box-shadow: 0 10px 30px rgba(8,44,73,.12); }
+.resi-frame { margin-top: 32px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #fff; }
 .series-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .art-sm { border-radius: 16px; background: var(--tint-2); color: var(--ink-soft); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 15px; }
 .split { display: flex; flex-wrap: wrap; gap: 40px 48px; align-items: center; }
