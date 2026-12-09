@@ -22,6 +22,9 @@
   ],
   "links": {
     "watch": "https://sites.resi.io/smithvillefbc",
+    "podcastFeed": "https://media.rss.com/smithville-fbc/feed.xml",
+    "podcastApple": "https://podcasts.apple.com/us/podcast/smithvillefbc/id1726266212",
+    "podcastSpotify": "https://open.spotify.com/show/7zBQpMJQUQLU1P8A9lFB0Z",
     "watchPage": "/watch/",
     "give": "https://smithville-fbc-381146.churchcenter.com/giving",
     "prayer": "https://smithville-fbc-381146.churchcenter.com/people/forms/1384517",
