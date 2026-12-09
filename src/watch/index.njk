@@ -14,26 +14,71 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
   </div>
 </section>
 
-<section class="section" style="padding-bottom:20px">
-  <div class="wrap split" style="align-items:stretch">
-    <div class="callout" style="flex:1 1 360px;display:flex;flex-direction:column;justify-content:center">
-      <div class="eyebrow">Live on Sundays</div>
-      <div class="big">10:00 AM</div>
-      <p style="margin-top:12px;color:var(--text-on-dark)">When we're live, the stream plays right here on this page.</p>
-      <div class="btn-row" style="margin-top:22px">
-        <a class="btn btn-green" href="#messages">Watch live</a>
+{%- set latestSrc = "https://control.resi.io/webplayer/video.html?id=" + (site.latestMessage.videoId | resiVideoId(site.resi.accountId)) + "&type=library&autoplay=false" -%}
+{%- set liveSrc = "https://control.resi.io/webplayer/video.html?id=" + site.resi.liveChannelId -%}
+<section class="section" id="live" style="padding-bottom:20px">
+  <div class="wrap watch-top">
+    <div class="watch-main">
+      <div class="pod-tabs watch-tabs" role="tablist" aria-label="Player">
+        <button type="button" role="tab" aria-selected="true" data-player="latest">Latest message</button>
+        <button type="button" role="tab" aria-selected="false" data-player="live"><span class="live-dot" aria-hidden="true"></span>Live</button>
+      </div>
+      <div class="watch-player">
+        <iframe data-player="latest" src="{{ latestSrc }}" title="Latest message: {{ site.latestMessage.title }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        <iframe data-player="live" data-src="{{ liveSrc }}" title="Sunday live stream" allow="autoplay; fullscreen" allowfullscreen hidden></iframe>
+      </div>
+      <div class="watch-caption" data-player="latest">
+        <div class="eyebrow" style="font-size:15px">Latest message · {{ site.latestMessage.date }}</div>
+        <h2>{{ site.latestMessage.title }}</h2>
+        <p>{{ site.latestMessage.scripture }} · {{ site.latestMessage.speaker }}</p>
+      </div>
+      <div class="watch-caption" data-player="live" hidden>
+        <div class="eyebrow" style="font-size:15px">Live on Sundays</div>
+        <h2>Sundays at 10:00 AM</h2>
+        <p>The stream starts right before worship. The rest of the week, this player shows last Sunday's service.</p>
       </div>
     </div>
-    <a class="card card-tint series-card" href="{{ site.currentSeries.url }}" style="flex:1 1 520px;color:var(--ink)">
+    <div>
+    <a class="card card-tint series-card" href="{{ site.currentSeries.url }}" style="color:var(--ink)">
       <div class="art series-art">{% if site.currentSeries.art %}<img src="{{ site.currentSeries.art }}" alt="{{ site.currentSeries.artAlt }}" loading="lazy">{% else %}[Series artwork]{% endif %}</div>
       <div style="margin-top:18px">
         <div class="eyebrow" style="font-size:15px">Current series</div>
-        <h2 style="font-size:36px;margin-top:6px">{{ site.currentSeries.name }}</h2>
+        <h2 style="font-size:32px;margin-top:6px">{{ site.currentSeries.name }}</h2>
         <p style="margin-top:6px;font-weight:700;color:var(--blue);letter-spacing:.08em;font-size:16px">WATCH THE SERIES →</p>
       </div>
     </a>
+    <p class="watch-podcast-link">Prefer to listen? <a href="#listen">Play the podcast →</a></p>
+    </div>
   </div>
 </section>
+
+<script>
+(() => {
+  const root = document.querySelector('.watch-main');
+  if (!root) return;
+  const tabs = root.querySelectorAll('[role=tab]');
+  function show(name) {
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.player === name)));
+    root.querySelectorAll('iframe[data-player], .watch-caption').forEach((el) => {
+      const on = el.dataset.player === name;
+      el.hidden = !on;
+      if (el.tagName === 'IFRAME') {
+        if (on && !el.getAttribute('src') && el.dataset.src) el.src = el.dataset.src;
+        if (!on && el.getAttribute('src')) { el.dataset.src = el.dataset.src || el.src; el.removeAttribute('src'); }
+      }
+    });
+  }
+  tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.player)));
+  // Sunday 9:30–11:45 AM Central, or a link to #live, opens the live stream
+  let live = location.hash === '#live';
+  try {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()).map((p) => [p.type, p.value]));
+    const mins = (+parts.hour) * 60 + (+parts.minute);
+    if (parts.weekday === 'Sun' && mins >= 570 && mins < 705) live = true;
+  } catch (e) {}
+  if (live) show('live');
+})();
+</script>
 
 <section class="section" id="messages" style="padding-top:48px">
   <div class="wrap">
