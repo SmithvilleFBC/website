@@ -13,7 +13,8 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 
 | To change… | Edit this file |
 |---|---|
-| Phone number, addresses, service times, the "current series", links (giving, forms, calendar, social) | `src/_data/site.json` |
+| Phone number, addresses, service times, the "current series", links (giving, forms, calendar, social, podcast) | `src/_data/site.json` |
+| Latest message on the Sermons page (title, date, scripture, speaker, and the Resi video ID from the end of its Resi Studio address: `studio.resi.io/media/library/<video id>`) | `latestMessage` in `src/_data/site.json` |
 | Staff names, roles, photos | `src/_data/staff.json` (photos go in `src/assets/img/staff/`) |
 | Small groups (leaders, rooms, descriptions) and the "Updated" date | `src/_data/smallGroups.json` |
 | Wednesday night schedule | `src/_data/wednesday.json` |
