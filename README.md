@@ -27,7 +27,7 @@ The rules Claude follows are in [CLAUDE.md](CLAUDE.md).
 
 ## Still needed before launch
 
-- Real photos (worship, welcome team, kids' rooms, LEC entrance, staff headshots, series artwork)
+- Real photos (welcome team, kids' rooms, LEC entrance, staff headshots, series artwork)
 - Live and Planning Center links in `src/_data/site.json` (anything starting with `#TODO`)
 - Wording marked with `[brackets]`
 - The current public-domain version of the Blue Highway font from Typodermic, with its license note
