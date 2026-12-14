@@ -67,5 +67,18 @@
     "allDay": true,
     "summary": "Pregnancy center, diapers, resources for families · 101",
     "category": "Missions"
+  },
+  {
+    "id": "calgary-2027",
+    "title": "Calgary Mission Trip",
+    "start": "2027-07-10T00:00:00",
+    "end": "2027-07-17T23:59:00",
+    "allDay": true,
+    "location": "Calgary, Alberta, Canada",
+    "summary": "International mission trip · 201",
+    "description": "Join us in Calgary, Alberta, Canada, July 10–17! This is an international (201-level) mission trip. Filling out the interest form isn't a commitment. It just lets us know you're interested, so we can follow up with details about cost, training and next steps.",
+    "category": "Missions",
+    "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1389988",
+    "registerLabel": "I'm interested"
   }
 ]
