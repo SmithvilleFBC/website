@@ -1,0 +1,16 @@
+{
+  "grades": "6th–12th grade",
+  "where": { "building": "The Harvester", "address": "206 W. Main St." },
+  "leaders": ["Jordan Atnip", "Peyton Harris"],
+  "wednesday": [
+    ["6:00", "Supper together"],
+    ["6:30", "Student-led worship"],
+    ["7:00", "Message: middle school (6th–8th) and high school (9th–12th) split up"],
+    ["7:30", "Optional small groups after"]
+  ],
+  "sundayGroups": [
+    { "who": "Middle school girls", "where": "State Farm building on Walnut St." },
+    { "who": "Middle school boys", "where": "FBC Café, in the church basement" },
+    { "who": "High school", "where": "The loft in the Harvester" }
+  ]
+}

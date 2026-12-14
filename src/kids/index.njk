@@ -1,0 +1,109 @@
+---
+layout: layouts/base.njk
+title: FaithKids
+section: connect
+description: FaithKids at First Baptist Church Smithville. Wednesday nights in the LEC and Sunday classes for kids through 5th grade.
+---
+{%- set fk = wednesday | selectattr("name", "equalto", "FaithKids") | first -%}
+<div class="m-page m-kids">
+<section class="k-hero">
+  <div class="globe" aria-hidden="true"><img src="/assets/img/watermark.png" alt=""></div>
+  <div class="dot1" aria-hidden="true"></div><div class="dot2" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="k-logo" role="img" aria-label="Smithville FBC Kids">
+      <img src="/assets/img/logo-192.png" alt="" width="62" height="62">
+      <span aria-hidden="true">K<span class="k-i"></span>ds</span>
+    </div>
+    <h1>FaithKids</h1>
+    <p class="k-lead">A place where kids through 5th grade learn <b>who Jesus is</b>, make friends and have a blast. Wednesday nights in the <b>LEC</b> and Sunday mornings too.</p>
+    <div class="k-pills">
+      <span class="k-pill">Wed {{ fk.times[0][0] }}–{{ fk.times[fk.times.length - 1][0] }}</span>
+      <span class="k-pill">Sun 9:00 &amp; 10:00</span>
+    </div>
+  </div>
+</section>
+
+<section class="m-section" id="wednesdays">
+  <div class="wrap">
+    <div class="k-eyebrow">Wednesday nights</div>
+    <h2 class="k-h2" style="margin-top:10px">Supper, Bible &amp; rotations</h2>
+    <div class="m-grid">
+      <div class="k-card">
+        <h3>{{ fk.where }}</h3>
+        <p>{{ fk.who }}. {{ kids.wednesday.season }}.</p>
+        <dl class="m-times">{% for t in fk.times %}<dt>{{ t[0] }}</dt><dd>{{ t[1] }}</dd>{% endfor %}</dl>
+      </div>
+      <div class="k-card blue">
+        <h3>What we do</h3>
+        <ul>{% for d in kids.wednesday.details %}<li>{{ d }}</li>{% endfor %}</ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="m-section k-tint" id="sundays">
+  <div class="wrap">
+    <div class="k-eyebrow">Sunday mornings</div>
+    <h2 class="k-h2" style="margin-top:10px">Classes for every age</h2>
+    <div class="m-grid">
+      {% for s in kids.sunday %}
+      <div class="k-card{% if loop.index == 2 %} blue{% endif %}">
+        <div class="k-eyebrow" style="color:var(--k-navy)">{{ s.time }}</div>
+        <h3 style="margin-top:6px">{{ s.what }}</h3>
+        <p>{{ s.who }}.</p>
+      </div>
+      {% endfor %}
+      <div class="k-card">
+        <div class="k-eyebrow" style="color:var(--k-navy)">First time?</div>
+        <h3 style="margin-top:6px">Check in at the LEC</h3>
+        <p>Stop by the kids' station in the LEC foyer. We'll get your kids checked in and show you where to go.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="m-section" id="camp">
+  <div class="wrap split">
+    <div>
+      <div class="k-eyebrow">Summer camp · {{ kids.camp.who }}</div>
+      <h2 class="k-h2" style="margin-top:10px">{{ kids.camp.name }}</h2>
+      <p style="font-size:20px;line-height:1.5;margin-top:16px;max-width:560px">{{ kids.camp.text }}</p>
+    </div>
+    <div class="k-building">
+      <div>
+        <div class="k-eyebrow">Opening Easter 2027</div>
+        <h2 style="margin-top:8px">Our new kids building</h2>
+        <p>Right next door to the LEC: check-in, nursery, Pre-K, kids' worship and classrooms, all under one roof.</p>
+      </div>
+      <a class="k-btn light" href="/campus-map/kids-building/">See the floor plan</a>
+    </div>
+  </div>
+</section>
+
+<section class="k-verse">
+  <div class="wrap">
+    <blockquote>“{{ kids.verse.text }}”</blockquote>
+    <cite>{{ kids.verse.ref }}</cite>
+  </div>
+</section>
+
+<section class="m-section" id="contact">
+  <div class="wrap">
+    <div class="k-eyebrow">Questions?</div>
+    <h2 class="k-h2" style="margin-top:10px">We'd love to meet your kids</h2>
+    <div class="m-people">
+      {% for p in staff %}{% if p.name == kids.contact.name %}
+      <div class="m-person">
+        {% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}" width="84" height="84">{% else %}<span class="m-initial" aria-hidden="true">{{ p.name | first }}</span>{% endif %}
+        <div><b>{{ p.name }}</b><span>{{ p.role }}</span></div>
+      </div>
+      {% endif %}{% endfor %}
+    </div>
+    <p style="font-size:19px;margin-top:22px">To sign your kids up or ask about vans, call the church office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>.</p>
+    <div class="btn-row" style="margin-top:24px">
+      <a class="k-btn" href="{{ site.links.planVisit }}">Plan a visit</a>
+      <a class="k-btn light" style="border:2px solid var(--k-navy)" href="{{ site.worship.directions }}">Get directions to the LEC</a>
+    </div>
+  </div>
+</section>
+</div>

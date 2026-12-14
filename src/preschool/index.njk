@@ -1,0 +1,81 @@
+---
+layout: layouts/base.njk
+title: Smithville FBC Preschool
+section: connect
+description: Smithville FBC Preschool, a Monday and Wednesday day school for ages 18 months to 5 years in Smithville, TN.
+---
+{%- set ps = preschool -%}
+<div class="m-page m-preschool">
+<section class="p-hero">
+  <div class="wrap">
+    <div class="p-main">
+      <img class="p-logo" src="/assets/img/ministries/preschool-logo.png" alt="Smithville FBC Preschool" width="760" height="274">
+      <div class="p-dots" aria-hidden="true">
+        <span style="background:var(--p-red)"></span><span style="background:var(--p-orange)"></span><span style="background:var(--p-green)"></span><span style="background:var(--p-sky)"></span><span style="background:var(--p-purple)"></span>
+      </div>
+      <h1 class="p-hand">A happy place to <span class="play">play</span>, <span class="learn">learn</span> &amp; <span class="grow">grow</span></h1>
+      <p>Smithville FBC Preschool is a day school for little ones, ages 18 months to 5 years. Kids learn through teacher-led play, with a full-time teacher and an aide in every class and a Bible-based curriculum.</p>
+      <div class="p-pills">
+        <span class="p-pill" style="background:var(--p-green)">{{ ps.days }}</span>
+        <span class="p-pill" style="background:var(--p-orange)">{{ ps.hours }}</span>
+      </div>
+    </div>
+    <div class="p-art" aria-hidden="true">
+      <div class="sun"></div>
+      <img src="/assets/img/ministries/preschool-handprints.png" alt="" width="640" height="584">
+      <div class="b1"></div><div class="b2"></div>
+    </div>
+  </div>
+</section>
+
+<section class="m-section p-cream" id="basics">
+  <div class="wrap">
+    <h2 class="p-h2 p-hand">The basics</h2>
+    <div class="m-grid">
+      <div class="p-card">
+        <div class="lbl" style="color:var(--p-green-dark)">When</div>
+        <div class="big">{{ ps.days | replace("Mondays", "Mon") | replace("Wednesdays", "Wed") }}</div>
+        <p>{{ ps.hours | replace("–", "to") }}, {{ ps.season }}</p>
+      </div>
+      <div class="p-card" style="border-top-color:var(--p-orange)">
+        <div class="lbl" style="color:var(--p-orange-dark)">Who</div>
+        <div class="big">{{ ps.ages }}</div>
+        <p>A full-time teacher and an aide in every class</p>
+      </div>
+      <div class="p-card" style="border-top-color:var(--p-purple)">
+        <div class="lbl" style="color:var(--p-purple)">Where</div>
+        <div class="big">{{ ps.where }}</div>
+        <p>{{ site.office.cityStateZip }}</p>
+      </div>
+      <div class="p-card" style="border-top-color:var(--p-sky)">
+        <div class="lbl" style="color:var(--blue)">What they learn</div>
+        <div class="big">Rooted in Scripture</div>
+        <p>Our curriculum is Bible-based and follows the <a href="{{ site.links.bfm }}">Baptist Faith &amp; Message 2000</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="m-section" id="enroll">
+  <div class="wrap">
+    <h2 class="p-h2 p-hand">How to save a spot</h2>
+    <ol class="p-steps">
+      <li><span class="n" style="background:var(--p-green)">1</span><span>Fill out the registration packet on Brightwheel.</span></li>
+      <li><span class="n" style="background:var(--p-orange)">2</span><span>{{ ps.director.name }} lets you know if there's a spot open.</span></li>
+      <li><span class="n" style="background:var(--p-sky)">3</span><span>Pay the registration and supply fees, and your spot is saved.</span></li>
+    </ol>
+    <div class="p-enroll" style="margin-top:56px">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="copy">
+        <h2 class="p-hand">Save a spot for your little one</h2>
+        <p>Tuition is {{ ps.tuition }}. {{ ps.fees }}</p>
+      </div>
+      <div class="acts">
+        <a class="p-btn" href="{{ ps.register }}">Register on Brightwheel</a>
+        <a href="mailto:{{ ps.director.email }}">Email {{ ps.director.name }}, our {{ ps.director.role }}</a>
+        <a href="{{ site.phoneLink }}">Call {{ site.phone }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>

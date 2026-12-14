@@ -1,0 +1,71 @@
+---
+layout: layouts/base.njk
+title: FBC Students
+section: connect
+description: FBC Students, the student ministry of First Baptist Church Smithville for 6th–12th grade. Wednesday nights in the Harvester and Sunday small groups at 9:00.
+---
+<div class="m-page m-students">
+<section class="s-hero">
+  <div class="wrap">
+    <div class="s-main">
+      <img class="s-logo" src="/assets/img/ministries/students-logo.png" alt="Smithville FBC Students" width="760" height="247">
+      <div class="s-eyebrow">{{ students.grades }}</div>
+      <h1>Wednesday nights<br>in the Harvester</h1>
+      <p class="s-lead">Supper, worship led by students, and a message from God's Word. <b>Bring a friend.</b> There's a place for you here.</p>
+      <div class="s-pills">
+        <span class="s-pill">Wed 6:00–7:30</span>
+        <span class="s-pill">Sun 9:00</span>
+      </div>
+    </div>
+    <div class="s-card-dark">
+      <div class="s-eyebrow">Wednesdays</div>
+      <h2>{{ students.where.building }}</h2>
+      <p style="color:#e9e6e1;margin-top:4px">{{ students.where.address }}</p>
+      <dl class="m-times">{% for t in students.wednesday %}<dt>{{ t[0] }}</dt><dd>{{ t[1] }}</dd>{% endfor %}</dl>
+    </div>
+  </div>
+</section>
+
+<section class="m-section" id="sundays">
+  <div class="wrap">
+    <div class="s-eyebrow">Sunday mornings · 9:00–10:00</div>
+    <h2 class="s-h2">Small groups</h2>
+    <div class="s-rule"></div>
+    <p class="lead">Students meet in small groups before worship, then join everyone for worship at 10:00 in the LEC.</p>
+    <div class="m-grid">
+      {% for g in students.sundayGroups %}
+      <div class="s-card"><h3>{{ g.who }}</h3><p>{{ g.where }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="m-section s-paper" id="leaders">
+  <div class="wrap">
+    <div class="s-eyebrow">Who you'll meet</div>
+    <h2 class="s-h2">Our student pastors</h2>
+    <div class="s-rule"></div>
+    <div class="m-people">
+      {% for name in students.leaders %}{% for p in staff %}{% if p.name == name %}
+      <div class="m-person">
+        {% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}" width="84" height="84">{% else %}<span class="m-initial" aria-hidden="true">{{ p.name | first }}</span>{% endif %}
+        <div><b>{{ p.name }}</b><span>{{ p.role }}</span></div>
+      </div>
+      {% endif %}{% endfor %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="s-band">
+  <div class="wrap">
+    <div>
+      <h2>New here? Just show up.</h2>
+      <p>Parents, questions about trips, camps or anything else? Call the church office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>.</p>
+    </div>
+    <div class="btn-row">
+      <a class="s-btn" href="{{ site.links.planVisit }}">Plan a visit</a>
+      <a class="s-btn outline" style="color:#fff;border-color:#fff" href="/campus-map/">Find the Harvester</a>
+    </div>
+  </div>
+</section>
+</div>
