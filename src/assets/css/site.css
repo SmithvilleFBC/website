@@ -487,3 +487,18 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .p-btn { display: inline-flex; align-items: center; min-height: 58px; padding: 0 32px; border-radius: 999px; background: var(--p-orange); color: var(--ink); font-weight: 600; font-size: 21px; }
 .p-btn:hover { background: #ffb340; color: var(--ink); }
 @media (max-width: 640px) { .p-enroll { padding: 30px; border-radius: 28px; } .p-art { max-width: 320px; margin: 0 auto; } .p-card { padding: 24px; } }
+
+/* ---------- Events page ---------- */
+.event-month { font-size: clamp(28px, 3.4vw, 36px); margin: 48px 0 18px; }
+.event-month:first-child { margin-top: 0; }
+.event-list { display: grid; gap: 16px; }
+.event { display: flex; gap: 24px; align-items: flex-start; background: var(--tint); border-radius: var(--radius); padding: 24px; }
+.event[hidden], .event-list[hidden], .event-month[hidden] { display: none; }
+.event-date { flex: 0 0 84px; text-align: center; background: var(--ink); color: #fff; border-radius: 16px; padding: 10px 0 12px; }
+.event-date span { display: block; font-weight: 700; font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: var(--green); }
+.event-date b { display: block; font-size: 40px; line-height: 1; }
+.event-body { flex: 1; min-width: 0; }
+.event-body h3 { font-size: 28px; margin-top: 4px; }
+.event-when { font-weight: 700; color: var(--blue); margin-top: 6px; }
+.event-body p + p { margin-top: 8px; }
+@media (max-width: 640px) { .event { flex-direction: column; gap: 14px; padding: 20px; } .event-date { flex: none; display: flex; gap: 10px; align-items: baseline; padding: 8px 16px; } .event-date b { font-size: 28px; } }

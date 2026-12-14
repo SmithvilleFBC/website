@@ -1,0 +1,56 @@
+---
+layout: layouts/base.njk
+title: Events
+section: events
+description: Upcoming events, mission trips and community days at First Baptist Church Smithville.
+---
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Events</div>
+    <div class="rule"></div>
+    <h1>What's<br>coming up</h1>
+    <p class="lead">Mission trips, community days and more. <b>We'd love for you to be part of it.</b></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {% set upcoming = events | upcomingEvents %}
+    {% set month = "" %}
+    {% for e in upcoming %}
+      {% if (e.start | eventMonth) != month %}
+        {% if month %}</div>{% endif %}
+        {% set month = e.start | eventMonth %}
+        <h2 class="event-month">{{ month }}</h2>
+        <div class="event-list">
+      {% endif %}
+      <article class="event" id="{{ e.id }}" data-last-day="{{ (e.end or e.start) | truncate(10, true, '') }}">
+        <div class="event-date" aria-hidden="true"><span>{{ e.start | eventMonthShort }}</span><b>{{ e.start | eventDayNum }}</b></div>
+        <div class="event-body">
+          {% if e.category %}<div class="eyebrow" style="font-size:14px">{{ e.category }}</div>{% endif %}
+          <h3>{{ e.title }}</h3>
+          <p class="event-when">{{ e | eventWhen }}{% if e.location %} · {{ e.location }}{% endif %}</p>
+          {% if e.description %}<p>{{ e.description }}</p>{% elif e.summary %}<p>{{ e.summary }}</p>{% endif %}
+          {% if e.registerUrl %}<div class="btn-row" style="margin-top:18px"><a class="btn btn-blue" href="{{ e.registerUrl }}">{{ e.registerLabel or "Register" }}</a></div>{% endif %}
+        </div>
+      </article>
+      {% if loop.last %}</div>{% endif %}
+    {% else %}
+      <p class="lead" style="margin-top:0">No events are posted right now. Check back soon!</p>
+    {% endfor %}
+    <p class="muted" style="margin-top:40px">Every Wednesday night there's something for the whole family. <a href="/#wednesdays">See Wednesday nights →</a></p>
+  </div>
+</section>
+<script>
+  // Hide events that ended since the site was last published.
+  (function () {
+    var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+    document.querySelectorAll('.event[data-last-day]').forEach(function (el) {
+      if (el.getAttribute('data-last-day') < today) el.hidden = true;
+    });
+    document.querySelectorAll('.event-list').forEach(function (list) {
+      if (!list.querySelector('.event:not([hidden])')) { list.hidden = true; var h = list.previousElementSibling; if (h) h.hidden = true; }
+    });
+  })();
+</script>
