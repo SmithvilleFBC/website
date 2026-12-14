@@ -8,15 +8,25 @@ const real = (v) => typeof v === "string" && v.trim() && !v.includes("[") && !v.
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
 const shortTime = (t) => t.replace(/:00 (AM|PM)$/, ":00").replace(/ (AM|PM)$/, "");
 
+// A series' title graphic (site.currentSeries.art, or .art on one of its
+// recent series), found by series name. Undefined when there isn't one.
+const seriesArt = (site, name) => {
+  const all = [site.currentSeries || {}, ...(site.currentSeries?.recent || [])];
+  const hit = all.find((x) => x.name && name && x.name.trim().toLowerCase() === name.trim().toLowerCase());
+  return hit && real(hit.art) ? hit.art : undefined;
+};
+
 // Same Resi player the website's Sermons page uses (see resiVideoId in eleventy.config.js).
 const latestVideo = (site) => {
   const m = site.latestMessage || {};
   if (!real(m.videoId) || !real(m.title) || !site.resi?.accountId) return [];
   const id = Buffer.from(`${site.resi.accountId}:${m.videoId}`).toString("base64");
+  const series = m.title.includes(":") ? m.title.split(":")[0].trim() : undefined;
   return [clean({
     title: m.title,
     date: real(m.date) ? m.date : undefined,
-    series: m.title.includes(":") ? m.title.split(":")[0].trim() : undefined,
+    series,
+    image: seriesArt(site, series),
     url: `https://control.resi.io/webplayer/video.html?id=${id}&type=library&autoplay=false`,
   })];
 };
@@ -58,9 +68,10 @@ export function render({ site, wednesday, events }) {
     currentSeries: clean({
       title: site.currentSeries.name,
       blurb: real(site.currentSeries.blurb) ? site.currentSeries.blurb : undefined,
+      image: real(site.currentSeries.art) ? site.currentSeries.art : undefined,
       url: site.currentSeries.url || watch,
     }),
-    moreSeries: (site.currentSeries.recent || []).map((s) => ({ title: s.name, url: s.url || watch })),
+    moreSeries: (site.currentSeries.recent || []).map((s) => clean({ title: s.name, image: real(s.art) ? s.art : undefined, url: s.url || watch })),
     // The app's "Latest videos" list: the same latest message the website's
     // Sermons page plays. The weekly podcast task updates latestMessage in
     // site.json, so the website and the app change together.
