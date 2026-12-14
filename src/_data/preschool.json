@@ -1,0 +1,11 @@
+{
+  "director": { "name": "Madison", "role": "Preschool Director", "email": "mvaden@smithvillefbc.org" },
+  "days": "Mondays & Wednesdays",
+  "hours": "7:45 am – 1:45 pm",
+  "ages": "18 months – 5 years",
+  "season": "August to May",
+  "where": "101 W. Church St.",
+  "tuition": "$200 a month or $2,000 for the year, paid through Brightwheel",
+  "fees": "Registration is $45 for new students ($30 returning), plus a $75 supply fee due before the first day.",
+  "register": "https://schools.mybrightwheel.com/sign-in?redirect_path=/admissions/packet/2af436ef-a66e-422d-a0d8-c84ae01b126b/fill?school_id=26e39abf-8a20-43e5-af0b-939f285b7fb7"
+}

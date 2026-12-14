@@ -1,0 +1,21 @@
+{
+  "contact": { "name": "Jennifer Herndon", "role": "Children's Director" },
+  "verse": { "text": "Leave the little children alone, and don't try to keep them from coming to me, because the kingdom of heaven belongs to such as these.", "ref": "Matthew 19:14 (CSB)" },
+  "wednesday": {
+    "season": "August through May, following the school calendar",
+    "details": [
+      "Supper for any kid who wants to come.",
+      "Bible study and memory work, then tracks: archery, badminton, basketball, crafts and more.",
+      "Vans can pick kids up and bring them home. Ask about it when you register."
+    ]
+  },
+  "sunday": [
+    { "time": "9:00 AM", "what": "Small groups", "who": "Nursery, toddlers, preschool and K–5th grade classes" },
+    { "time": "10:00 AM", "what": "FaithKids Worship", "who": "Pre-K through 3rd grade are dismissed from worship to their own service" }
+  ],
+  "camp": {
+    "name": "Centrikid",
+    "who": "3rd–5th grade",
+    "text": "A week of camp with Lifeway: worship, Bible study, recreation and track times. It ends with OMC, Organized Mass Chaos."
+  }
+}
