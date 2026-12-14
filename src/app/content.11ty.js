@@ -8,6 +8,19 @@ const real = (v) => typeof v === "string" && v.trim() && !v.includes("[") && !v.
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
 const shortTime = (t) => t.replace(/:00 (AM|PM)$/, ":00").replace(/ (AM|PM)$/, "");
 
+// Same Resi player the website's Sermons page uses (see resiVideoId in eleventy.config.js).
+const latestVideo = (site) => {
+  const m = site.latestMessage || {};
+  if (!real(m.videoId) || !real(m.title) || !site.resi?.accountId) return [];
+  const id = Buffer.from(`${site.resi.accountId}:${m.videoId}`).toString("base64");
+  return [clean({
+    title: m.title,
+    date: real(m.date) ? m.date : undefined,
+    series: m.title.includes(":") ? m.title.split(":")[0].trim() : undefined,
+    url: `https://control.resi.io/webplayer/video.html?id=${id}&type=library&autoplay=false`,
+  })];
+};
+
 export const data = {
   permalink: "/app/content.json",
   eleventyExcludeFromCollections: true,
@@ -48,7 +61,10 @@ export function render({ site, wednesday, events }) {
       url: site.currentSeries.url || watch,
     }),
     moreSeries: (site.currentSeries.recent || []).map((s) => ({ title: s.name, url: s.url || watch })),
-    episodes: [],
+    // The app's "Latest videos" list: the same latest message the website's
+    // Sermons page plays. The weekly podcast task updates latestMessage in
+    // site.json, so the website and the app change together.
+    episodes: latestVideo(site),
     events: (events || []).map(clean),
     weekly: [
       {
