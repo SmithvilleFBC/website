@@ -27,7 +27,7 @@
         </div>
       </div>
       <a href="{{ site.links.watchPage }}" {% if section == 'watch' %}aria-current="page"{% endif %}>Sermons</a>
-      <a href="{{ site.links.calendar }}">Events</a>
+      <a href="{{ site.links.calendar }}" {% if section == 'events' %}aria-current="page"{% endif %}>Events</a>
       <a href="{{ site.links.give }}">Give</a>
     </nav>
     <a class="live-btn" href="{{ site.links.watchPage }}#live"><span class="live-dot"></span>WATCH LIVE</a>
