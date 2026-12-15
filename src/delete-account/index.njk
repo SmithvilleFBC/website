@@ -1,0 +1,60 @@
+---
+layout: layouts/base.njk
+title: Delete your app account
+description: How to delete your account in the Smithville FBC app from Smithville First Baptist Church, and what happens to your information.
+---
+{# Google Play links to this page from the app's Data safety section ("delete account" link).
+   It must name the app and the developer as they appear on the store listing, and show how to ask for deletion. #}
+{% set mailto = "mailto:" + site.email + "?subject=" + ("Delete my Smithville FBC app account" | urlencode) + "&body=" + ("Please delete my Smithville FBC app account and the information tied to it.\n\nName:\nEmail I used to sign in:\n" | urlencode) %}
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Smithville FBC app</div>
+    <div class="rule"></div>
+    <h1>Delete your<br>app account</h1>
+    <p class="lead">This page is for the <b>Smithville FBC</b> app (SmithvilleFBC) from <b>Smithville First Baptist Church</b>, on Google Play and the App Store. You can ask us to delete your app account at any time.</p>
+  </div>
+</section>
+
+<section class="section" id="request">
+  <div class="wrap split" style="align-items:flex-start">
+    <div>
+      <div class="eyebrow">How to ask</div>
+      <div class="rule"></div>
+      <h2 class="h2">Send us an email</h2>
+      <p class="lead">Email <a href="{{ mailto }}"><b>{{ site.email }}</b></a> with the subject <b>"Delete my app account."</b> Send it from the email address you used to sign in to the app, or tell us that address in your message.</p>
+      <div class="btn-row" style="margin-top:22px">
+        <a class="btn btn-green" href="{{ mailto }}">Email a deletion request</a>
+      </div>
+      <p class="muted" style="margin-top:18px">You don't have to open or reinstall the app to do this. If you'd rather talk to someone, call the church office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>.</p>
+    </div>
+    <div class="callout">
+      <div class="eyebrow">What happens next</div>
+      <p class="big">Done within 30 days</p>
+      <p style="margin-top:14px">We'll reply to let you know we got your request, delete your account, and email you when it's finished. That takes no more than 30 days.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="grid grid-3" style="margin-top:0">
+      <div class="card">
+        <div class="eyebrow">What we delete</div>
+        <h2 style="font-size:26px;margin-top:6px">Your account and what's tied to it</h2>
+        <p>Your sign-in, your name and email, your profile, and anything saved to your account in the app. We also ask the company that runs the app for us to delete it from their systems.</p>
+      </div>
+      <div class="card">
+        <div class="eyebrow">What we keep</div>
+        <h2 style="font-size:26px;margin-top:6px">Giving records</h2>
+        <p>If you've given to the church, we keep a record of your gifts for the church's financial and tax records. Deleting your app account doesn't change your membership or contact information with the church. If you'd like that removed too, just say so in your email.</p>
+      </div>
+      <div class="card">
+        <div class="eyebrow">No account?</div>
+        <h2 style="font-size:26px;margin-top:6px">There's nothing to delete</h2>
+        <p>You don't need an account to use the app. If you only turned on notifications, you can turn them off in the app or in your phone's settings, and removing the app stops them too.</p>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:32px">Questions about your information? Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> or call <a href="{{ site.phoneLink }}">{{ site.phone }}</a>. We're glad to help.</p>
+  </div>
+</section>
