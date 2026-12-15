@@ -21,3 +21,5 @@
 /students           /students/               301
 /prek               /preschool/              301
 /preschool          /preschool/              301
+/facility-reservations   /facility-reservations/  301
+/harvester              /facility-reservations/#spaces  301
