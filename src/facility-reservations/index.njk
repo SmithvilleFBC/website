@@ -1,0 +1,195 @@
+---
+layout: layouts/base.njk
+title: Facility Reservations
+section: about
+description: Church members can reserve space at First Baptist Church Smithville for showers, parties, small groups and meetings, at no charge.
+---
+{% set f = facilities %}
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Facility reservations</div>
+    <div class="rule"></div>
+    <h1>Host your<br>gathering here</h1>
+    <p class="lead">Showers, birthday parties, small groups and meetings. <b>Church members can use most of our spaces at no charge.</b> The Harvester is open to everyone for a rental fee.</p>
+    <div class="btn-row">
+      <a class="btn btn-green" href="#request">Request a space</a>
+      <a class="btn btn-outline-light" href="#availability">Check availability</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <div class="rule"></div>
+    <h2 class="h2">Three easy steps</h2>
+    <ol class="steps">
+      <li><span class="step-n">1</span><div><h3>Pick a space</h3><p>See what each room holds and whether it has a kitchen.</p></div></li>
+      <li><span class="step-n">2</span><div><h3>Check the calendar</h3><p>Look for an open time on the date you want.</p></div></li>
+      <li><span class="step-n">3</span><div><h3>Send your request</h3><p>We'll reply within one business day with what you need to know for that space.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-tint" id="spaces">
+  <div class="wrap">
+    <div class="eyebrow">Our spaces</div>
+    <div class="rule"></div>
+    <h2 class="h2">Find the right room</h2>
+    <div class="grid grid-3 spaces">
+      {% for s in f.spaces %}
+      <article class="card card-top{% if s.form == 'harvester' %} blue{% endif %} space">
+        <div class="space-where">{{ s.where }}</div>
+        <h3>{{ s.name }}</h3>
+        <div class="space-facts">
+          <span class="fact">{% if '[' in s.size %}<span class="placeholder">{{ s.size }}</span>{% else %}{{ s.size }}{% endif %}</span>
+          {% if s.kitchen %}<span class="fact fact-green">Kitchen</span>{% endif %}
+        </div>
+        <p>{{ s.about }}</p>
+        <div class="space-act">
+          {% if s.form == 'harvester' %}<a href="#harvester">Rules &amp; prices →</a>
+          {% elif s.form == 'lec' %}<a href="{{ f.requestForm }}">Request this space →</a><br><a href="{{ site.phoneLink }}">Saturday? Call {{ site.phone }} →</a>
+          {% else %}<a href="{{ f.requestForm }}">Request this space →</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="muted" style="margin-top:24px;font-size:17px">Not sure where a building is? <a href="/campus-map/">See the campus map →</a></p>
+  </div>
+</section>
+
+<section class="section harv" id="harvester">
+  <div class="wrap">
+    <div class="eyebrow">The Harvester</div>
+    <div class="rule"></div>
+    <h2 class="h2">Renting the Harvester</h2>
+    <p class="lead">Room for 150, open to members and non-members. Set-up is included in every rental.</p>
+
+    <div class="fee-grid">
+      {% for g in f.harvester.fees %}
+      <div class="fee-card">
+        <h3>{{ g.who }}</h3>
+        {% for r in g.rows %}
+        <div class="fee-row">
+          <div class="fee-top"><span class="fee-label">{{ r.label }}</span><span class="fee-total">{{ r.total }}</span></div>
+          <p>{{ r.rent }} rental + {{ r.cleaning }} cleaning. {{ r.av }}.</p>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+    <p class="muted" style="margin-top:14px;font-size:16px">Prices as of {{ f.harvester.asOf }}. All-day rentals pay any extra AV hours on top of the total.</p>
+
+    <div class="split" style="align-items:flex-start;margin-top:56px">
+      <div>
+        <h3 class="harv-h3">How to reserve it</h3>
+        <ol class="steps steps-tight">
+          <li><span class="step-n">1</span><div><h3>Request 2 weeks ahead</h3><p>Fill out the <a href="{{ f.harvesterForm }}">Harvester request form</a> at least 2 weeks before your event. If it's approved, the church office will help you get ready.</p></div></li>
+          <li><span class="step-n">2</span><div><h3>Sign the waiver &amp; pay</h3><p>Fill out the online waiver agreement and pay your rental fees at least 2 weeks before the event. That's what secures your date.</p></div></li>
+          <li><span class="step-n">3</span><div><h3>Plan your set-up</h3><p>Choose a set-up layout with the church, and confirm your decorating and set-up times with the church secretary and custodian. Extra set-up may cost more.</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="harv-h3">Sound &amp; screens</h3>
+        <p style="margin-top:10px">Only church-approved AV techs can run the Harvester's sound and video. If you need them, arrange an approved tech through the church secretary.</p>
+        <h3 class="harv-h3" style="margin-top:34px">Who gets the date first</h3>
+        <p style="margin-top:10px">Every use of the Harvester needs a reservation. When requests overlap, they're filled in this order:</p>
+        <ol class="prio">
+          {% for p in f.harvester.priority %}<li>{{ p }}</li>{% endfor %}
+        </ol>
+      </div>
+    </div>
+    <div class="btn-row" style="margin-top:40px">
+      <a class="btn btn-blue" href="{{ f.harvesterForm }}">Request the Harvester</a>
+      <a class="btn btn-outline" href="#availability" data-cal="cal-tab-2">Check its calendar</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="availability">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Availability</div>
+        <div class="rule"></div>
+        <h2 class="h2">Check the calendar</h2>
+      </div>
+      <div class="filters cal-tabs" role="tablist" aria-label="Choose a calendar">
+        {% for c in f.calendars %}
+        <button type="button" role="tab" id="cal-tab-{{ loop.index }}" aria-controls="cal-{{ loop.index }}" aria-selected="{{ 'true' if loop.first else 'false' }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ c.name }}</button>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="cal-box">
+      {% for c in f.calendars %}
+      <div class="cal-panel" id="cal-{{ loop.index }}" role="tabpanel" aria-labelledby="cal-tab-{{ loop.index }}"{% if not loop.first %} hidden{% endif %}>
+        <iframe title="{{ c.name }} reservation calendar" loading="lazy"
+          data-month="https://calendar.google.com/calendar/embed?src={{ c.id | urlencode }}&ctz=America%2FChicago&wkst=1&bgcolor=%23ffffff&showTitle=0&showPrint=0&showCalendars=0&showTz=0&mode=MONTH"
+          data-agenda="https://calendar.google.com/calendar/embed?src={{ c.id | urlencode }}&ctz=America%2FChicago&wkst=1&bgcolor=%23ffffff&showTitle=0&showPrint=0&showCalendars=0&showTz=0&mode=AGENDA"
+          src="https://calendar.google.com/calendar/embed?src={{ c.id | urlencode }}&ctz=America%2FChicago&wkst=1&bgcolor=%23ffffff&showTitle=0&showPrint=0&showCalendars=0&showTz=0&mode=MONTH"></iframe>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="muted" style="margin-top:18px;font-size:17px">The Café, Activities Building and Chapel aren't on a public calendar yet. Send your request and we'll check the date for you.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split" style="align-items:flex-start">
+    <div>
+      <div class="eyebrow">Before you request</div>
+      <div class="rule"></div>
+      <h2 class="h2">Good to know</h2>
+      <p class="lead">A few guidelines keep everyone safe and our spaces ready for Sunday.</p>
+    </div>
+    <div class="rows">
+      <div><h3>Members reserve</h3><p>Because of liability, reservations are made by active, regularly attending members. Friends and family are welcome under your reservation, and you're responsible for the space while you're there. (The Harvester is the exception: <a href="#harvester">anyone can rent it</a>.)</p></div>
+      <div><h3>Two adults with kids</h3><p>If anyone under 18 is there, two adults must be present the whole time.</p></div>
+      <div><h3>Stage, sound and screens</h3><p>The stage is off-limits unless you ask for it on the form. Microphones or PA may cost extra.</p></div>
+      <div><h3>Recurring events</h3><p>Meeting every week or month? Let us know on the form, and the office will confirm the dates with you.</p></div>
+      <div><h3>School teams &amp; booster clubs</h3><p>Please call the office {{ f.officeHours }}, at <a href="{{ site.phoneLink }}">{{ site.phone }}</a> to finish your reservation.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="request">
+  <div class="wrap">
+    <div class="callout reserve">
+      <div>
+        <div class="eyebrow">Ready to reserve?</div>
+        <div class="big">Send your request</div>
+        <p>Tell us the date, time, space and how many people you're expecting. We'll get back to you within one business day. For the Harvester, send your request at least 2 weeks ahead.</p>
+      </div>
+      <div class="reserve-acts">
+        <a class="btn btn-green" href="{{ f.requestForm }}">Request a space</a>
+        <a class="btn btn-outline-light" href="{{ f.harvesterForm }}">Request the Harvester</a>
+        <p>LEC on a Saturday? Call <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
+      </div>
+    </div>
+    <p style="margin-top:28px;font-size:18px;text-align:center">Questions? Call <a href="{{ site.phoneLink }}">{{ site.phone }}</a> or <a href="mailto:{{ f.officeEmail }}?subject=Facility%20Question">email the church office</a>.</p>
+  </div>
+</section>
+
+<script>
+  // Calendar tabs, and the agenda view on phones (the month grid is too small there)
+  (function () {
+    var tabs = document.querySelectorAll('.cal-tabs [role="tab"]');
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        tabs.forEach(function (o) {
+          var on = o === t;
+          o.setAttribute('aria-selected', on ? 'true' : 'false');
+          o.setAttribute('aria-pressed', on ? 'true' : 'false');
+          document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+        });
+      });
+    });
+    document.querySelectorAll('[data-cal]').forEach(function (a) {
+      a.addEventListener('click', function () { var t = document.getElementById(a.getAttribute('data-cal')); if (t) t.click(); });
+    });
+    if (window.matchMedia('(max-width: 640px)').matches) {
+      document.querySelectorAll('.cal-panel iframe').forEach(function (f) { f.src = f.getAttribute('data-agenda'); });
+    }
+  })();
+</script>
