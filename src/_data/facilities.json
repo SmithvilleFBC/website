@@ -4,8 +4,14 @@
   "officeEmail": "jgendreau@smithvillefbc.org",
   "officeHours": "weekdays, 9:00 AM–2:00 PM",
   "calendars": [
-    { "name": "The LEC", "id": "c_t0ll2j7q0o28sf91dkoq3345ks@group.calendar.google.com" },
-    { "name": "The Harvester", "id": "c_cbf97e0823a5b194ae02e6c720faef81a2dc369b184679144e7f025955ebc605@group.calendar.google.com" }
+    {
+      "name": "The LEC",
+      "id": "c_t0ll2j7q0o28sf91dkoq3345ks@group.calendar.google.com"
+    },
+    {
+      "name": "The Harvester",
+      "id": "c_cbf97e0823a5b194ae02e6c720faef81a2dc369b184679144e7f025955ebc605@group.calendar.google.com"
+    }
   ],
   "spaces": [
     {
@@ -27,18 +33,18 @@
     {
       "name": "The Harvester",
       "where": "W. Walnut St, across from the LEC",
-      "size": "[How many it holds]",
+      "size": "Holds 150",
       "kitchen": null,
-      "about": "Home of FBC Students. It has its own calendar and its own request form.",
+      "about": "Open to members and non-members, with rental fees. It has its own calendar, request form and rules.",
       "form": "harvester"
     },
     {
       "name": "The LEC",
       "where": "201 W. Church St",
-      "size": "Saturdays only",
+      "size": "Not Wed or Sun AM",
       "kitchen": null,
-      "about": "Call the office to reserve it. The room is set for Sunday worship, so you'll need 5–10 people to set the chairs back up, with a Chair Team member there. Groups over 50 pay a $100 cleaning fee.",
-      "form": "office"
+      "about": "Available any day except Wednesdays and Sunday mornings (before noon). Saturdays take extra planning because that's when we set the chairs out for Sunday, so call the office for a Saturday. Groups over 50 pay a $100 cleaning fee.",
+      "form": "lec"
     },
     {
       "name": "The Chapel",
@@ -48,5 +54,56 @@
       "about": "Reserved for weddings and funerals only.",
       "form": "request"
     }
-  ]
+  ],
+  "harvester": {
+    "asOf": "February 1, 2026",
+    "waiverForm": "#TODO-harvester-waiver",
+    "fees": [
+      {
+        "who": "Members",
+        "rows": [
+          {
+            "label": "4 hours",
+            "rent": "$350",
+            "cleaning": "$100",
+            "total": "$450",
+            "av": "AV included if needed"
+          },
+          {
+            "label": "All day",
+            "rent": "$650",
+            "cleaning": "$100",
+            "total": "$750",
+            "av": "4 hours of AV included, then $25/hour"
+          }
+        ]
+      },
+      {
+        "who": "Non-members",
+        "rows": [
+          {
+            "label": "4 hours",
+            "rent": "$650",
+            "cleaning": "$100",
+            "total": "$750",
+            "av": "AV included if needed"
+          },
+          {
+            "label": "All day",
+            "rent": "$1,250",
+            "cleaning": "$100",
+            "total": "$1,350",
+            "av": "4 hours of AV included, then $25/hour"
+          }
+        ]
+      }
+    ],
+    "priority": [
+      "Full church ministry events",
+      "Specific ministry events (Students, FaithKids, Women's, Men's, Discipleship, small group gatherings)",
+      "Member rentals",
+      "Non-member rentals",
+      "Church meetings (D-Groups, committees)"
+    ]
+  }
 }

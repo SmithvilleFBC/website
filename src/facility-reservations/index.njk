@@ -11,7 +11,7 @@ description: Church members can reserve space at First Baptist Church Smithville
     <div class="eyebrow">Facility reservations</div>
     <div class="rule"></div>
     <h1>Host your<br>gathering here</h1>
-    <p class="lead">Showers, birthday parties, small groups and meetings. <b>Church members can use our spaces at no charge.</b></p>
+    <p class="lead">Showers, birthday parties, small groups and meetings. <b>Church members can use most of our spaces at no charge.</b> The Harvester is open to everyone for a rental fee.</p>
     <div class="btn-row">
       <a class="btn btn-green" href="#request">Request a space</a>
       <a class="btn btn-outline-light" href="#availability">Check availability</a>
@@ -39,7 +39,7 @@ description: Church members can reserve space at First Baptist Church Smithville
     <h2 class="h2">Find the right room</h2>
     <div class="grid grid-3 spaces">
       {% for s in f.spaces %}
-      <article class="card card-top{% if s.form == 'office' %} blue{% endif %} space">
+      <article class="card card-top{% if s.form == 'harvester' %} blue{% endif %} space">
         <div class="space-where">{{ s.where }}</div>
         <h3>{{ s.name }}</h3>
         <div class="space-facts">
@@ -48,8 +48,8 @@ description: Church members can reserve space at First Baptist Church Smithville
         </div>
         <p>{{ s.about }}</p>
         <div class="space-act">
-          {% if s.form == 'harvester' %}<a href="{{ f.harvesterForm }}">Request the Harvester →</a>
-          {% elif s.form == 'office' %}<a href="{{ site.phoneLink }}">Call {{ site.phone }} →</a>
+          {% if s.form == 'harvester' %}<a href="#harvester">Rules &amp; prices →</a>
+          {% elif s.form == 'lec' %}<a href="{{ f.requestForm }}">Request this space →</a><br><a href="{{ site.phoneLink }}">Saturday? Call {{ site.phone }} →</a>
           {% else %}<a href="{{ f.requestForm }}">Request this space →</a>{% endif %}
         </div>
       </article>
@@ -59,7 +59,55 @@ description: Church members can reserve space at First Baptist Church Smithville
   </div>
 </section>
 
-<section class="section" id="availability">
+<section class="section harv" id="harvester">
+  <div class="wrap">
+    <div class="eyebrow">The Harvester</div>
+    <div class="rule"></div>
+    <h2 class="h2">Renting the Harvester</h2>
+    <p class="lead">Room for 150, open to members and non-members. Set-up is included in every rental.</p>
+
+    <div class="fee-grid">
+      {% for g in f.harvester.fees %}
+      <div class="fee-card">
+        <h3>{{ g.who }}</h3>
+        {% for r in g.rows %}
+        <div class="fee-row">
+          <div class="fee-top"><span class="fee-label">{{ r.label }}</span><span class="fee-total">{{ r.total }}</span></div>
+          <p>{{ r.rent }} rental + {{ r.cleaning }} cleaning. {{ r.av }}.</p>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+    <p class="muted" style="margin-top:14px;font-size:16px">Prices as of {{ f.harvester.asOf }}. All-day rentals pay any extra AV hours on top of the total.</p>
+
+    <div class="split" style="align-items:flex-start;margin-top:56px">
+      <div>
+        <h3 class="harv-h3">How to reserve it</h3>
+        <ol class="steps steps-tight">
+          <li><span class="step-n">1</span><div><h3>Request 2 weeks ahead</h3><p>Fill out the <a href="{{ f.harvesterForm }}">Harvester request form</a> at least 2 weeks before your event. If it's approved, the church office will help you get ready.</p></div></li>
+          <li><span class="step-n">2</span><div><h3>Sign the waiver &amp; pay</h3><p>Fill out the online waiver agreement and pay your rental fees at least 2 weeks before the event. That's what secures your date.</p></div></li>
+          <li><span class="step-n">3</span><div><h3>Plan your set-up</h3><p>Choose a set-up layout with the church, and confirm your decorating and set-up times with the church secretary and custodian. Extra set-up may cost more.</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="harv-h3">Sound &amp; screens</h3>
+        <p style="margin-top:10px">Only church-approved AV techs can run the Harvester's sound and video. If you need them, arrange an approved tech through the church secretary.</p>
+        <h3 class="harv-h3" style="margin-top:34px">Who gets the date first</h3>
+        <p style="margin-top:10px">Every use of the Harvester needs a reservation. When requests overlap, they're filled in this order:</p>
+        <ol class="prio">
+          {% for p in f.harvester.priority %}<li>{{ p }}</li>{% endfor %}
+        </ol>
+      </div>
+    </div>
+    <div class="btn-row" style="margin-top:40px">
+      <a class="btn btn-blue" href="{{ f.harvesterForm }}">Request the Harvester</a>
+      <a class="btn btn-outline" href="#availability" data-cal="cal-tab-2">Check its calendar</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="availability">
   <div class="wrap">
     <div class="section-head">
       <div>
@@ -87,7 +135,7 @@ description: Church members can reserve space at First Baptist Church Smithville
   </div>
 </section>
 
-<section class="section section-tint">
+<section class="section">
   <div class="wrap split" style="align-items:flex-start">
     <div>
       <div class="eyebrow">Before you request</div>
@@ -96,7 +144,7 @@ description: Church members can reserve space at First Baptist Church Smithville
       <p class="lead">A few guidelines keep everyone safe and our spaces ready for Sunday.</p>
     </div>
     <div class="rows">
-      <div><h3>Members reserve</h3><p>Because of liability, reservations are made by active, regularly attending members. Friends and family are welcome under your reservation, and you're responsible for the space while you're there.</p></div>
+      <div><h3>Members reserve</h3><p>Because of liability, reservations are made by active, regularly attending members. Friends and family are welcome under your reservation, and you're responsible for the space while you're there. (The Harvester is the exception: <a href="#harvester">anyone can rent it</a>.)</p></div>
       <div><h3>Two adults with kids</h3><p>If anyone under 18 is there, two adults must be present the whole time.</p></div>
       <div><h3>Stage, sound and screens</h3><p>The stage is off-limits unless you ask for it on the form. Microphones or PA may cost extra.</p></div>
       <div><h3>Recurring events</h3><p>Meeting every week or month? Let us know on the form, and the office will confirm the dates with you.</p></div>
@@ -105,18 +153,18 @@ description: Church members can reserve space at First Baptist Church Smithville
   </div>
 </section>
 
-<section class="section" id="request">
+<section class="section section-tint" id="request">
   <div class="wrap">
     <div class="callout reserve">
       <div>
         <div class="eyebrow">Ready to reserve?</div>
         <div class="big">Send your request</div>
-        <p>Tell us the date, time, space and how many people you're expecting. We'll get back to you within one business day.</p>
+        <p>Tell us the date, time, space and how many people you're expecting. We'll get back to you within one business day. For the Harvester, send your request at least 2 weeks ahead.</p>
       </div>
       <div class="reserve-acts">
         <a class="btn btn-green" href="{{ f.requestForm }}">Request a space</a>
         <a class="btn btn-outline-light" href="{{ f.harvesterForm }}">Request the Harvester</a>
-        <p>For the LEC, call <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
+        <p>LEC on a Saturday? Call <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
       </div>
     </div>
     <p style="margin-top:28px;font-size:18px;text-align:center">Questions? Call <a href="{{ site.phoneLink }}">{{ site.phone }}</a> or <a href="mailto:{{ f.officeEmail }}?subject=Facility%20Question">email the church office</a>.</p>
@@ -136,6 +184,9 @@ description: Church members can reserve space at First Baptist Church Smithville
           document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
         });
       });
+    });
+    document.querySelectorAll('[data-cal]').forEach(function (a) {
+      a.addEventListener('click', function () { var t = document.getElementById(a.getAttribute('data-cal')); if (t) t.click(); });
     });
     if (window.matchMedia('(max-width: 640px)').matches) {
       document.querySelectorAll('.cal-panel iframe').forEach(function (f) { f.src = f.getAttribute('data-agenda'); });

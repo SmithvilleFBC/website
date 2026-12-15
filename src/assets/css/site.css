@@ -525,3 +525,18 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .reserve-acts p { margin-top: 4px; font-size: 17px; text-align: center; }
 .reserve-acts a:not(.btn) { color: #fff; text-decoration: underline; }
 @media (max-width: 640px) { .cal-panel iframe { height: 520px; } .callout.reserve { padding: 30px; } .reserve-acts { width: 100%; } }
+.fee-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 36px; }
+.fee-card { background: var(--tint); border-radius: var(--radius); padding: 26px; }
+.fee-card h3 { font-size: 26px; }
+.fee-row { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.fee-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.fee-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.fee-label { font-weight: 700; font-size: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+.fee-total { font-weight: 700; font-size: 40px; line-height: 1; }
+.fee-row p { font-size: 16px; margin-top: 6px; color: var(--ink-soft); }
+.harv-h3 { font-size: 26px; }
+.steps-tight { grid-template-columns: none; margin-top: 18px; gap: 12px; }
+.steps-tight li { padding: 20px; }
+.prio { margin: 14px 0 0; padding-left: 24px; font-size: 18px; }
+.prio li { padding: 4px 0; }
+.prio li::marker { font-weight: 700; color: var(--blue); }
