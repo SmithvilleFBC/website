@@ -1477,6 +1477,8 @@
       "date": "2025-12-14",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "15854316-f5b0-11f1-87c3-733d415ba2ce",
+      "art": "/assets/img/sermons/lottie-moon.jpg",
+      "artAlt": "International Mission Board logo.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -1524,6 +1526,8 @@
       "date": "2025-11-30",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "bfd8b33f-f5bd-11f1-853d-15c2c248da22",
+      "art": "/assets/img/sermons/gideon-sunday.jpg",
+      "artAlt": "The Gideons International logo.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -1620,6 +1624,8 @@
       "date": "2025-10-26",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "dd804137-f5bd-11f1-a3bf-dbeb97f826a0",
+      "art": "/assets/img/sermons/awakening-2025.jpg",
+      "artAlt": "Awakening graphic: “good days,” 1 Peter 3:10-12, October 24-26, with a rising sun and the weekend’s speakers.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -1988,6 +1994,8 @@
       "scripture": "Matthew",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "0fdf4e18-f5be-11f1-a3bf-916b555aa8af",
+      "art": "/assets/img/sermons/camp-sunday-2025.jpg",
+      "artAlt": "Camp graphic: “Into the Light: owning your faith” in a bright living room.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -2307,6 +2315,8 @@
       "scripture": "Romans",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "e36273aa-f5b2-11f1-a3bf-e9db67c7f948",
+      "art": "/assets/img/sermons/easter-2025.jpg",
+      "artAlt": "Easter graphic: “Newness of Life, Easter” with grave cloths in the grass.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -2431,6 +2441,8 @@
       "scripture": "John",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "20b351ad-f5be-11f1-a3bf-ed30a80cc5af",
+      "art": "/assets/img/sermons/for-god-so-loved.jpg",
+      "artAlt": "Graphic: “For God So Loved, John 3:16” on black.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -2689,6 +2701,8 @@
       "slug": "lottie-moon-sunday-2024-12-01",
       "date": "2024-12-01",
       "videoId": "3f0acdd2-f5be-11f1-853d-9163cec483b5",
+      "art": "/assets/img/sermons/lottie-moon.jpg",
+      "artAlt": "International Mission Board logo.",
       "questions": [
         {
           "label": "Icebreaker",
@@ -2859,7 +2873,9 @@
       "date": "2024-07-28",
       "scripture": "Ephesians",
       "speaker": "Jordan Atnip",
-      "videoId": "4fcee5af-f5b9-11f1-853d-9f0d0691c8da"
+      "videoId": "4fcee5af-f5b9-11f1-853d-9f0d0691c8da",
+      "art": "/assets/img/sermons/fbc-students.jpg",
+      "artAlt": "SmithvilleFBC Students logo."
     },
     {
       "title": "All The Saints",
@@ -2984,7 +3000,9 @@
     {
       "title": "Sozo Children's Choir",
       "date": "2024-04-07",
-      "videoId": "d55d520d-f5be-11f1-a3bf-65611e98beff"
+      "videoId": "d55d520d-f5be-11f1-a3bf-65611e98beff",
+      "art": "/assets/img/sermons/sozo-childrens-choir.jpg",
+      "artAlt": "Sozo Children’s Choir logo: three children dancing and drumming."
     },
     {
       "title": "Salvation",
@@ -3084,7 +3102,9 @@
       "title": "Walking With God",
       "date": "2023-12-31",
       "scripture": "Ephesians",
-      "videoId": "0638a4c9-f5bf-11f1-853d-413b72e4a1d1"
+      "videoId": "0638a4c9-f5bf-11f1-853d-413b72e4a1d1",
+      "art": "/assets/img/sermons/walking-with-god.jpg",
+      "artAlt": "Graphic: “Walking With God” on a colorful pattern."
     },
     {
       "title": "Christmas: A Gift of Love",
@@ -3174,7 +3194,9 @@
       "title": "I Will",
       "date": "2023-10-01",
       "scripture": "1 Thessalonians",
-      "videoId": "db29e398-f5bf-11f1-87c3-1b3f1a7dccb6"
+      "videoId": "db29e398-f5bf-11f1-87c3-1b3f1a7dccb6",
+      "art": "/assets/img/sermons/1-thessalonians-standing-firm.jpg",
+      "artAlt": "Graphic: “The Book of 1 Thessalonians: Standing Firm” with a man on a cliff."
     },
     {
       "title": "Power",
@@ -3331,7 +3353,9 @@
       "slug": "sunday-morning-worship-2023-05-21",
       "date": "2023-05-21",
       "scripture": "Matthew",
-      "videoId": "b6b241b4-f5bf-11f1-87c3-41d11e25e71b"
+      "videoId": "b6b241b4-f5bf-11f1-87c3-41d11e25e71b",
+      "art": "/assets/img/sermons/fbc-students.jpg",
+      "artAlt": "SmithvilleFBC Students logo."
     },
     {
       "title": "Complete Joy",
