@@ -11,7 +11,7 @@ eleventyComputed:
   description: "{% if m.series %}{{ m.series }}: {% endif %}{{ m.title }} {% if m.scripture %}({{ m.scripture }}), {% endif %}{% if m.speaker %}{{ m.speaker }}, {% endif %}{{ m.date | sermonDate }}. Watch or listen, with discussion questions."
 ---
 {#- One page per sermon in src/_data/sermons.json. Video plays from Resi; audio comes from the podcast episode with the same "Series: Title". -#}
-{%- set s = sermons.series | seriesInfo(m.series) -%}
+{%- set s = sermons.series | seriesInfo(m.series or 'Standalone Sermons') -%}
 {%- set hasVideo = m.videoId and site.resi.accountId -%}
 <section class="section sermon">
   <div class="wrap">

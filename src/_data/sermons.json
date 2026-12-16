@@ -7,8 +7,123 @@
       "artAlt": "Series graphic: the word BORN above a manger, with the line “The King Has Come.”"
     },
     {
+      "name": "Better",
+      "art": "/assets/img/series/better.jpg",
+      "artAlt": "Series graphic: “Better” in gold brush lettering, with “Jesus is greater,” on white marble."
+    },
+    {
+      "name": "Strong & Courageous",
+      "art": "/assets/img/series/strong-courageous.jpg",
+      "artAlt": "Series graphic: “Strong and Courageous” in white letters on a dark, weathered background."
+    },
+    {
+      "name": "Firm Foundations",
+      "art": "/assets/img/series/firm-foundations.jpg",
+      "artAlt": "Series graphic: “Firm Foundations: purpose & values” over blueprints and wooden stairs."
+    },
+    {
+      "name": "Letter to You",
+      "art": "/assets/img/series/letter-to-you.jpg",
+      "artAlt": "Series graphic: “The Book of 1 Peter: Letter to You” beside an open Bible."
+    },
+    {
+      "name": "Complete Joy",
+      "art": "/assets/img/series/complete-joy.jpg",
+      "artAlt": "Series graphic: “The Book of Complete Joy, 1 John” in glowing neon on a red background."
+    },
+    {
+      "name": "Fan to Flame",
+      "art": "/assets/img/series/fan-to-flame.jpg",
+      "artAlt": "Series graphic: “Holy Spirit: the gift of the Spirit” with a white dove and golden flames."
+    },
+    {
+      "name": "Revival of Grace",
+      "art": "/assets/img/series/revival-of-grace.jpg",
+      "artAlt": "Series graphic: “Revival of Grace,” with the words grace and mercy, in teal on a dark background."
+    },
+    {
+      "name": "The Gift of Christmas",
+      "art": "/assets/img/series/the-gift-of-christmas.jpg",
+      "artAlt": "Series graphic: “The Gift of Christmas” in gold script with presents and stars on red."
+    },
+    {
+      "name": "Find Your Place",
+      "art": "/assets/img/series/find-your-place.jpg",
+      "artAlt": "Series graphic: “Find Your Place” in a diamond with Matthew 22:37-40 around it, on an orange and blue gradient."
+    },
+    {
+      "name": "Exodus",
+      "art": "/assets/img/series/exodus.jpg",
+      "artAlt": "Series graphic: “Exodus: many paths, only one way” with a winding path leading to a cross."
+    },
+    {
+      "name": "All the Saints",
+      "art": "/assets/img/series/all-the-saints.jpg",
+      "artAlt": "Series graphic: “All the Saints: the book of Philippians” in gold over faint blueprints."
+    },
+    {
+      "name": "Not the End",
+      "art": "/assets/img/series/not-the-end.jpg",
+      "artAlt": "Series graphic: “This is not the end” above an open tomb at sunrise."
+    },
+    {
+      "name": "Legacy",
+      "art": "/assets/img/series/legacy.jpg",
+      "artAlt": "Series graphic: “Legacy, SmithvilleFBC” over green mountains, with the word Joshua along the edges."
+    },
+    {
+      "name": "Path to the King",
+      "art": "/assets/img/series/path-to-the-king.jpg",
+      "artAlt": "Series graphic: “The Path to the King” with the name Jesus and a crown in gold on dark leather."
+    },
+    {
+      "name": "Multiply",
+      "art": "/assets/img/series/multiply.jpg",
+      "artAlt": "Series graphic: “Multiply: God's mandate for my life” on a soft sunrise background."
+    },
+    {
+      "name": "FaithIRL",
+      "art": "/assets/img/series/faithirl.jpg",
+      "artAlt": "Series graphic: “FaithIRL: a study on the book of James” with a city collage."
+    },
+    {
+      "name": "Ignite",
+      "art": "/assets/img/series/ignite.jpg",
+      "artAlt": "Series graphic: “Ignite Conference 2025” on a light background with the shape of Tennessee."
+    },
+    {
+      "name": "Redo",
+      "art": "/assets/img/series/redo.jpg",
+      "artAlt": "Series graphic: “Redo: study of Nehemiah” in black and white block letters."
+    },
+    {
+      "name": "Love My Church",
+      "art": "/assets/img/series/love-my-church.jpg",
+      "artAlt": "Series graphic: “I love my church,” with a group of church members smiling together."
+    },
+    {
+      "name": "Signs of Jesus",
+      "art": "/assets/img/series/signs-of-jesus.jpg",
+      "artAlt": "Series graphic: “The Signs of Jesus” with a brushstroke figure on white."
+    },
+    {
+      "name": "Pursuing the King",
+      "art": "/assets/img/series/pursuing-the-king.jpg",
+      "artAlt": "Series graphic: “Pursuing the King” over the silhouettes of wise men on camels."
+    },
+    {
+      "name": "Back to Basics",
+      "art": "/assets/img/series/back-to-basics.jpg",
+      "artAlt": "Series graphic: “Back to Basics: simplifying your spiritual life” on a desk sketch."
+    },
+    {
+      "name": "Standalone Sermons",
+      "art": "/assets/img/series/standalone-sermons.jpg",
+      "artAlt": "Smithville First Baptist Church logo with “Love God, Love Others.”"
+    },
+    {
       "name": "When In Romans",
-      "art": "https://lib.resi.media/dc795a20-7897-4af9-b40c-b4c373a594ed/thumbnails/d114bda7-4eb5-4f76-bb75-3d4fb9eda850.jpg",
+      "art": "/assets/img/series/when-in-romans.jpg",
       "artAlt": "Series graphic: “When In Romans, series on the foundations of the gospel” between Roman columns under a blue sky."
     }
   ],
@@ -812,8 +927,7 @@
       ]
     },
     {
-      "title": "Sunday Morning Worship",
-      "slug": "sunday-morning-worship-2026-05-24",
+      "title": "Memorial Day Weekend Service: What Will I Leave Behind?",
       "date": "2026-05-24",
       "speaker": "Bro. Bill Robertson",
       "videoId": "9041a0d5-f5bd-11f1-853d-fbb589fe9c07",
@@ -1284,7 +1398,7 @@
       ]
     },
     {
-      "title": "Prayer & Meditation(Time with God",
+      "title": "Prayer & Meditation (Time with God)",
       "series": "Back to Basics",
       "date": "2026-01-04",
       "scripture": "Matthew",
@@ -1459,7 +1573,22 @@
       "date": "2025-11-09",
       "scripture": "John 6:1-15",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "954348e2-f5b0-11f1-87c3-8bb5d394e940"
+      "videoId": "954348e2-f5b0-11f1-87c3-8bb5d394e940",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about someone offering you pickled fish and cheap barley bread for lunch. What is the most unusual or least appealing meal someone has ever offered you, and how did you react?"
+        },
+        "In John 6:1–7, Jesus tests Philip by asking where they could buy bread for the huge crowd, and Philip immediately calculates that eight months' wages wouldn't even buy each person a single bite. Why do you think Philip's first instinct was to analyze the problem through human logic and financial limitation, and what would that challenge have looked like to the original disciples on that hillside?",
+        "Pastor Chad pointed out that we often treat God as though He is bound by natural laws, logic, and human limitations. In what areas of modern life or culture do you notice people most frequently dismissing spiritual faith in favor of strict logic and calculated outcomes?",
+        "When Andrew brought forward the boy with five barley loaves and two small pickled fish, he asked, \"What are they to so many?\" When you face overwhelming situations, what \"small\" or seemingly inadequate resources are you most tempted to overlook or discount as useless?",
+        "In Luke 9:16, the text notes that Jesus didn't make piles of food appear out of nowhere; instead, \"He kept giving them to the disciples to set before the crowd.\" How does the reality of continuous, step-by-step provision change the way you view relying on God in times of scarcity or fatigue?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on this foundational principle shared by Pastor Chad. Consider what situation or responsibility you are currently holding onto with your own strength. Pastor Chad described genuine surrender not as making a deal with God while keeping our own terms, but as raising our hands and saying, \"I have no rights.. everything about who I am is now yours.\" Where in your life right now are you finding it hardest to truly surrender control—such as personal finances, work, or family?"
+        },
+        "How might Jesus be inviting you this week to place your specific \"Goliath\" or \"crowd of 5,000\" into His hands, and what is one concrete, actionable step you will take to surrender that outcome to Him?"
+      ]
     },
     {
       "title": "Healing at Pool",
@@ -1467,13 +1596,46 @@
       "date": "2025-11-02",
       "scripture": "John 5:1-11",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "5f3a0421-f5b1-11f1-a3bf-f17ce5bbc88d"
+      "videoId": "5f3a0421-f5b1-11f1-a3bf-f17ce5bbc88d",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about the absurdity of ordering a \"frozen hot chocolate\" and how passionate people can get over college football rivalries. What is a harmless cultural obsession, silly food trend, or sports loyalty that you or someone in your family takes way too seriously?"
+        },
+        "In John 5:1–9, a man waits by the pool of Bethesda for 38 years, putting his hope in a superstition that stirring waters would heal whoever stepped in first. When you look at our broader culture today—politics, career advancement, financial security, or social systems—where do you see people placing a similar kind of \"misplaced faith\" in things that promise relief but never truly fix the root problem?",
+        "Pastor Chad connected the man's 38 years of disability to Deuteronomy 2:14, where Israel wandered for 38 years because they trusted only in what they could physically see and manage rather than trusting God. When life feels stagnant or uncertain, what tangible, visible \"crutches\" are you most tempted to rely on instead of leaning on unseen faith?",
+        "The religious leaders in this passage completely overlooked a life-changing miracle because the healed man carried his mat on the Sabbath, violating their extra rules. Why is it so easy for religious or well-meaning people to become more protective of rules and systems than compassionate toward broken human beings?",
+        "After healing the man physically, Jesus sought him out in the temple to address his spiritual condition, showing that his ultimate purpose was not just temporal relief, but eternal restoration. How does realizing that Jesus cares about both your daily burdens and your eternal soul shift the way you bring your struggles to Him?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to reflect on the words of Hebrews 11:1. Quietly ask yourself: What is my personal \"pool of Bethesda\"—a routine, status, or circumstance I keep waiting on to make me feel whole?",
+          "ref": "Hebrews 11:1"
+        },
+        "Pastor Chad outlined the church's discipleship rhythm as three simple words: Live (worshiping God in everyday life), Grow (deepening through Scripture, prayer, and small groups), and Go (taking action to love and serve others). Looking honestly at your current walk, which of these three areas is flourishing, and which one needs a intentional reset?",
+        "In light of Jesus’ call to both \"love God and love others,\" Pastor Chad challenged the church to step up tangibly—like providing soup for community families in need during a government shutdown. How might Jesus be inviting you this week to pick up your mat, leave behind passive waiting, and actively serve someone who is hurting or in need right in your own community?"
+      ]
     },
     {
       "title": "Awakening Sunday",
       "date": "2025-10-26",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "dd804137-f5bd-11f1-a3bf-dbeb97f826a0"
+      "videoId": "dd804137-f5bd-11f1-a3bf-dbeb97f826a0",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Ken Hall shared that his hometown of Sterling, Massachusetts, is famous for just one thing: being the birthplace of the nursery rhyme \"Mary Had a Little Lamb.\" What is one quirky, fun, or unusual thing that your hometown or a place you have lived is known for?"
+        },
+        "When looking at Matthew 14:22–33, the disciples had been battling high winds and waves all night before Jesus approached them on the water. What do you think was going through their minds when they first saw Him, and why do you think their initial reaction was fear rather than relief?",
+        "Ken Hall pointed out that Peter stepped out onto the water while the storm was still actively raging, not after the winds had settled. In our culture, people often wait for circumstances to calm down before committing to faith or making big life decisions. Why are we so tempted to wait for convenient, calm seasons before following Jesus into the unknown?",
+        "In her spoken word piece, KJ noted that our world demands instant answers and quick fixes, yet Jesus taught us to pray simply for \"daily bread.\" When you examine your current prayer life, do your requests lean more toward asking for immediate physical comfort and answers, or for daily spiritual sustenance and peace?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the words of Matthew 14:30–31. Consider the areas of your life where the winds feel overwhelming right now. Where has fear caused you to take your eyes off Christ? Ken Hall illustrated stepping out of his comfort zone through his story about traveling to Smoky Mountain in the Philippines—a place where his perspective shifted from revulsion to seeing God's children. When has stepping into an uncomfortable or unexpected situation revealed God's presence to you in a way staying comfortable never could?",
+          "ref": "Matthew 14:30-31"
+        },
+        "Ken Hall challenged the group with the acronym \"GFA\" (God First Always) and asked: \"What boat are you in? What boat do you need to step out of?\" What specific \"boat\" of security, routine, or self-preservation might God be inviting you to leave behind this week?",
+        "How might Jesus be calling you to take a concrete step of active service or bold obedience right now—whether in your home, workplace, school, or church community? What is one actionable step you can commit to taking within the next forty-eight hours?"
+      ]
     },
     {
       "title": "Healing Boy",
@@ -1481,7 +1643,24 @@
       "date": "2025-10-19",
       "scripture": "John 4:46-54",
       "speaker": "Daniel Leslie",
-      "videoId": "51a96bbf-f5b1-11f1-a3bf-db3c81e12903"
+      "videoId": "51a96bbf-f5b1-11f1-a3bf-db3c81e12903",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Daniel Leslie shared a story about his dad carrying magic tricks everywhere and making a salt shaker slide across a table at Wendy's. What is one of the most memorable or fun party tricks, talents, or unusual habits someone in your family has?"
+        },
+        "Daniel pointed out that John wrote his gospel with a very deliberate aim (John 20:30–31), organizing it around specific signs so people would believe Jesus is the Messiah. Looking at the story of the royal official in John 4:46–54, what stands out to you about why this official initially approached Jesus, and how Jesus challenged the crowd's expectations around signs and wonders?",
+        "Jesus told the official, \"Unless you people see signs and wonders, you will not believe,\" yet the man still pleaded for his dying son. In what ways do you see people today—or even yourself—looking for visible signs or quick fixes before placing genuine trust in God?",
+        "The official originally asked Jesus to physically travel 25 to 30 miles down to Capernaum, but Jesus simply commanded, \"Go, your son will live,\" and the man believed His word and walked away. How do our own expectations or desperation sometimes put limits on how we think God can or should work in our situations?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take a minute of silence to reflect on Hebrews 11:1. Consider where in your life you are currently being asked to trust God's word without seeing immediate physical proof.",
+          "ref": "Hebrews 11:1"
+        },
+        "Daniel emphasized that this official came to Jesus seeking only physical healing for his son, but he and his entire household walked away with spiritual salvation and eternal life. When you reflect on your own story of faith, how has Jesus met you in a time of personal need and given you something deeper than what you originally sought?",
+        "When the official confirmed that the fever broke at the exact hour Jesus spoke the word, his entire household came to believe. What specific \"signs,\" answered prayers, or turning points in your past remind you of God's faithfulness when your present circumstances feel uncertain?",
+        "In his closing prayer and challenge, Daniel urged the church to not let God's work go to waste, but to let it \"light a fire\" to serve others in the local community. How might Jesus be inviting you this week to step out in actionable faith and share His love, comfort, or truth with someone around you?"
+      ]
     },
     {
       "title": "Water to Wine",
@@ -1489,7 +1668,23 @@
       "date": "2025-10-12",
       "scripture": "John 2:1-12",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "e21df7a7-f5b0-11f1-87c3-cb8aa4e90902"
+      "videoId": "e21df7a7-f5b0-11f1-87c3-cb8aa4e90902",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Have you ever attended a wedding, banquet, or party where something went noticeably wrong behind the scenes or right in front of everyone? What happened, and how did people react?"
+        },
+        "Pastor Chad explained that in ancient Jewish wedding tradition, running out of wine was a major social issue, and that the six stone water jars Jesus used were specifically reserved for ceremonial purification and washing away defilement. Why do you think Jesus chose ordinary purification jars—and an everyday event like a wedding reception—to reveal his first miracle rather than performing it openly in the temple?",
+        "Pastor Chad noted how Mary approached the problem: she noticed the need, brought it directly to Jesus, told the servants to obey him, and then stepped back completely. In your own life, what does it typically look like when you bring a burden to God—do you tend to step back and trust him with it, or do you find yourself holding on tightly like the illustration of refusing to let go of the pen?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the connection Pastor Chad highlighted between Jesus' first sign and the Last Supper. Silently reflect on how Jesus transforms outward religious rituals into an inward reality: moving from the ritual cleansing of stone jars to being cleansed once and for all through his blood. What area of your life still feels like you are trying to \"cleanse yourself\" through your own effort rather than receiving his finished work?",
+          "ref": "Luke 22:20"
+        },
+        "Pastor Chad shared how easy it is to look for God only in structured moments like Sunday mornings, church services, or mission trips, while missing how he works in ordinary, day-to-day circumstances. In what everyday spaces—your job, family routine, or personal conversations—do you find it most challenging to expect and recognize God's presence?",
+        "Consider the servants who had to haul gallons of well water repeatedly without knowing why or how it would solve a wine shortage. When has God prompted you to take an obedient step that felt tedious, confusing, or unnecessary at the time? How did that experience impact your trust in him?",
+        "As you consider your circumstances today, where are you facing an area of depletion—a situation where your own resources, energy, or answers have run out? How might Jesus be inviting you this week to identify that problem honestly, surrender complete control to him, and walk away in active faith?"
+      ]
     },
     {
       "title": "Laodicea",
@@ -1497,7 +1692,22 @@
       "date": "2025-10-05",
       "scripture": "Revelation 3:14-22",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "a68a3de9-f5b1-11f1-a3bf-a368cf7d64d4"
+      "videoId": "a68a3de9-f5b1-11f1-a3bf-a368cf7d64d4",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a story about accidentally drinking week-old, lukewarm coffee. What is the most unpleasant food or drink surprise you have ever experienced, and what made it so memorable?"
+        },
+        "In Revelation 3:14–16, Jesus addresses the church in Laodicea regarding their water supply, contrasting the refreshing cold springs of Colossae and the healing hot springs of Hierapolis with Laodicea’s nauseating, mineral-heavy lukewarm water. When the original readers heard Jesus say He wished they were \"cold or hot\" rather than \"lukewarm,\" how did the historical context of their water system give meaning to the idea of spiritual usefulness?",
+        "Pastor Chad noted that Laodicea took great pride in its banking wealth, its prestigious raven-black wool, and its famous Phrygian eye powder, leading them to believe they needed nothing. Where do you observe modern culture placing its deepest sense of security—whether in finances, medicine, career, or status—and how can those comforts create a false sense of self-sufficiency?",
+        "When are you most tempted to rely on your own resources, stability, or understanding rather than depending on God, and what usually exposes that your self-reliance is falling short?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Revelation 3:17–18. Consider what areas of your spiritual walk might be operating on a comfortable facade rather than genuine dependence on Christ. Pastor Chad challenged the congregation with the question, \"When Jesus looks at you, what does He see?\" How does it impact you emotionally to realize that even after such a sharp rebuke, Jesus still says, \"As many as I love, I rebuke and discipline\" and promises to sit and dine with anyone who opens the door? Reflecting on Pastor Chad's call to stop being passive or spiritually \"lazy\" and instead become useful for God's kingdom, what is one concrete way you can actively step out in faith this week—whether through sharing your faith with someone, serving a neighbor, or carving out intentional time in Scripture?",
+          "ref": "Revelation 3:17-18"
+        },
+        "How might Jesus be knocking at the door of your heart right now, inviting you to lay down a specific distraction or comfort so you can experience deeper fellowship with Him?"
+      ]
     },
     {
       "title": "Philadelphia",
@@ -1505,7 +1715,23 @@
       "date": "2025-09-28",
       "scripture": "Revelation 3:7-12",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "af217d18-f5b1-11f1-853d-633f33bd3f60"
+      "videoId": "af217d18-f5b1-11f1-853d-633f33bd3f60",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Have you ever unexpectedly shown up somewhere wearing the exact same outfit as a friend or coworker, or had people completely fail to recognize where your hometown is located? Share the funny story."
+        },
+        "Pastor Chad highlighted that the ancient church in Philadelphia had \"little power,\" meaning they were small, lacked cultural influence, and faced strong opposition, yet Jesus praised them for remaining faithful. What cultural pressures or feelings of insignificance do you observe Christians and local churches facing today when trying to stand firm in their faith?",
+        "Pastor Chad compared having an \"open door\" to Jesus' parable of the wedding banquet in Matthew 22, where the host sends servants out into the roads and highways to gather everyone they can find. How does viewing the church as messengers sent into the streets—rather than merely waiting inside an open building for people to wander in—change your understanding of what the church is called to be?",
+        "In the sermon, Pastor Chad shared an interaction with a woman who mentioned feeling a profound sense of peace only when she prayed or stepped into church, thinking the peace belonged to the building itself. When in your own life have you been tempted to compartmentalize God to Sunday mornings or specific places, rather than carrying His peace with you into your daily routine?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Revelation 3:8 and the foundational truth Pastor Chad shared from Ephesians 1:7. Silently consider: Are you relying on your own good deeds, heritage, or church attendance as your \"dress code,\" or are you fully trusting in the grace and sacrifice of Jesus?",
+          "ref": "Revelation 3:8"
+        },
+        "Pastor Chad explained that feeling the presence of God or being a \"fan\" of Jesus is different from confessing Him as your personal Lord and Savior. In your own spiritual journey, what has marked the difference between simply knowing about Jesus and allowing Him to be your \"everything\" in the midst of life's storms?",
+        "Looking at your everyday circles—your neighborhood, workplace, family, or social routines—who is one specific person that comes to mind who might be searching for the peace that only Christ offers? What concrete step can you take this week, whether through deliberate prayer or a simple invitation, to step through that open door and share His love with them?"
+      ]
     },
     {
       "title": "Thyatira",
@@ -1513,7 +1739,23 @@
       "date": "2025-09-21",
       "scripture": "Revelation 3:1-6",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "cf68468a-f5b1-11f1-853d-77664663c976"
+      "videoId": "cf68468a-f5b1-11f1-853d-77664663c976",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a humorous story about his calf injury while trying to run past second base in church league softball, joking that 36 might be too old to play. What is an activity, hobby, or sport that you used to do easily, but your body or mind recently reminded you that you might need to slow down?"
+        },
+        "In Revelation 3:1–3, Jesus addresses the church in Sardis, warning them that while they have a reputation for being alive, they are actually dead. Looking at the original context Pastor Chad described—a city proud of its past and susceptible to syncretism (blending cultural and religious ideas)—what do you think led the believers in Sardis to settle for an external reputation rather than genuine spiritual life?",
+        "Pastor Chad warned that it is dangerously easy for modern churches or believers to become focused inward—measuring church by \"what do I get out of this?\" rather than focusing on Jesus and reaching others. Where have you observed this tendency in contemporary Christian culture, and why do you think church communities drift toward comfort and self-focus?",
+        "Pastor Chad emphasized that the church is meant to be a \"disciple-making factory,\" but highlighted that discipleship cannot be outsourced solely to church programs—it must begin in everyday life and in the home. How does that perspective challenge or reshape the way you view your personal role in discipling your family, friends, or neighbors?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the five-part charge Jesus gives in Revelation 3:2–3. Quietly ask yourself: Where have I allowed my faith to operate on autopilot or settle for an outward mask, and what is one area that needs strengthening today?",
+          "ref": "Revelation 3:2-3"
+        },
+        "Pastor Chad was open about his own struggles and pointed out that many Christians wear a \"mask\" to appear spiritually vibrant to others while privately struggling or feeling distant from God. When are you most tempted to rely on an outward image of faith instead of being honest about your current spiritual reality?",
+        "Toward the end of the service, Pastor Chad invited everyone to bring \"one thing\" to the altar rather than trying to fix everything at once. What is one concrete habit, distraction, or self-reliant attitude that you feel invited to surrender to Jesus this week so that He remains the true hero of your story?"
+      ]
     },
     {
       "title": "Thyatira",
@@ -1522,7 +1764,24 @@
       "date": "2025-09-14",
       "scripture": "Revelation 2:18-29",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "d9d7efde-f5b1-11f1-853d-95876713d6b8"
+      "videoId": "d9d7efde-f5b1-11f1-853d-95876713d6b8",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a childhood memory of going to Morrison's cafeteria with his grandparents and piling his tray high with all the starches and desserts while skipping the vegetables. If you were handed an unlimited cafeteria tray today with zero nutritional consequences, what would you pile onto it?"
+        },
+        "Pastor Chad explained that in Revelation 2:18–29, Jesus addressed the believers in the trade outpost of Thyatira—a city known for bronze craftsmanship and worship of Apollo, whom the citizens viewed as the \"son of God.\" Why do you think Jesus deliberately introduced Himself to this specific church as the Son of God with feet like fine bronze? What did that personal description communicate to their unique circumstances?",
+        "The letter commends the church in Thyatira for four distinct qualities: love, faithfulness, service, and endurance. Looking at our broader culture today, where do you see people struggle the most to sustain authentic love and service when facing opposition or a lack of reciprocation?",
+        "Pastor Chad warned against treating our Christian faith like a \"cafeteria line\"—eagerly taking the parts of Scripture that feel comfortable while ignoring or tolerating things that compromise the truth of the Gospel. In what areas of life do you find modern believers most tempted to pick and choose what to follow to avoid cultural conflict or awkwardness?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to read and reflect on Jesus' words in Revelation 2:25. Quietly reflect in your heart: What influences, opinions, or voices from media and culture have subtly distracted you from holding firmly and exclusively to Jesus?",
+          "ref": "Revelation 2:25"
+        },
+        "Pastor Chad highlighted that while Thyatira showed deep love and endurance, they tolerated false teaching and compromise because addressing it felt uncomfortable. When you reflect on your own relationships, how do you personally navigate the balance between extending Christlike grace and standing firm on Biblical truth without reacting out of anger or hatred?",
+        "In response to current violence and turmoil in our nation, Pastor Chad emphasized that the church cannot combat hatred with more hatred, reminding us that our core calling remains simply to \"love God and love others.\" How is Jesus inviting you to re-center your heart and mind on Him rather than on outside voices, political tension, or personal offense?",
+        "What is one concrete, actionable step you can take this week to actively love someone in your life or community who is difficult to love, doesn't reciprocate your kindness, or holds beliefs vastly different from your own?"
+      ]
     },
     {
       "title": "Pergamum",
@@ -1530,7 +1789,24 @@
       "date": "2025-09-07",
       "scripture": "Revelation 2:12-17",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "dbaa1876-f5b1-11f1-a3bf-2f457f249834"
+      "videoId": "dbaa1876-f5b1-11f1-a3bf-2f457f249834",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about the tennis kids comparing his looks to Novak Djokovic because of his eyes—and his age. Has anyone ever told you that you look or act like a specific celebrity, fictional character, or animal? How did you react?"
+        },
+        "In Revelation 2:12–13, Jesus addresses the church in Pergamum, acknowledging that they live \"where Satan's throne is\" and commends them for holding fast to His name even when Antipas was killed. Looking at their cultural environment and pressures, what stood out to you about how this early church managed to \"keep the light on\" amidst intense external persecution?",
+        "Pastor Chad mentioned that we often mistakenly feel like God is \"way over there\" and not paying attention to our personal lives, yet Jesus assured the church in Pergamum, \"I see you.\" In what ways does knowing that Jesus was tempted in every way, yet without sin (Hebrews 4:14–15), comfort or challenge you when you face trials or feel overlooked?",
+        "In Revelation 2:14–15, Jesus calls out the church for tolerating the teaching of Balaam, which encouraged compromise with the surrounding culture (such as eating food sacrificed to idols for trade and social standing). What examples do you see in broader culture today where believers or churches are tempted to blend in rather than stand out?",
+        "Moving from cultural observations to our own lives: Pastor Chad asked, \"How many times do we sacrifice our faith to blend in?\" On a Monday or Tuesday—at work, at school, or in social settings—in what specific environments do you feel the strongest pressure to accommodate the culture rather than stand firm in your faith?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to reflect personally on this scripture and the question that follows: Pastor Chad described the \"fear of the Lord\" not as terror, but as a deep reverence and a fear of losing intimacy with Jesus, illustrating it through his college story of realizing what he almost threw away with Kathy. In the quiet of your heart, ask yourself: Are you more concerned with what people think about you, or what God thinks about you? What worldly \"fish\" or distractions have been competing for your devotion to Jesus?",
+          "ref": "Revelation 2:16"
+        },
+        "Following your reflection, what helps you maintain an authentic, 24/7 infatuation with Jesus rather than placing your ultimate security in a church building, a leader, or social acceptance?",
+        "Considering the areas where you are most tempted to compromise, how might Jesus be inviting you this week to take a concrete stand for your faith and keep your light on? What is one actionable boundary or habit you can implement to ensure Christ remains first in your everyday routine?"
+      ]
     },
     {
       "title": "Smyrna",
@@ -1538,7 +1814,24 @@
       "date": "2025-08-31",
       "scripture": "Revelation 2:8-11",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "e95cb720-f5b1-11f1-853d-75c4a5a7a004"
+      "videoId": "e95cb720-f5b1-11f1-853d-75c4a5a7a004",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about the struggle of picking out what colors to wear on game day weekend to avoid upsetting anyone. What is a lighthearted rivalry, tradition, or simple decision in your week that you take way too seriously?"
+        },
+        "In Revelation 2:8–11, Jesus addresses the church in Smyrna by introducing Himself as \"the first and the last\" and the one who \"was dead and came to life.\" Considering Smyrna's history of destruction and rebirth, as well as its claim to be the \"first city of Asia,\" how would hearing these specific titles have encouraged and challenged the believers living there?",
+        "Pastor Chad pointed out that while Smyrna faced extreme affliction, poverty, and slander, Jesus told them, \"but you are rich,\" and listed no faults or weaknesses for their church. In what ways does God's definition of spiritual wealth contrast with our culture's view of success and security?",
+        "In Matthew 10:34–36, Jesus makes the startling statement that He did not come to bring peace, but a sword that draws a line of decision. Where have you observed or personally experienced how following Jesus creates tension, separation, or misunderstanding—whether with friends, family, or the culture around you?",
+        "Pastor Chad challenged the group with the question: \"Am I living my life in such a way that Satan notices me?\" When you examine your own daily routine, where are you most tempted to choose comfort, silence, and blending in rather than openly living out your faith?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Revelation 2:10. Silently bring to mind the areas of your life where you feel fear, weariness, or resistance. Consider what it means to take your eyes off your immediate challenges and fix them entirely on Jesus as the ultimate prize.",
+          "ref": "Revelation 2:10"
+        },
+        "Pastor Chad made a distinction between the prize of heaven and the prize of knowing Jesus right now, noting that we do not have to wait for eternity to experience His peace, mercy, and presence. How does viewing a relationship with Jesus as the prize change the way you endure everyday trials or discouragements?",
+        "Pastor Chad emphasized that believers are never called merely to \"stay and wait,\" but rather to \"go and make.\" How might Jesus be inviting you this week to step out of a passive posture and take one concrete, courageous action to share His love or serve someone in your everyday life?"
+      ]
     },
     {
       "title": "Ephesus",
@@ -1546,14 +1839,47 @@
       "date": "2025-08-24",
       "scripture": "Revelation 2:1-7",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "dd75fe26-f5b1-11f1-87c3-0f4756a97c70"
+      "videoId": "dd75fe26-f5b1-11f1-87c3-0f4756a97c70",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about the many reasons people might pick a church—from comfortable seating to getting out early before the crowd. Thinking about your own habits and preferences, what is one quirky, non-spiritual comfort or convenience in a routine that you secretly appreciate the most?"
+        },
+        "In Revelation 2:1-3, John commends the believers in Ephesus for their labor, endurance, and cultural discernment in a city dominated by the worship of Artemis and Roman economic pressures. When you observe our culture today, what surrounding cultural pressures make it hardest for modern believers to maintain their endurance?",
+        "Pastor Chad described the church as called to be a \"disciple-making factory\" rather than just a social club where people simply share good feelings and common theology. In your own spiritual journey, what does the difference between being a consumer of church community and an active participant in making disciples look like?",
+        "The church in Ephesus worked hard and stood for truth, yet Jesus told them in Revelation 2:4, \"You have abandoned the love you had at first.\" Why do you think it is so easy for dedicated, active believers to replace their heartfelt love for Jesus with routine service, religious activity, or organizational tasks?",
+        "Pastor Chad asked a searching question: \"When you wake up tomorrow, what is the first name on your lips?\" When you honestly examine your thoughts at the start of an ordinary day, what usually occupies your mind first—worries, tasks, distractions, or your relationship with Christ—and how does that affect the rest of your day?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the warning and promise given in Revelation 2:5. Quietly ask yourself: Have I allowed the \"why\" of my faith to be overshadowed by the busyness of my life? What initial joy or devotion have I drifted away from?",
+          "ref": "Revelation 2:5"
+        },
+        "Pastor Chad emphasized that testing what we hear requires knowing the authority of Scripture: \"You can't proctor the test if you don't know the answers.\" How might God be inviting you to deepen your engagement with Scripture this season so that Christ remains the true filter and center for your decisions?",
+        "Considering the call to return to your \"first love,\" what is one concrete, actionable step you can take this week to re-center your life around Jesus Himself rather than your personal routine or religious habits?"
+      ]
     },
     {
       "title": "Conference 2025",
       "series": "Ignite",
       "date": "2025-08-17",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "293af732-f5b2-11f1-87c3-95d2a2f0c309"
+      "videoId": "293af732-f5b2-11f1-87c3-95d2a2f0c309",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about getting completely distracted by a golf tournament on television while his family was trying to have a conversation with him. What is something harmless or silly in your everyday life that easily pulls your complete attention away from what is happening around you?"
+        },
+        "Pastor Chad read Jesus' Parable of the Sower from Matthew 13:3–9, 18–23, describing seed falling on the path, rocky ground, thorny ground, and good soil. When Jesus first shared this agrarian picture with his listeners, what do you think he was trying to help them observe about how different people receive the message of God's kingdom?",
+        "In the sermon, Pastor Chad highlighted that the seed (the gospel) remains constant, while the soil represents various heart conditions. Looking around at our broader culture, what are the primary \"thorns\"—worries, cultural pressures, or pursuits—that you observe choking out spiritual passion and depth in people today?",
+        "Pastor Chad shared the illustration of a sponge: taking in water, being squeezed out to serve its purpose, and returning to the source. When you reflect on your own spiritual life over recent months, do you feel more like a dry sponge, one that is soaked and holding onto everything, or one that is actively being poured out? What has contributed to that state?",
+        "In Romans 10:14–15 and Acts 10 (the story of Peter and Cornelius), Scripture shows that God is already at work in the hearts of those around us, but He chooses to use people to carry the message. When have you felt hesitant or intimidated to share your faith, and how does remembering that God goes ahead of you to prepare the soil change your perspective?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to reflect on this core principle shared by Pastor Chad. Quietly ask God to bring to mind the everyday paths you walk—your workplace, your neighborhood, your family, or routine errands—and consider who He has placed around you."
+        },
+        "Pastor Chad challenged the idea that living a good life quietly is a substitute for speaking about Christ, asking when we last shared our personal testimony with someone. When you examine your day-to-day interactions, what specific fears or comforts tend to keep you silent about what Jesus has done in your life?",
+        "How might God be inviting you this week to stop \"suppressing\" what He has placed within you and intentionally sow a seed of faith? What is one concrete, actionable step you can take—whether reaching out to a specific person, sharing a piece of your story, or adjusting your schedule—to \"empty the sponge\" and point someone toward Jesus?"
+      ]
     },
     {
       "title": "Conference 2025",
@@ -1562,7 +1888,24 @@
       "date": "2025-08-16",
       "scripture": "Matthew",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "2ca8f4d5-f5b2-11f1-853d-47da3056dcb0"
+      "videoId": "2ca8f4d5-f5b2-11f1-853d-47da3056dcb0",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a funny comparison about grandparents constantly bragging and gushing over their grandchildren, and Shelby recounted driving an hour just to return shampoo to Debbie when they were dating. What is something or someone you love so much that you find yourself easily gushing about or going out of your way for?"
+        },
+        "In Matthew 13:3–9, Jesus tells the Parable of the Sower, where seed is scattered across different types of soil, with only the good ground producing fruit. How do you think Jesus' original listeners understood the sower's role, and how does viewing ourselves as the sower—scattering the seed as we go—change the way we view our responsibility in sharing the gospel?",
+        "Pastor Chad noted from Matthew 28:19–20 that the command to make disciples happens \"as you go,\" whether that is across the street, in our everyday community, or around coworkers. Where do you find yourself \"going\" most often throughout the week, and how easy or difficult is it to view those ordinary places as your mission field?",
+        "Shelby mentioned that when training people to witness, many want a scripted plan, yet he realized there is a huge difference between simply getting a decision and actually making disciples. When observing modern church culture or your own experiences, where have you seen people treat disciple-making like a rigid system or quota, and how does that compare to Jesus' call to walk alongside people?",
+        "Pastor Chad and Shelby discussed the fear of feeling inadequate, comparing ourselves to a small lunch of bread and fish or hesitating to take \"step two\" because we feel we haven't mastered \"step one.\" What fears or insecurities most often tempt you to hold back from letting God work through you in conversations with others?",
+        "Pastor Chad presented the imagery of a sponge that must soak in water (being fed and growing in faith) and then be squeezed out (sharing and serving) so it has room to absorb more. Which part of that cycle feels most challenging in your life right now: being intentionally filled, or willing to be squeezed out?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to consider the analogy Shelby offered of simply being an open pipe connected to a faucet. Quiet your thoughts and ask God where you might be striving in your own strength rather than letting His Spirit flow freely through you.",
+          "ref": "Luke 12:11-12"
+        },
+        "Shelby shared how a simple desire to start a Bible study connected him with women seeking spiritual growth at the Hope Center, and Pastor Chad described a late-night parking lot conversation that sparked naturally after a softball game. Looking at the relationships and routines currently in front of you, where might God already be opening a door, and how is Jesus inviting you to take a concrete step of faith this week to join what He is doing?"
+      ]
     },
     {
       "title": "Conference 2025",
@@ -1570,7 +1913,24 @@
       "series": "Ignite",
       "date": "2025-08-15",
       "speaker": "Roc Collins",
-      "videoId": "99a77b74-f5b2-11f1-a3bf-634f34d26adc"
+      "videoId": "99a77b74-f5b2-11f1-a3bf-634f34d26adc",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Brother Rock joked about how people frequently talk about \"living in the moment.\" What is a favorite memory where you were completely absorbed in the present, forgetting about the past or the future?"
+        },
+        "Looking at Luke 23:39–43, what stands out to you about the contrasting attitudes of the two criminals crucified alongside Jesus, and why do you think one criminal was able to recognize his own guilt while the other focused solely on self-preservation?",
+        "Brother Rock highlighted that the penitent thief saw himself for who he truly was, dropping all facades and acknowledging his sin. In our broader culture today, what makes it so difficult for people to admit fault or see their need for spiritual rescue?",
+        "Consider the thief’s simple request: \"Lord, remember me when thou comest into thy kingdom.\" Brother Rock noted that this request was marked by deep humility rather than entitlement or demands. When you examine your own prayer life, how often do your prayers sound more like consumer requests compared to moments of humble reverence?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Luke 23:41–42. Quietly examine your heart: Are there areas in your life where you have been relying on your own goodness, upbringing, or church attendance rather than simply resting by faith in the sinless Savior?",
+          "ref": "Luke 23:41-42"
+        },
+        "Brother Rock quoted historical evangelist George Whitefield, who wept because people would not weep for themselves, and pointed out that many of us have lost family, friends, or coworkers without feeling a deep burden for them. What internal obstacles or daily distractions tend to numb your compassion for the spiritual state of people around you?",
+        "The thief on the cross never had the chance to step down and share the gospel with anyone else, but Brother Rock emphasized that we have that exact privilege right now. Who is one person in your sphere of influence—by name—that you know needs to experience the grace of Jesus?",
+        "How might the Lord be inviting you this week to take a concrete step toward sharing His good news with that person, whether through reaching out, starting an intentional conversation, or committing to pray for them daily?"
+      ]
     },
     {
       "title": "Checking Your Course",
@@ -1578,7 +1938,24 @@
       "date": "2025-08-10",
       "scripture": "Nehemiah 13",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "ced5df98-f5b3-11f1-a3bf-71772d0ca179"
+      "videoId": "ced5df98-f5b3-11f1-a3bf-71772d0ca179",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared his personal frustration with battling crabgrass in his yard and how weeds inevitably creep back in if you don't stay on top of them. What is a household chore, lawn task, or DIY project that you dread or always seems to undo itself no matter how much effort you put into it?"
+        },
+        "In Nehemiah 13:4–9, Eliashib the priest converted a temple storeroom—previously set aside for offerings, frankincense, and grain—into living quarters for his relative Tobiah while Nehemiah was away. Why do you think the community allowed this compromise to happen in such a sacred space, and what does this reveal about how easily people slide back into old patterns once leadership steps away?",
+        "Pastor Chad explained that clearing out the storeroom triggered a domino effect: the Levites lost their food portions, abandoned temple service, and went back to their own fields, leaving spiritual leadership neglected. Where have you observed a seemingly small, isolated compromise create an unintended chain reaction in a family, workplace, or church community?",
+        "Pastor Chad cautioned against elevating \"potential grace over truth\"—assuming God will simply overlook or clean up our intentional shortcuts or compromises with a \"that looks about right\" attitude. How do you see our culture struggle with the balance between grace and truth, and in what areas of your own life are you most tempted to settle for being \"close enough\" rather than truly obedient?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Nehemiah 13:13, where Nehemiah appointed four leaders over the storehouses because \"they were considered trustworthy,\" rather than leaving the responsibility to one person. Ask yourself: Who knows the unfiltered reality of my daily walk, and who has permission to speak hard truths into my life?",
+          "ref": "Nehemiah 13:13"
+        },
+        "When things go off track, Pastor Chad noted that without accountability, our spiritual journey easily becomes an exhausting cycle of \"redo, fail, redo, fail.\" What makes reaching out for help or inviting someone to hold you accountable feel so vulnerable or intimidating?",
+        "Pastor Chad pointed out that even Jesus chose an inner circle—Peter, James, and John—to accompany Him up the Mount of Transfiguration and into the deep agony of the Garden of Gethsemane. How does seeing Jesus value close companions in His most critical moments reshape how you view your own need for a discipleship group or accountability partners?",
+        "Considering where you are right now in your spiritual walk, how might God be inviting you this week to step out of isolation—whether by joining a D-Group, having an honest conversation with a trusted friend, or asking someone to help keep you grounded in the truth?"
+      ]
     },
     {
       "title": "Giving Praise",
@@ -1586,14 +1963,47 @@
       "date": "2025-08-03",
       "scripture": "Nehemiah 12:27-47",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "725fad90-f5b3-11f1-87c3-dbcf36bd372d"
+      "videoId": "725fad90-f5b3-11f1-87c3-dbcf36bd372d",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a lighthearted story about stumbling across an old family vacation photo at Disney from 1997 with his mom sporting a fanny pack. What is one of your favorite, funny, or nostalgic memories from an old family photograph?"
+        },
+        "In Nehemiah 12:27–30, before the people celebrated the rebuilding of the Jerusalem wall, the priests and Levites purified themselves, the people, the gates, and the wall. What do you think this deliberate preparation communicated to the community about the true purpose of their gathering?",
+        "Pastor Chad noted that people often arrive at worship distracted, stressed, or frustrated by daily life, yet attempt to quickly put on a \"church smile.\" What external or internal distractions most commonly pull your heart and mind away from focusing on God when you come together to worship?",
+        "Consider the progression Pastor Chad presented: Realization of who you are without God -> Need for God -> Gratitude -> Praise. Where do you usually find yourself in this sequence, and how does recognizing your genuine need for God change the way you approach praising Him?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to meditate on Nehemiah 12:43 and Luke 2:19. Quietly ask yourself: What moments of God's faithfulness have you experienced that deserve to be treasured and stored deeply in your heart?",
+          "ref": "Nehemiah 12:43"
+        },
+        "Pastor Chad explained that God gives believers a \"spiritual photo album\" to pull from during dark or difficult seasons. What is one specific \"snapshot\" of God's past provision, protection, or deliverance in your life that you can hold onto when your current circumstances feel overwhelming?",
+        "Pastor Chad challenged the common mindset of leaving a service saying, \"I got a lot out of that today,\" reminding the group that worship was not made for us, but for God. How might shifting your primary goal from receiving something to giving God praise reshape your daily and weekly worship habits?",
+        "As you look at your schedule and responsibilities for the coming week, how is God inviting you to intentionally prepare your heart to praise Him, both privately and openly, so that the joy of the Lord is visible to those around you?"
+      ]
     },
     {
       "title": "Camp Sunday 2025",
       "date": "2025-07-27",
       "scripture": "Matthew",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "0fdf4e18-f5be-11f1-a3bf-916b555aa8af"
+      "videoId": "0fdf4e18-f5be-11f1-a3bf-916b555aa8af",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Looking back at your teenage years or childhood summers, what is one favorite camp memory, church event, or summer tradition that always brought you joy?"
+        },
+        "In John 4:42, the townspeople declared to the woman at the well, \"We no longer believe because of what you said, since we have heard for ourselves and know that this really is the Savior of the world.\" What does it mean to move from a \"borrowed\" or culturally inherited faith to true personal faith ownership?",
+        "Jordan emphasized that the church should operate as a disciple-making \"factory\" rather than merely a \"social club.\" In what ways does American church culture tempt believers to treat faith primarily as a social routine rather than an active, everyday pursuit of Christ?",
+        "Jordan noted that Sunday services are meant to serve as a supplemental feed rather than the primary nourishment for your relationship with God. When you examine your daily life, where do you find your primary spiritual fuel, and what routines or habits sustain you outside of weekend gatherings?",
+        "Proverbs 27:17 teaches that \"iron sharpens iron, and one person sharpens another.\" Why is genuine, vulnerable accountability so critical to keeping our faith from going dull, and what fears or barriers often keep you from opening your life up to an inner circle of trusted believers?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Matthew 5:14-16. Silently examine your heart: Are there areas where you have hidden your light under a basket or allowed your faith to become lukewarm? When daily pressures, digital culture, and workplace or school demands close in, how are you most tempted to blend into the darkness rather than visibly shine the light of Christ?",
+          "ref": "Matthew 5:14-16"
+        },
+        "Looking ahead to this week, where is God inviting you to actively step out and shine—whether at home, your workplace, school, or community—and what is one concrete action you can take to foster deeper accountability with another believer?"
+      ]
     },
     {
       "title": "Identify, Repent, Adjust",
@@ -1601,7 +2011,24 @@
       "date": "2025-07-20",
       "scripture": "Nehemiah 10:30-39",
       "speaker": "Peyton Harris",
-      "videoId": "0143aecc-f5b3-11f1-a3bf-bd936967d1bc"
+      "videoId": "0143aecc-f5b3-11f1-a3bf-bd936967d1bc",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Peyton opened his message by talking about his smart Sheltie puppy, Maggie, who has an uncontrollable, gross habit she repeatedly returns to, as well as his own weakness for eating an entire bag of Reese's Peanut Butter Cups. What is a funny, harmless bad habit, pet quirk, or guilty pleasure snack that you or your household struggle to resist?"
+        },
+        "In Nehemiah 9:1–3, the Israelites gathered in sackcloth and dust to fast, read the law, and confess both their sins and the iniquities of their ancestors. What do you observe about the posture and depth of their repentance, and why do you think public acknowledgment of sin was such a vital first step for their community?",
+        "Peyton pointed out that the Israelites in the wilderness wanted to appoint a leader to take them back into Egyptian slavery rather than walk with God into the unknown (Nehemiah 9:16–17). In what ways do people in our culture today find comfort or familiarity in unhealthy patterns rather than stepping out in faith?",
+        "Peyton defined grace as \"receiving what you don't deserve\" and mercy as \"not receiving what you do deserve.\" When you reflect on your own journey, how has experiencing God's patience and forgiveness reshaped how you view your past mistakes?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on this promise. Consider any burden, shame, or hidden habit you have been carrying alone, and silently bring it into the light of God's faithful mercy.",
+          "ref": "1 John 1:9"
+        },
+        "Peyton emphasized that \"repentance is not an apology; it's a change,\" illustrating this with the cycle of stabbing a friend in the hand, apologizing, and repeating it. What is the difference between feeling guilty or offering an apology and making an intentional \"180-degree turn\" in real life?",
+        "Using the analogy of removing Reese's Peanut Butter Cups from his house so he won't binge on them, Peyton challenged the room to consider what compromises or triggers we allow to remain. What \"footholds\" or environments make you most vulnerable to falling into old habits?",
+        "In Nehemiah 9:38, the people made a written, binding covenant to mark a concrete break with their past. What practical, intentional adjustment is God inviting you to make this week—in your home, schedule, or thoughts—to leave a specific sin behind and walk in freedom?"
+      ]
     },
     {
       "title": "Festival of Shelters",
@@ -1609,7 +2036,23 @@
       "date": "2025-07-13",
       "scripture": "Nehemiah 9",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "a2f78ef4-f5b3-11f1-87c3-bb72a90cf642"
+      "videoId": "a2f78ef4-f5b3-11f1-87c3-bb72a90cf642",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about the church golf retreat and how everyone realized they \"stink at golf\" but still had a great time together. What is an activity or hobby you enjoy doing with others even though you aren't very good at it?"
+        },
+        "In Nehemiah 8:13–18 and Leviticus 23:39–44, the Israelites rediscovered the command to celebrate the Festival of Shelters (Booths)—something they had not celebrated in that way since the days of Joshua. Why do you think the community responded by immediately leaving their comfortable homes to live in makeshift shelters made of branches? What did that act signify for an exiled people who had just returned home?",
+        "Pastor Chad shared the story of NFL player Boston Scott watching the confetti fall for another team and filing that painful memory away as motivation to work toward a championship victory. When you look at society today, what kinds of markers or experiences do people typically rely on to keep themselves motivated, and where do those worldly motivations fall short?",
+        "Pastor Chad mentioned that when we hit \"rock bottom,\" it is often easy to recognize our desperate need for God, but as life improves and stabilizes, it becomes harder to maintain that awareness. Looking back on your own journey, how has your sense of dependence on God shifted between seasons of crisis and seasons of comfort?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to reflect on 1 Corinthians 11:24–25. Consider what your life would look like without Christ's sacrifice, and silently thank Him for taking your place.",
+          "ref": "1 Corinthians 11:24-25"
+        },
+        "Pastor Chad explained that spiritual practices like weekly worship, Wednesday Bible study, and the Lord's Supper serve as \"designated markers\" to keep our lives in balance and centered on God. When you examine your current weekly rhythm, where do you feel most vulnerable to drifting off course or trying to navigate life in your own strength?",
+        "The difference between the centuries of disobedience in Israel and the revival in Nehemiah's day was that the people heard God's Word and immediately put it into action. How might God be inviting you this week to establish or recommit to a concrete \"motivation marker\" in your routine—such as consistent personal prayer, corporate gathering, or scripture study—to stay anchored in Him?"
+      ]
     },
     {
       "title": "Fixing the Foundation",
@@ -1617,7 +2060,23 @@
       "date": "2025-07-06",
       "scripture": "Nehemiah 8:1-12",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "50093dac-f5b3-11f1-a3bf-d523b4402aec"
+      "videoId": "50093dac-f5b3-11f1-a3bf-d523b4402aec",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad opened by sharing how he soaked himself twice because he plugged a portable pressure washer straight into a spigot without reading the directions. What is a funny or memorable time you ruined a task, built something backward, or made a mess simply because you refused to check the manual first?"
+        },
+        "In Nehemiah 8, after 70 years of exile and rebuilding the city walls, the returned Israelites gathered from sunrise to noon to listen attentively as Ezra and the Levites read and explained the Law. Why do you think hearing and truly comprehending God's Word carried such an intense emotional impact for this community at that specific moment in their history?",
+        "Pastor Chad made a distinction between viewing Jesus merely as a \"pastor\" or \"spiritual guide\" who offers gentle suggestions, versus viewing Him as a sovereign King whose commands carry full authority. In our broader culture and within modern church communities, where do you see people tending to treat Scripture more as optional advice rather than authoritative truth?",
+        "Reflecting on Pastor Chad's high school experience reading Shakespeare—being able to read the words aloud with no mistakes while having no idea what they actually meant—how have you experienced the difference between simply knowing or reading Scripture and truly understanding it?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take a quiet moment to consider Nehemiah 8:8–10. Reflect in silence on how God's Word reveals both our shortcomings and His deep grace, transforming grief into strength and celebration. Pastor Chad described the temptation to elevate our own thoughts, perspectives, and \"what-abouts\" to the same level as God’s Word. When in your own daily life or decision-making are you most tempted to rationalize God's instructions or say, \"Scripture says this, but wouldn't this other way be easier?\"",
+          "ref": "Nehemiah 8:8-10"
+        },
+        "A central distinction Pastor Chad made was between a \"quiet time\" focused on personal connection with God and an analytical \"Bible study\" focused on research and context. As you examine your current spiritual rhythms, are you merely \"surviving\" on routine reading, or are you truly \"thriving\" through intimate connection and comprehension?",
+        "How might God be inviting you this week to adjust the way you approach Scripture—whether that means slowing down to meditate on a single verse, using study tools to dig into confusing passages, or joining a group—so that God's Word actively shapes and directs your everyday choices?"
+      ]
     },
     {
       "title": "Give Due Credit",
@@ -1625,7 +2084,23 @@
       "date": "2025-06-22",
       "scripture": "Nehemiah 6:15-19",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "cb349d59-f5b3-11f1-853d-29aedabdfc42"
+      "videoId": "cb349d59-f5b3-11f1-853d-29aedabdfc42",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about Michael Jordan being the greatest basketball player of all time and how a championship team relies on its star player. Growing up or following sports today, who was your favorite \"GOAT\" (Greatest of All Time) athlete or teammate, and what made watching them so memorable?"
+        },
+        "In Nehemiah 6:15–19, we learn that the massive wall of Jerusalem was completed in just 52 days, leading surrounding nations to realize that \"this task had been accomplished by our God.\" When the original hearers and neighboring enemies witnessed this feat, why was the credit given immediately to God rather than to human leadership or military might?",
+        "Pastor Chad noted that while everyday people labored with their bare hands, certain nobles refused to lift a finger and secretly corresponded with Tobiah to protect their own financial status and social influence. In our culture today, what are some ways people cling to a false sense of security or comfort rather than trusting in God's broader purpose?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Nehemiah 6:16. Quietly ask yourself: Where in my life am I tempted to take the credit for what only God has accomplished, or where am I relying on my own strength instead of His? Nehemiah was not a king or a military commander, but an ordinary cupbearer whom God used to rebuild a broken city. When looking at your own abilities, background, or current role, in what ways do you sometimes feel like a \"nobody,\" and how does realizing that God works through ordinary servants change how you view your worth?",
+          "ref": "Nehemiah 6:16"
+        },
+        "Pastor Chad posed the probing question: \"Whose side are you on?\" and challenged the congregation about living for self-preservation versus surrendering to God's will. When circumstances feel chaotic or out of control in your personal life, what fears or desires make it hardest for you to fully surrender the steering wheel to Jesus?",
+        "Reflect on an area of your life right now where you might be building your own \"walls\" of self-reliance or protecting personal comfort at the expense of serving others. How is Christ inviting you to step into His work this week, step away from passive observation, and use your hands to serve those around you?",
+        "What is one concrete, intentional step you can take this week to publicly or privately say, \"Look what God did\" rather than focusing on your own effort—whether at work, at home, or in your community?"
+      ]
     },
     {
       "title": "Keep Your Hand on the Plow",
@@ -1633,7 +2108,24 @@
       "date": "2025-06-15",
       "scripture": "Nehemiah 6:1-14",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "5cf6639b-f5b6-11f1-853d-13f7fa3c172e"
+      "videoId": "5cf6639b-f5b6-11f1-853d-13f7fa3c172e",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a humorous story about his family receiving so many buckets of Hardee's fried chicken after a funeral that he vowed never to eat it again. What is a food you once ate so much of that you could hardly stand to see it again?"
+        },
+        "In Nehemiah 6:1–4, Nehemiah’s enemies repeatedly asked him to stop his work and meet with them in the Ono Valley, but he replied that he was doing important work and could not come down. When you examine the massive scale of rebuilding the wall in just 52 days, why was his unwavering focus so vital for God's people at that moment?",
+        "Pastor Chad posed the challenging question: \"Why not us?\" Looking at the needs in your community or circle of influence, what kinds of God-sized tasks or \"walls\" seem so overwhelming that people usually assume someone else will step in to handle them?",
+        "Pastor Chad openly addressed the reality of \"church hurt,\" noting how easy it is to become defensive or completely step away when your character, family, or pride is attacked. How have you seen misunderstandings or criticism distract people from God's mission, and how does Nehemiah’s example challenge that reaction?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to reflect on the words of Nehemiah 6:9. Consider where your own hands feel weary, discouraged, or tempted to drop the work God has set before you.",
+          "ref": "Nehemiah 6:9"
+        },
+        "Pastor Chad described his grandfather hitting rock after rock with his rototiller in East Tennessee, using it as an image of keeping your \"hand on the plow.\" When you encounter constant obstacles, fatigue, or pushback in your faith or family life, what internal struggles tempt you to let go of the plow?",
+        "In John 14:12–14, Jesus promises that whoever believes in Him will do the works He does, and even greater works. How might God be inviting you personally to shift from saying \"Why not us?\" to answering \"Why not you?\" in your workplace, home, or neighborhood?",
+        "What is one concrete, actionable step you can take this week to keep your hand on the plow—whether that means reconciling a relationship, serving someone in need, or sharing your faith—even if you encounter difficult stones along the way?"
+      ]
     },
     {
       "title": "Avoiding Tunnel Vision",
@@ -1641,7 +2133,24 @@
       "date": "2025-06-08",
       "scripture": "Nehemiah 5:1-13",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "d6124a59-f5b3-11f1-a3bf-295d281ad77f"
+      "videoId": "d6124a59-f5b3-11f1-a3bf-295d281ad77f",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a story about using a pole saw to trim a tree and ending up cutting down far more branches than planned, as well as struggling to read a golf green. What is a task or project you started where you got so carried away or focused on one detail that things got a little out of hand?"
+        },
+        "In Nehemiah 5:1–6, the people were so pressed by building the wall and securing the city that families were forced to mortgage their fields and subject their children to debt servitude just to pay taxes and buy grain. When looking at what the original community was experiencing, why was Nehemiah so furious that this economic oppression was happening internally while they were supposed to be rebuilding together?",
+        "Pastor Chad noted that while Nehemiah had a critical mission from God to rebuild the wall, he stopped to address the cries of the people instead of ignoring them. How do we see modern culture or churches developing \"tunnel vision\"—becoming so committed to goals, programs, or destinations that we overlook the real needs of the people right in front of us?",
+        "Nehemiah practiced what Pastor Chad called a \"comprehensive evaluation\" by carefully considering the matter from multiple angles before taking action, even admitting his own role in lending money. When an issue or conflict arises in your life, what does it look like to step back and evaluate how your words and choices affect others rather than just looking through a single vantage point?",
+        "Pastor Chad observed that many believers find it easy to proclaim their love for God in worship, yet struggle to love their brothers, sisters, or neighbors who frustrate them. When are you most tempted to separate your love for God from showing patience, mercy, and grace to people around you?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on 1 Corinthians 11:28, where Paul instructs: \"Let a person examine himself.\" As you sit quietly before God, consider the question Pastor Chad raised: \"Where is my heart today?\" Allow the Lord to reveal any areas where your focus has shifted away from loving Him and loving others.",
+          "ref": "1 Corinthians 11:28"
+        },
+        "Pastor Chad emphasized that the gospel mission is not merely a destination like heaven, but an ongoing relationship with God through Jesus Christ that overflows into how we treat others. How does viewing your faith through the lens of a daily, relational walk change how you respond to stressful interruptions or difficult people throughout your week?",
+        "In light of Nehemiah's willingness to stop the work to correct an injustice and protect his community, how might God be inviting you this week to slow down, look up from your daily tasks, and intentionally show His love to someone you might normally overlook?"
+      ]
     },
     {
       "title": "Flexibility",
@@ -1649,7 +2158,24 @@
       "date": "2025-06-01",
       "scripture": "Nehemiah 4:15-23",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "d6c0d9da-f5b3-11f1-a3bf-7fc02a86682f"
+      "videoId": "d6c0d9da-f5b3-11f1-a3bf-7fc02a86682f",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad opened the message sharing humorous stories about an outdoor wedding where his notes blew away and another where his iPad overheated and shut down right before the vows. When has an unexpected disruption or funny detour completely derailed a plan you had carefully prepared?"
+        },
+        "In Nehemiah 4:15–23, the builders discovered their enemies' schemes to stop the construction of the Jerusalem wall. Instead of stopping the work or pretending the threat was not real, Nehemiah adapted by having half the men guard while the other half worked with tools in one hand and weapons in the other. What do you observe about how Nehemiah balanced faith in God’s protection with practical readiness and flexibility?",
+        "Pastor Chad asked the question, \"How well do you handle change?\" and pointed out that we often crave consistency because we believe it gives us a sense of control. When unexpected delays, disruptions, or schedule changes happen in your everyday life, how do you typically react? What does that reaction reveal about where you place your sense of security?",
+        "Pastor Chad described the concept of \"failing forward\" or \"falling forward\"—taking small, imperfect steps toward a God-given mission rather than letting the fear of messing up paralyze you. Where have you observed fear of failure keeping people (or even whole churches) from stepping out in faith, and how does taking a small step change that dynamic?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take a moment in silence to read and reflect on 1 Corinthians 9:22–23. Quietly ask yourself: Where am I holding tightly to my own personal preferences, traditions, or comfort zones at the expense of connecting with and serving people who need the gospel?",
+          "ref": "1 Corinthians 9:22-23"
+        },
+        "In his dream about Vacation Bible School, Pastor Chad illustrated how easy it is for well-meaning people to let frustration over changing methods get in the way of the core mission of reaching children with the love of Christ. When are you most tempted to prioritize your preferred routine or way of doing things over the ultimate purpose of loving God and loving others?",
+        "Pastor Chad emphasized that while our methods, technology, and approaches may have to adjust, the foundational gospel and the mission never change. How might the Lord be inviting you to practice greater flexibility in your current relationships, ministry, or family routines this week?",
+        "What is one concrete, actionable step you can take in the coming days to \"fall forward\"—whether by starting a conversation, extending an invitation, or adjusting your schedule to show the love of Jesus to someone around you?"
+      ]
     },
     {
       "title": "Facing Opposition - Monitor Situation",
@@ -1657,7 +2183,24 @@
       "date": "2025-05-25",
       "scripture": "Nehemiah 4:1-14",
       "speaker": "Daniel Leslie",
-      "videoId": "da6a0c1b-f5b3-11f1-853d-1fdcacaea757"
+      "videoId": "da6a0c1b-f5b3-11f1-853d-1fdcacaea757",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Daniel shared an illustration about watching lawn-mowing videos where someone works hard to clean up an overgrown yard, only for a neighbor to complain or call the police. What is a satisfying task or hobby you enjoy watching or doing, and have you ever had someone criticize something you were trying to do with good intentions?"
+        },
+        "In Nehemiah 4:1–3, Sanballat and Tobiah mocked the Jews’ efforts to rebuild the wall, questioning their strength and the quality of their work. Looking at how people reacted back then, why do you think external opposition often begins with mockery, cynicism, or trying to throw people into confusion?",
+        "Daniel observed that culture often pushes back whenever believers attempt to make spiritual progress or do good work for God. Where do you currently observe opposition, distraction, or discouragement pushing against your faith or your community?",
+        "In Nehemiah 4:10, even the strong tribe of Judah began to grow weary, saying, \"The strength of the laborers fails. Since there is so much rubble, we will never be able to rebuild the wall.\" When facing an overwhelming task, seasons of fatigue, or spiritual weariness, what are the specific thoughts or fears that most tempt you to give up?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Nehemiah 4:14. Silently ask yourself: In what area of your life have you been relying on your own strength rather than remembering the Lord who is great and awesome?",
+          "ref": "Nehemiah 4:14"
+        },
+        "Daniel pointed out that while Nehemiah trusted God for ultimate victory, he also had the people pray and actively set a guard day and night (Nehemiah 4:9, 13). How do you balance trusting God completely with taking practical, vigilant steps to protect your spiritual health, family, and relationships?",
+        "Nehemiah reminded the people that they were not just building stones; they were fighting alongside and for their brothers, sisters, children, and homes. Who in your life or church community currently needs someone to stand guard and fight alongside them through prayer, encouragement, or practical help?",
+        "Looking at the \"rubble\" or areas of spiritual vulnerability in your own routine right now, how might God be inviting you this week to set concrete guards in place—such as consistent prayer, community accountability, or renewed commitment to the mission—to stay spiritually prepared?"
+      ]
     },
     {
       "title": "All Hands on Deck",
@@ -1665,7 +2208,23 @@
       "date": "2025-05-18",
       "scripture": "Nehemiah 3",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "3dacd068-f5b4-11f1-853d-757d056ddf0b"
+      "videoId": "3dacd068-f5b4-11f1-853d-757d056ddf0b",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about getting distracted by all the merchandise at Sam's Club on the way to buy bottled water in the very back of the store. What is an errand or store trip where you always walk in for one specific item but end up leaving with things you never planned to buy?"
+        },
+        "In Nehemiah 3, the rebuilding of Jerusalem's wall was organized into 40 distinct sections so that different families, leaders, and tradespeople worked on sections near their homes. What does this level of coordination suggest about how the original community understood shared responsibility and collective effort under difficult circumstances?",
+        "Pastor Chad noted that while many groups rallied together, the nobles of Tekoa \"did not lift a finger\" to help, yet the work pressed forward anyway. When have you seen a meaningful project or ministry hindered because leaders were waiting for 100% agreement or full participation before getting started?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Nehemiah 3:1 and the decision to begin rebuilding at the Sheep Gate—the gate closest to the temple where sacrificial animals entered. Consider what parts of your spiritual life, your relationship with God, or your heart's protection feel most vulnerable to distraction or attack right now. Pastor Chad emphasized that if you are pursuing a restart or a new direction in life, the very first place you must rebuild and protect is your own heart and soul. When life gets chaotic or demanding, what early warning signs alert you that your heart is being neglected and you have taken your eyes off Jesus?",
+          "ref": "Nehemiah 3:1"
+        },
+        "Pastor Chad mentioned that there is often great excitement on the first step of a journey, but it takes deeper endurance to remain faithful on the hundredth step when the initial novelty wears off. What practices help you stay committed to the daily, routine work of discipleship when the initial emotional high has faded?",
+        "Reflect on the small, behind-the-scenes roles Pastor Chad highlighted—like the volunteers setting out chairs every Saturday morning so others have a place to hear the Gospel. How might God be inviting you to view your current everyday responsibilities, however minor they seem, as vital parts of His mission?",
+        "As you consider your upcoming week, what is one concrete, actionable step of service or obedience you feel called to take—whether stepping out of consumer mode into active serving, or setting up a protective boundary around your heart against spiritual distraction?"
+      ]
     },
     {
       "title": "Let God Lead - Evaluate and Go",
@@ -1673,7 +2232,24 @@
       "date": "2025-05-11",
       "scripture": "Nehemiah 2:11-20",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "863255d5-f5b4-11f1-87c3-6781926f70af"
+      "videoId": "863255d5-f5b4-11f1-87c3-6781926f70af",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Chaz shared a humorous story about a tennis player's mother whose purse seemed to carry an answer for every possible medical emergency, like Mary Poppins. What is the most unusual, surprising, or oddly specific item you or someone in your family always keeps on hand \"just in case\"?"
+        },
+        "When Nehemiah arrived in Jerusalem (Nehemiah 2:11–16), he went out quietly at night with only a few men to inspect the broken walls and burned gates before telling anyone his plans. Why do you think it was vital for Nehemiah to observe the reality of the damage firsthand and form an unbiased evaluation before taking action?",
+        "Chaz outlined five steps from Nehemiah’s leadership: know the problem, get permission (first from God, then earthly leaders), get the people, get the resources, and get to work. When facing a setback or starting a new project in your own life, which of these steps do you typically find most challenging or most tempting to skip?",
+        "Chaz used the humorous example of his mother's chocolate pie turning into \"chocolate soup\" repeatedly until she stepped back to identify the precise step where the recipe went wrong. In what areas of life are you most tempted to sugarcoat a broken situation or keep repeating the same routine instead of pausing to make an honest, realistic evaluation?",
+        "Referencing 1 Corinthians 12, Chaz compared feeling insignificant to being a \"pinky toe\" in the body of Christ, yet emphasized that God designs every member with a distinct, necessary purpose. When have you felt like your contribution or spiritual role didn't matter, and how did God or community help restore your sense of purpose?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Nehemiah 2:18. Quietly consider: Where in your life today do you need God to strengthen your hands rather than relying on your own stamina?",
+          "ref": "Nehemiah 2:18"
+        },
+        "Nehemiah did not tell the people to rebuild the wall for him; he invited them into community action by saying, \"Come, let's rebuild... so that we will no longer be in disgrace.\" Who are the trusted \"prayer warriors\" or partners in your life who provide spiritual accountability, and how transparent are you with them about your current battles?",
+        "If you find yourself in need of a personal \"redo\" or fresh start today, how might God be inviting you to surrender your own blueprint, align with His direction, and take one concrete, faithful step of rebuilding this week?"
+      ]
     },
     {
       "title": "Prepared and Ready",
@@ -1681,7 +2257,24 @@
       "date": "2025-05-04",
       "scripture": "Nehemiah 2:1-10",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "e4aadcdc-f5b3-11f1-a3bf-239fddd22dae"
+      "videoId": "e4aadcdc-f5b3-11f1-a3bf-239fddd22dae",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad opened his message comparing life decisions to playing putt-putt golf—specifically trying to time a shot through an opening and closing door on a windmill or house. What is one of the most frustrating or memorable mini-golf obstacles you have ever faced, and how did your shot turn out?"
+        },
+        "In Nehemiah 1:11–2:4, several months passed between when Nehemiah first heard about Jerusalem's broken walls in winter and when the king noticed his sadness in the spring (the month of Nisan). Why do you think God often has us wait between placing a burden on our hearts and opening the door to act, and what cultural risks was Nehemiah taking by appearing sad before King Artaxerxes?",
+        "Pastor Chad highlighted that Nehemiah served as the king’s cupbearer—a role requiring deep trust and daily personal risk. When the king finally noticed his grief and asked, \"What is your request?\", Nehemiah paused to shoot up a quick prayer before answering. What does this tell us about Nehemiah's reliance on God, and how can we cultivate that same reflex to pray silently before responding to unexpected openings or hard conversations?",
+        "Pastor Chad remarked that when presented with a massive problem, our natural tendency is often to ask God to send someone else, whereas Nehemiah said, \"Send me.\" When you look at your family, workplace, or community, where do you see brokenness that you have been waiting for someone else to step in and fix? How might God be prompting you to be the answer instead of a spectator?",
+        "When King Artaxerxes granted permission to go, Nehemiah did not just leave; he explicitly requested letters for safe passage and timber from Asaph for building materials (Nehemiah 2:7–8). Pastor Chad emphasized that we often ask God for direction, but we fail to ask for protection and necessary resources. In your own spiritual life, what makes it difficult to ask God boldly for both the safety and the practical resources needed to do what He has called you to do?",
+        "Pastor Chad warned that moving outside of God's will leaves us vulnerable, referencing 1 Peter 5:8 where the adversary prowls like a roaring lion waiting for a wandering sheep. When in your life have you felt most tempted to step off God’s path to pursue personal convenience, career focus, or simply what felt comfortable in the culture? What were the consequences of drifting away from the flock?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to consider the following passage and thought. Silently examine your heart: Are your current prayers focused primarily on getting God to endorse your own plans, or are you actively aligning your requests with His will?",
+          "ref": "1 John 5:14-15"
+        },
+        "Whether you are starting fresh, needing a \"redo,\" or entering a completely new chapter of life, what is one concrete step of action you will take this week to align your daily schedule and decisions with God's timing rather than your own? How might God be inviting you to actively seek His protection and resources for that step?"
+      ]
     },
     {
       "title": "Bathed in Prayer",
@@ -1689,14 +2282,50 @@
       "date": "2025-04-27",
       "scripture": "Nehemiah 1:4-11",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "dfa8839b-f5b3-11f1-a3bf-1d3d78aa7c43"
+      "videoId": "dfa8839b-f5b3-11f1-a3bf-1d3d78aa7c43",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about wanting to hit a \"redo\" or \"restart\" button just a couple of hours into a chaotic day, as well as the difference between real family trips and the polished photos posted online. When is a time in your life when an ordinary day or trip went completely off the rails, but you can laugh about it now?"
+        },
+        "When Hanani brought news about Jerusalem's broken walls and burned gates, Nehemiah did not try to \"photoshop\" the report or pretend things were fine. What do you think made this news so devastating to Nehemiah, and why is an honest assessment of our brokenness necessary before any rebuilding can begin?",
+        "Pastor Chad described the modern \"Facebook effect\"—putting on a smiling face and presenting highlight reels to others while struggling underneath. Where do you see our culture promoting the idea that needing help is a sign of weakness or failure?",
+        "In Nehemiah 1:5–11, Nehemiah responds to the crisis by fasting, praying, and confessing not just the nation’s sins, but his own and his family's part in them. How does owning our shortcomings, rather than blaming outside circumstances or others, shift our perspective when we approach God?",
+        "Pastor Chad pointed out that Satan often whispers two extremes: either that we are \"not good enough\" to turn to God, or that \"we don't really need that much help.\" Which of these lies do you feel most tempted to believe when you face struggles or failure?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on Nehemiah 1:8–9. Consider quietly: What area of your life feels scattered, broken down, or in need of God's gathering grace today?",
+          "ref": "Nehemiah 1:8-9"
+        },
+        "Pastor Chad shared that as the body of Christ, we were never meant to carry burdens alone, but instead need to be a safe \"shoulder to lean on.\" How might God be inviting you to drop the polished exterior and reach out for support or prayer within your community this week?",
+        "Rather than striving ahead toward a distant destination on your own strength, Pastor Chad reminded the church to simply \"follow Jesus\" step-by-step. What is one concrete, actionable step you can take today to let Jesus direct your path and initiate a fresh start?"
+      ]
     },
     {
       "title": "Easter 2025",
       "date": "2025-04-20",
       "scripture": "Romans",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "e36273aa-f5b2-11f1-a3bf-e9db67c7f948"
+      "videoId": "e36273aa-f5b2-11f1-a3bf-e9db67c7f948",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad opened his message by joking about folklore and tall tales like Davy Crockett or Captain Jack Sparrow. What is a favorite legend, family tall tale, or movie plot that you always wished was actually true?"
+        },
+        "Pastor Chad posed the question, \"When does a story or a report become reality?\" Looking at historical events or personal news, what typically convinces you that a remarkable claim is truly fact rather than fiction?",
+        "In Romans 6:3–4, Paul explains to his original audience: \"Are you unaware that all of us who were baptized into Christ Jesus were baptized into his death? Therefore, we were buried with him by baptism into death in order that just as Christ was raised from the dead by the glory of the Father, so too we may walk in newness of life.\"",
+        "What do you think Paul was communicating to the believers in Rome about the direct connection between Jesus' physical resurrection and their day-to-day behavior?",
+        "Pastor Chad contrasted the disciples running away and hiding behind locked doors with their boldness just weeks later preaching repentance in the streets, willing to face martyrdom. What does that dramatic shift reveal to you about the personal impact of witnessing the resurrected Christ?",
+        "In the message, Pastor Chad highlighted how various people encountered the crucifixion and resurrection: Peter wrestling with denial, John feeling uncertain about next steps, the women walking in grief and routine, and Malchus unexpectedly experiencing mercy from someone he saw as an enemy. Which of these individuals' postures or emotions resonates most with where you find yourself right now?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to consider Pastor Chad's illustration of his trip to Germany—where people appeared drained of joy like \"walking zombies\"—and evaluate your own spiritual state."
+        },
+        "Ponder Romans 6:4: \"...so we too may walk in newness of life.\"",
+        "Ask yourself quietly: Am I truly walking with Christ in newness of life, or have I settled into merely going through religious motions?",
+        "Pastor Chad emphasized that believers are called to \"go and make, not stay and wait.\" In what areas of your daily routine (such as work, family, or community) do you feel most tempted to become passive or keep your faith comfortable rather than actively walking out your transformation?",
+        "What is one tangible, concrete step you can take this week to share hope, show unexpected compassion (like Jesus showed to Malchus), or \"walk in newness of life\" with someone in your circle of influence?"
+      ]
     },
     {
       "title": "Power of Prayer",
@@ -1704,7 +2333,24 @@
       "date": "2025-04-13",
       "scripture": "James 5:13-18",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "eb37bf33-f5b9-11f1-a3bf-e36856381dc1"
+      "videoId": "eb37bf33-f5b9-11f1-a3bf-e36856381dc1",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about how our culture cannot stand silence—pointing out how restaurants always play background music so we don't have to hear each other chew. When you are alone at home or in your car, do you prefer total silence, or do you always need music, a podcast, or the TV running in the background? Why do you think that is?"
+        },
+        "In James 5:13–18, James instructs believers on how to respond in every season—praying when suffering, singing praises when cheerful, and calling church leaders to pray when sick. What do you observe about how prayer was woven into the everyday life of the early church community?",
+        "Pastor Chad mentioned that we often treat conversations with God like a one-way street where we do all the talking and never stop to listen. When you look at broader cultural communication today, how does that one-way tendency affect our human relationships, and how does it spill over into how you interact with God?",
+        "Hebrews 4:16 encourages us to approach God's throne of grace with boldness because Jesus serves as our high priest who understands our weaknesses. When you bring your requests to God, does your posture feel more hesitant or bold? What holds you back from approaching Him completely openly?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of total silence. Read and reflect on James 5:16: Quiet the plans and noise of your week, and simply listen for what God may be prompting in your heart.",
+          "ref": "James 5:16"
+        },
+        "Pastor Chad challenged us to examine the strength of our faith by taking an honest look at our prayer lives, asking whether our prayers are focused primarily on our own comfort or on what God wants. When you look at the things you have prayed for recently, what do they reveal about what you value most?",
+        "Pastor Chad shared how he used to dislike church business meetings when decisions were debated and voted on before anyone stopped to ask God what He wanted, emphasizing the need to \"bathe everything in prayer.\" In your own life, what major decisions or circumstances are you currently tempted to solve using your own logic rather than submitting them to prayer first?",
+        "How might God be inviting you this week to shift your prayer life from a list of demands to a genuine two-way relationship, and what is one concrete, intentional step you can take to create space to listen to Him?"
+      ]
     },
     {
       "title": "Patience",
@@ -1712,7 +2358,24 @@
       "date": "2025-04-06",
       "scripture": "James 5:7-11",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "4ba72708-f5b4-11f1-87c3-2fe722ffb365"
+      "videoId": "4ba72708-f5b4-11f1-87c3-2fe722ffb365",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Jordan joked about how satisfying it can sometimes feel to come home and \"vent\" or complain about daily frustrations. What is one petty or harmless daily annoyance (like waiting in traffic, slow internet, or grocery lines) that usually tests your patience the most?"
+        },
+        "Jordan noted that in James 5:7-11, James uses the metaphor of an ancient farmer waiting for early and late rains—a seasonal rhythm that the original listeners understood was necessary for crops to grow. When you observe our culture today, how does our expectation of instant gratification conflict with this biblical picture of waiting and patient endurance?",
+        "Jordan shared how easy it is to limit our faith to an hour and a half on Sunday morning rather than living out \"faith in real life\" during the rest of the week. In what specific ways does your daily routine during the week either encourage or hinder your ability to trust God with your everyday needs?",
+        "In James 5:9, believers are cautioned: \"Do not complain about one another so that you will not be judged. Look, the judge stands at the door.\" Jordan also referenced Jesus' teaching in Matthew 7:3 about pointing out a splinter in a brother's eye while ignoring the log in one's own. When are you most tempted to criticize or complain about family members or brothers and sisters in Christ, and what does that tendency reveal about what is going on inside your own heart?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on this passage cited by Jordan. Quietly bring before God any current \"rainy season,\" loss, or personal struggle in your life where you find it difficult to wait with patience or joy.",
+          "ref": "James 1:2-4"
+        },
+        "Jordan admitted that while it is easy to quote James 1:2–4 to others going through suffering, it is profoundly difficult to embrace when you are the one enduring the trial. Looking back on a difficult season you have experienced, how did you see the Lord show compassion and mercy, even if you did not recognize it in the middle of the storm?",
+        "Considering the message of pursuing harmony and patience with those who might be difficult or different from you, how might God be inviting you this week to extend forgiveness, hold back complaints, or show active grace to someone in your family, workplace, or church community?",
+        "What is one concrete, actionable step you can take this week to practice \"faith in real life\"—whether that means letting go of control over a specific burden in prayer, inviting someone to join your community, or serving someone in practical need?"
+      ]
     },
     {
       "title": "Battle of Wills",
@@ -1720,7 +2383,23 @@
       "date": "2025-03-30",
       "scripture": "James 4:13-17",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "150b3e90-f5b5-11f1-87c3-ab480c234d22"
+      "videoId": "150b3e90-f5b5-11f1-87c3-ab480c234d22",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad joked about needing a vacation to recover from a vacation, and shared how intensely competitive he became whenever he stepped onto a tennis court. What is a hobby, game, or sport that brings out an unexpectedly intense or competitive side of you?"
+        },
+        "In James 4:13–15, James addresses people making plans to travel, do business, and make a profit without considering God's will. When the early church heard this, what mindset was James trying to correct regarding their daily investments and life plans?",
+        "Pastor Chad mentioned that many people in our culture believe God exists, but they struggle to believe He is truly personal and actively involved in their daily lives. What cultural or personal reasons do you think lead people to view God as distant rather than personal?",
+        "Pastor Chad used the illustration of treating God like a genie in a pocket—pulling Him out only when we have a request or crisis, rather than submitting to His Lordship every day of the week. In what areas of your daily routine (such as work, finances, or family) do you find it easiest to unintentionally compartmentalize your faith from your actions?",
+        "Consider the story of Ananias and Sapphira from Acts, which Pastor Chad connected to James 4:17 (\"it is sin to know the good and yet not do it\"). Peter rebuked them not because of the amount they kept, but because they sought personal praise and lied to God. What does genuine Lordship look like when our desire for reputation or financial security conflicts with obedience?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the words of James 4:14–15. Silently ask yourself: Where have I been leaning on my own plans instead of surrendering control to the Lord? Pastor Chad challenged the congregation with the thought that many believers are more passionate about their careers, families, or vices than they are about Jesus. How do your calendar, energy, and conversations reflect what you are most passionate about right now?",
+          "ref": "James 4:14-15"
+        },
+        "As you look at the week ahead, what concrete step is God inviting you to take to yield control—whether that means bringing a specific decision to Him in prayer before acting, aligning your workplace ethics with your faith, or sharing the hope of Christ with someone in your community?"
+      ]
     },
     {
       "title": "Humble - Part 2",
@@ -1728,14 +2407,46 @@
       "date": "2025-03-23",
       "scripture": "James 4:7-12",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "ba06ebaf-f5b4-11f1-87c3-73c043253584"
+      "videoId": "ba06ebaf-f5b4-11f1-87c3-73c043253584",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Have you ever used an old GPS device like a TomTom, or had your navigation glitch and send you completely off course? Share a funny or stressful story about a time you found yourself lost on a road trip."
+        },
+        "In the sermon on James 4:7–10, the pastor highlighted the twin commands to \"submit to God\" and \"resist the devil.\" Looking at the passage, what did James mean when he told his original readers that resisting the devil causes him to flee, and how does invoking the authority of Jesus play a central role in that resistance?",
+        "The pastor used the parable of the prodigal son to illustrate how God responds when we draw near to Him—not with pride or an expectation of shame, but by running to meet us. When you think about turning back to God after a mistake, is your natural inclination to expect grace and a warm embrace, or do you find yourself dreading a \"walk of shame\"? Why do you think that is?",
+        "The sermon described being \"double-minded\" as loving God while simultaneously loving our own desires or fearing other people's opinions more than God's. What are some ways our culture tempts Christians to minimize or laugh off compromise rather than taking sin seriously?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on James 4:8–10. Quietly ask yourself: Where in your life have you treated a \"little\" sin lightly, and how is God calling you to genuine, heartfelt repentance today?",
+          "ref": "James 4:8-10"
+        },
+        "When you honestly examine your spiritual life right now, do you feel like you are actively moving toward God, running away from Him, or spinning your wheels in a ditch? What internal fears or outside pressures are keeping you from moving forward?",
+        "The pastor challenged the congregation to \"fail forward\"—to take intentional steps of faith (such as sharing the gospel or reaching out to someone in need) even when you don't know the full path or fear falling short. In what specific area or relationship is God inviting you to take a courageous step forward this week, trusting Him to guide your direction?"
+      ]
     },
     {
       "title": "For God So Loved",
       "date": "2025-03-16",
       "scripture": "John",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "20b351ad-f5be-11f1-a3bf-ed30a80cc5af"
+      "videoId": "20b351ad-f5be-11f1-a3bf-ed30a80cc5af",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad kicked off his message with a debate about who holds the title of \"the GOAT\" (Greatest of All Time) in basketball. Who is your absolute \"GOAT\" in sports, music, or another field, and what makes you willing to defend that choice?"
+        },
+        "Pastor Chad described how the 2004–2008 USA Men's Olympic Basketball \"Redeem Team\" realized that their old ways were no longer working and that their entire culture needed a reset. When looking at Nicodemus approaching Jesus in John 3, what similarities do you see between needing a team reset and Jesus telling a devout religious leader that he must be \"born again\"?",
+        "In his sermon on John 3:16 and 1 John 4:16, Pastor Chad illustrated relationships using a triangle with God at the top, explaining that true love originates from God Himself. How does the cultural use of the word \"love\"—like loving food or a sports team—differ from the biblical definition of God being love?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to read and reflect on John 3:16. Consider Pastor Chad's reminder: What emotions or thoughts surface when you sit with the reality that God's love for you is fully aware of your past and future mistakes?",
+          "ref": "John 3:16"
+        },
+        "Pastor Chad addressed a widespread cultural issue: believing facts about Jesus versus surrendering to Him as Lord. Why do you think it is so easy to settle for intellectual belief or past religious rituals while avoiding daily, active surrender?",
+        "Pastor Chad shared the story of Kobe Bryant working out at 4:00 AM, which eventually inspired his entire team to adopt a culture of daily discipline. In your own walk with Christ, what does daily \"picking up your cross\" and surrendering control actually look like, and where do you find it hardest to give up control?",
+        "Towards the end of the service, Pastor Chad led a prayer for friends, coworkers, and family members who may not know Jesus as their Lord. Who has God placed on your heart recently, and how might He be inviting you to take a bold, loving step toward sharing Christ with them this week?"
+      ]
     },
     {
       "title": "Humble - Part 1",
@@ -1743,7 +2454,23 @@
       "date": "2025-03-09",
       "scripture": "James 4:1-6",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "eecc49d0-f5b4-11f1-a3bf-23dcb2d40f93"
+      "videoId": "eecc49d0-f5b4-11f1-a3bf-23dcb2d40f93",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "What is one everyday sound or small word you hear constantly throughout your week that instantly shifts your mood, for better or worse?"
+        },
+        "The transcript captures isolated, fragmented moments of presence and self-acknowledgment (\"I am,\" \"It is,\" \"Yeah\"). When you observe how people communicate today in brief texts, clips, or quick exchanges, what patterns do you notice about how we express our identity and presence to others?",
+        "Consider the simple affirmation \"It is.\" How do you typically react when life presents a reality you cannot change—do you find yourself leaning into acceptance, or do you instinctively push back and resist?",
+        "Looking at the moments where someone simply states \"I am,\" how comfortable are you with being fully present in a space without feeling the pressure to perform, produce, or explain yourself?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to sit with the phrase \"I am.\" Allow yourself to step away from your titles, tasks, and anxieties, focusing purely on the reality of your existence in this present moment."
+        },
+        "In the transcript, we see the phrase \"I don't know\" standing alongside simple declarations of certainty. When are you most tempted to pretend you have things figured out rather than admitting uncertainty or acknowledging mystery?",
+        "What personal truths about who you are have felt drowned out recently by the noise, expectations, or pace of daily life?",
+        "How might this focus on quiet, fundamental presence be inviting you to strip away unnecessary noise and simplify how you show up in your relationships this week?"
+      ]
     },
     {
       "title": "Discerning Truth",
@@ -1759,7 +2486,25 @@
       "date": "2025-02-23",
       "scripture": "James 3:1-12",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "22add801-f5b5-11f1-a3bf-edfccbc56e37"
+      "videoId": "22add801-f5b5-11f1-a3bf-edfccbc56e37",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "What is one daily routine or simple ritual in your life that helps you feel grounded when things get busy or chaotic?"
+        },
+        "When you observe how our culture communicates today, how often do people pause to truly listen before responding with a quick \"yes\" or acknowledgment?",
+        "In everyday conversations, how does simply answering \"yes\" or agreeing out of habit differ from speaking with real intention and follow-through?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes of silence to reflect on this principle of integrity in communication."
+        },
+        "Let your statement be: \"Yes, yes\" or \"No, no\"; anything beyond these comes from an unsettled heart.",
+        "Notice what thoughts or hesitations arise as you reflect on the weight of keeping your words simple, clear, and honest.",
+        "When are you most tempted to say \"yes\" to something or someone, even when you know deep down that your true answer should be \"no\"?",
+        "How does the pressure to please others or maintain an image influence the way you declare who you are and what you stand for?",
+        "When you consider the areas of your life where your words have not matched your actions, what underlying fear or expectation might be causing that divide?",
+        "How might a call to complete honesty and simplicity be inviting you to change a specific commitment or conversation in your life this week?"
+      ]
     },
     {
       "title": "Faith and Works",
@@ -1783,7 +2528,23 @@
       "date": "2025-02-02",
       "scripture": "James 1:19-27",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "f0d3bd66-f5b5-11f1-a3bf-d71927c0b66d"
+      "videoId": "f0d3bd66-f5b5-11f1-a3bf-d71927c0b66d",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "What is one everyday sound, word, or quiet signal that always grabs your immediate attention, no matter what else you are doing?"
+        },
+        "When you observe how people communicate in today's fast-paced culture, how often do you notice meaningful messages being missed or reduced to background noise?",
+        "What challenges do you face when you try to distinguish essential, true voices from the constant distractions around you?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on this principle: Stillness allows us to perceive what is essential beneath life's noise. What thoughts or feelings surface when you allow yourself to sit in complete quiet?"
+        },
+        "In what specific areas of your personal life are you most tempted to let outside clutter drown out your inner focus and values?",
+        "How does the pressure to constantly produce, speak, or react affect your ability to truly listen to others and understand your own needs?",
+        "What is one concrete, actionable boundary you can establish this week to reduce unnecessary noise and create space for intentional focus?",
+        "How might your core values be inviting you to show up differently in your daily routine starting tomorrow?"
+      ]
     },
     {
       "title": "Trials and Maturity",
@@ -1791,7 +2552,23 @@
       "date": "2025-01-26",
       "scripture": "James 1:2-18",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "2cdab710-f5b6-11f1-853d-65aed2ea75e8"
+      "videoId": "2cdab710-f5b6-11f1-853d-65aed2ea75e8",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "What is one everyday sound or brief phrase you hear regularly that instantly changes your mood or brings a smile to your face?"
+        },
+        "When you look at the brief words spoken throughout our daily lives—such as a simple \"Thank you\" or \"Okay\"—what effect do these small acknowledgments have on the atmosphere around us?",
+        "Think about moments where conversation drops away and very little is said. How comfortable are you with silence or minimal interaction when you are with other people, and what do you think that reveals about your need for communication?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in complete silence to consider this principle: Even when words are scarce or absent, our presence and attention communicate value to those around us. Notice what thoughts, restlessness, or peace arise within you during this stillness."
+        },
+        "When you find yourself in environments where you feel unheard or where words seem inadequate, what internal emotions or tensions do you struggle with the most?",
+        "How does the rush of modern culture push you to constantly speak, explain, or perform, rather than pause and listen?",
+        "In what specific relationships might you be relying too much on noise and busyness rather than intentional, attentive presence?",
+        "How might you be invited this week to practice deliberate simplicity in your speech—perhaps offering a genuine \"thank you\" or choosing thoughtful listening over unnecessary words? What is one concrete situation where you will put this into action?"
+      ]
     },
     {
       "title": "Service",
@@ -1815,7 +2592,24 @@
       "date": "2025-01-05",
       "scripture": "Matthew 22:37-40",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "3a7b06e3-f5b6-11f1-87c3-b1e24225ca88"
+      "videoId": "3a7b06e3-f5b6-11f1-87c3-b1e24225ca88",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "What is a request or favor—like running out late at night in the cold to pick up a milkshake or a favorite treat—that you would only do for someone you truly love?"
+        },
+        "In Matthew 22 and Deuteronomy 6, Jesus repeats the command to love God with all your heart, soul, and mind, linking it directly to loving your neighbor as yourself. When people in ancient Israel heard the Shema recited daily, it served as an ongoing recalibration of their priorities. When you observe our culture today, what common things compete with God for our primary affection and attention?",
+        "Pastor Chad shared how easy it is to become consumed by everyday distractions, such as constantly refreshing sports updates or scrolling social media, rather than focusing on Christ. When you examine your own daily routine, what secondary interests or worries tend to consume most of your time and emotional energy?",
+        "In 1 John 2:3–6, John writes that knowing God is directly tied to keeping His commandments and walking as Jesus walked. Pastor Chad emphasized that \"love requires action.\" How would you describe the difference between loving what Jesus has done for you versus actively loving Jesus Himself through your lifestyle?",
+        "Pastor Chad asked a pointed question about prayer: Do our conversations with God consist mostly of asking for requests, or do we pause and create space to listen? When you look into what Pastor Chad called a \"spiritual mirror,\" how healthy is your personal prayer life and time spent in God's Word?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on 1 John 4:19. Consider that God loved you fully, knowing every flaw, mistake, and struggle you would ever face. Silently consider the question Pastor Chad asked: Where is your heart today?",
+          "ref": "1 John 4:19"
+        },
+        "Pastor Chad reminded us that you cannot treat others like garbage Monday through Saturday and expect to worship God authentically on Sunday. In what relationships or everyday encounters—whether with family, coworkers, or strangers who frustrate you—are you most tempted to withhold grace and love?",
+        "Looking back over the past year, Pastor Chad posed the challenge: \"Are you closer to God today than you were a year ago?\" As you look ahead into this coming year, how might God be inviting you to move beyond simply \"playing church\" to actively \"being the church\" in concrete, daily actions?"
+      ]
     },
     {
       "title": "Path to the King",
@@ -1823,7 +2617,22 @@
       "date": "2024-12-29",
       "scripture": "Isaiah",
       "speaker": "Daniel Leslie",
-      "videoId": "98452f84-f5b6-11f1-853d-ada1f646f42c"
+      "videoId": "98452f84-f5b6-11f1-853d-ada1f646f42c",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Daniel shared a humorous story about staying up until 3:00 AM on Christmas morning assembling an elaborate 51-piece toy kitchen with over a hundred screws. What is one memorable gift, holiday project, or \"assembly required\" challenge that you found yourself wrestling with over the holidays?"
+        },
+        "In Isaiah 10 and 11, God speaks of clearing a majestic forest down to bare stumps before promising that a new shoot would emerge from the stump of Jesse. What would an image of total devastation followed by a tiny sign of life have communicated to Isaiah’s original audience facing the threat of destruction?",
+        "Daniel distinguished between cultural \"wishing\" (like hoping for a favorite casserole or specific shoes) and biblical hope as described in Hebrews 6:19—an immovable \"anchor for the soul.\" How do you personally define the difference between everyday optimism and steadfast biblical hope when circumstances around you feel shaken?",
+        "Isaiah 11:1–5 describes a King who does not judge by outward appearances or hearsay, but executes righteousness with perfect wisdom and equity. In what ways does our culture typically evaluate leaders and worth, and how does King Jesus' standard of judgment challenge or comfort you?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on this foundational principle shared in the sermon. Consider where you are currently experiencing groaning or weariness, and silently yield those burdens to King Jesus. When you look at your life right now—whether in your health, family, finances, or personal struggles—where do things feel most like a \"cleared forest\" or an overwhelming flood? How does knowing that Jesus conquered the grave alter your perspective on these seemingly insurmountable situations?"
+        },
+        "Isaiah 11:6–9 paints a striking vision of the wolf dwelling with the lamb, predators and prey at peace, and creation no longer at war with itself. When you observe hostility, division, or friction in your relationships or community, how does the promise of a future, harmonious creation shape the way you respond to conflict today?",
+        "In Isaiah 11:10–16, God gathers dispersed people from all corners of the earth to find true rest under the banner of Christ. Reflecting on Daniel’s point that genuine rest follows shared labor and mission, how might King Jesus be inviting you this week to step out in service, share biblical hope with someone who feels depleted, or actively enter into His rest?"
+      ]
     },
     {
       "title": "King is Coming",
@@ -1831,7 +2640,24 @@
       "date": "2024-12-15",
       "scripture": "Isaiah 9:1-5",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "a42de461-f5b6-11f1-853d-8def1672c967"
+      "videoId": "a42de461-f5b6-11f1-853d-8def1672c967",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad mentioned being a huge movie fan who loves quoting films like Pirates of the Caribbean. What is a comfort movie or holiday film you can watch over and over without getting tired of it, and why?"
+        },
+        "In the sermon, Pastor Chad highlighted how Isaiah 9 pointed to the region of Zebulun, Naphtali, and Galilee—an oppressed, overlooked northern area divided by different factions (Pharisees, Zealots, Herodians, and pagans)—as the place where a great light would dawn. When you observe our culture today, what similarities do you notice between those ancient groups and the ways people currently search for hope outside of God?",
+        "Pastor Chad described the curse from Pirates of the Caribbean—being alive on the outside while feeling completely dead and numb on the inside—as a picture of walking in spiritual darkness. How have you observed this tension play out in modern life, where everything can look successful or put together externally while an internal void remains?",
+        "Pastor Chad compared withdrawing from God to spiritual \"solitary confinement,\" noting that isolation leads to negativity, emotional walls, and a loss of joy. When you face seasons of stress, grief, or exhaustion, what subtle warning signs show you that you are pulling away into isolation rather than leaning into God and community?",
+        "Reflect on Pastor Chad's story about floating through the pitch-black cave in Puerto Rico, where even an inch of incoming light dramatically pierced the darkness and revealed the faces of everyone around him. When in your life has God's presence or truth cut through a seemingly overwhelming season of darkness, and how did that shift your perspective?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the words of Isaiah 9:2 and Matthew 4:16. Quietly ask yourself: Where in my heart or daily circumstances have I been relying on my own flashlight rather than stepping into the fullness of God's light?",
+          "ref": "Isaiah 9:2"
+        },
+        "Pastor Chad emphasized from Isaiah 9:4–5 and Ephesians 6 that God calls us to lay down our own weapons, burdens, and armor because Christ has already shattered the yoke of sin and fights for us. What heavy burden, grievance, or battle are you currently trying to fight in your own strength that you need to surrender to Jesus?",
+        "Pastor Chad reminded the church that you are either running toward the light or drifting away from it. How might God be inviting you this week to take one concrete, proactive step toward His light—whether through joining authentic fellowship (koinonia), spending intentional time in His Word, or surrendering a specific area of hidden struggle?"
+      ]
     },
     {
       "title": "See the Truth",
@@ -1839,13 +2665,47 @@
       "date": "2024-12-08",
       "scripture": "Isaiah 8:11-22",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "d454db7f-f5b6-11f1-87c3-dd05e98b031c"
+      "videoId": "d454db7f-f5b6-11f1-87c3-dd05e98b031c",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a humorous story about swearing he would never wear Capri pants like tennis star Rafael Nadal, only to find himself at age 44 wearing shorts over compression pants. What is one trend, fashion style, or habit you swore you would never adopt, but eventually did?"
+        },
+        "In Isaiah 8:11–13, God instructs Isaiah not to follow the way of the people, not to call everything a conspiracy that they call a conspiracy, and not to fear what they fear. When Isaiah's original audience heard this, their nation was facing impending invasion, political turmoil, and food shortages. What do you think made it so difficult for God's people back then to avoid getting swept up in the fears and theories of the crowd around them?",
+        "Looking at our culture today, what kinds of cultural panics, conspiracy theories, or worldly anxieties—similar to the Y2K craze Pastor Chad recalled—tend to distract us from trusting God? How do these external distractions subtly pull our focus away from Christ?",
+        "Pastor Chad distinguished between merely knowing about Jesus versus surrendering to His Lordship. When you examine your own life, what does the difference between believing in Jesus and letting Him be the actual master of your day-to-day decisions look like to you?",
+        "In Matthew 16, Peter boldly declares that Jesus is the Messiah, yet just moments later, Jesus rebukes him with, \"Get behind me, Satan!\" because Peter was focused on human concerns rather than God's concerns. When are you most tempted to think you have a better plan or timeline than God does, effectively trying to lead Him instead of following Him?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on the words of Isaiah 8:13 and 8:17. Ask yourself: What has recently competed with God for my awe, fear, and attention?",
+          "ref": "Isaiah 8:13"
+        },
+        "Pastor Chad challenged the congregation with the question: \"Who is leading your life?\" What is one specific area of your life—such as your career, finances, family, or future plans—where you find it hardest to relinquish control and truly wait on the Lord?",
+        "Considering the hymn Pastor Chad quoted, \"Lead On, O King Eternal,\" how might God be inviting you to take a concrete, actionable step this week to step out of the driver's seat and let King Jesus lead that specific area?"
+      ]
     },
     {
       "title": "Lottie Moon Sunday",
       "slug": "lottie-moon-sunday-2024-12-01",
       "date": "2024-12-01",
-      "videoId": "3f0acdd2-f5be-11f1-853d-9163cec483b5"
+      "videoId": "3f0acdd2-f5be-11f1-853d-9163cec483b5",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Thinking about the Christmas season, parades, and holiday gatherings mentioned at the beginning of the service, what is your favorite holiday tradition or treat that always brings you joy?"
+        },
+        "In the message, Jamie walked through Esther 4:13–17, where Mordecai challenges Queen Esther regarding the impending destruction of her people. When considering the original audience and context, why was Esther initially so hesitant to approach King Xerxes, and what was at stake for her personally?",
+        "Jamie highlighted that a life of influence starts with realizing we cannot escape trouble in a broken world. When have you experienced pushback, hardship, or fear of danger when trying to do what is right or follow God's direction?",
+        "Mordecai boldly declared that if Esther remained silent, relief and deliverance would arise from another place. How does knowing that God’s kingdom cannot be stopped change how you view your personal role and responsibility in His mission?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to reflect on this Scripture passage and quote shared by Jamie: \"The needs of these people press upon my soul and I cannot be silent. It is grievous to think of these human souls going down to death without even one opportunity of hearing the name of Jesus.\" Lottie Moon Silently ask God: Where has He placed me \"for such a time as this,\" and what fears or comforts keep me silent?",
+          "ref": "Esther 4:14"
+        },
+        "Jamie shared his personal journey of grief, unexpected life turns, and serving with the International Mission Board, noting that we often cannot comprehend how God might use us. When are you most tempted to tell God what you can or cannot do because of your age, limitations, or life circumstances?",
+        "Both Jamie and the pastor highlighted the sobering reality of global lostness—that roughly 174,000 people enter eternity every day without the gospel. How does that statistic impact your heart when contrasted with the day-to-day comforts of our own culture and routines?",
+        "Esther resolved, \"If I perish, I perish,\" committing to prayer, fasting, and sacrificial obedience. How might God be inviting you this week to step out of your comfort zone—whether through sacrificial giving to missions, dedicated prayer, or sharing the hope of Christ with someone in your everyday life?"
+      ]
     },
     {
       "title": "Virgin will conceive",
@@ -1853,7 +2713,23 @@
       "date": "2024-11-24",
       "scripture": "Isaiah 7",
       "speaker": "Dr. Chad Ramsey",
-      "videoId": "bb55ee89-f5b6-11f1-853d-95c517813a82"
+      "videoId": "bb55ee89-f5b6-11f1-853d-95c517813a82",
+      "questions": [
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a funny story about receiving a convincing phishing email from \"Ginger at weselljewelry.com\" asking for personal account details. What is the most obvious, ridiculous, or memorable scam message or call you have ever encountered?"
+        },
+        "In Isaiah 7:10–12, King Ahaz refuses to ask for a sign under the guise of piety, claiming he will not test the Lord. Pastor Chad explained that Ahaz was confusing God's gracious offer with Israel's rebellion at Massah in Exodus 17. Looking at Ahaz's historical situation, why do you think he preferred his own understanding over taking God at His word?",
+        "Pastor Chad used the illustration of Jurassic Park scientists using frog DNA to \"fill in the gaps,\" which led to chaos. In our broader culture and in our everyday lives, what examples have you seen where people assume they know better than God and try to fill in the missing details themselves?",
+        {
+          "label": "Moment of silent reflection",
+          "text": "Take two minutes in silence to consider Proverbs 3:5–6 and Isaiah 7:14. Consider where in your life right now you might be relying on your own logic rather than resting in God's presence as \"God with us.\" When are you most tempted to lean on your own understanding rather than waiting on God's guidance—is it during financial decisions, family relationships, health crises, or vocational crossroads? What does that struggle feel like for you internally?",
+          "ref": "Proverbs 3:5-6"
+        },
+        "Pastor Chad emphasized that the virgin birth of Jesus (Immanuel) was a sign so magnificent and impossible that only God could take credit for it. How does resting in the reality of an all-powerful, miracle-working God challenge your natural doubts or fears about the circumstances you currently face?",
+        "Pastor Chad described life as offering a clear choice of faith: either fully surrendering your life to Jesus as Lord (Choice A) or following your own understanding (Choice B), noting that there is no \"Option C.\" Where do you currently find yourself in that decision, and what keeps you from a fuller, deeper surrender to Him?",
+        "How might Immanuel—\"God with us\"—be inviting you this week to stop trying to control an uncertain outcome, and what is one concrete, actionable step you can take today to hand that specific situation over to Him in prayer and obedience?"
+      ]
     },
     {
       "title": "Here am I",
@@ -2175,7 +3051,6 @@
     },
     {
       "title": "Sunday Morning Worship",
-      "slug": "sunday-morning-worship-2024-02-04",
       "date": "2024-02-04",
       "videoId": "edc889f7-f5be-11f1-87c3-87e43fdf2118"
     },
@@ -2736,15 +3611,15 @@
       "videoId": "a3a4bc84-f5c9-11f1-a3bf-db2f9fb9f9a0"
     },
     {
+      "title": "Sozo Children's Choir - Sunday Morning Worship",
+      "date": "2022-08-07",
+      "videoId": "3a5a4853-f5ca-11f1-87c3-97b7d53356bc"
+    },
+    {
       "title": "Sozo Children's Choir",
       "slug": "sozo-childrens-choir-2022-08-07",
       "date": "2022-08-07",
       "videoId": "ace694db-f5c9-11f1-87c3-25ac2ae4f920"
-    },
-    {
-      "title": "Sozo Children's Choir - Sunday Morning Worship",
-      "date": "2022-08-07",
-      "videoId": "3a5a4853-f5ca-11f1-87c3-97b7d53356bc"
     },
     {
       "title": "Sunday Morning Worship",

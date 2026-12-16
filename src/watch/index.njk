@@ -113,7 +113,7 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
       <p class="lib-count muted" aria-live="polite">{{ msgs.length }} messages</p>
       <ul class="lib-grid">
         {%- for m in msgs %}
-        {%- set s = sermons.series | seriesInfo(m.series) %}
+        {%- set s = sermons.series | seriesInfo(m.series or 'Standalone Sermons') %}
         <li{% if loop.index > 24 %} hidden{% endif %} data-series="{{ m.series or 'Standalone' }}" data-book="{{ m.scripture | sermonBook }}" data-speaker="{{ m.speaker }}">
           <a class="lib-card" href="/watch/{{ m | sermonSlug }}/">
             <div class="art series-art lib-art">{% if s.art %}<img src="{{ s.art }}" alt="" loading="lazy">{% else %}<span class="lib-art-title">{{ m.series or m.title }}</span>{% endif %}</div>
