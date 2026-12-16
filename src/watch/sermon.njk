@@ -49,7 +49,8 @@ eleventyComputed:
         {%- if s.art %}<div class="art series-art"><img src="{{ s.art }}" alt="{{ s.artAlt }}" loading="lazy"></div>{% endif %}
         <div class="eyebrow" style="font-size:15px;margin-top:18px">More from this series</div>
         <h2 style="font-size:30px;margin-top:6px">{{ m.series }}</h2>
-        {%- set more = sermons.messages | sameSeries(m.series) %}
+        {%- set all = sermons.messages | sameSeries(m.series) %}
+        {%- set more = all | around(m, 5) %}
         {%- else %}
         {%- set others = sermons.messages | standalone %}
         <div class="eyebrow" style="font-size:15px">{% if others.length > 1 %}More standalone sermons{% else %}Recent messages{% endif %}</div>
@@ -61,6 +62,9 @@ eleventyComputed:
           <li{% if x.title == m.title and x.date == m.date %} aria-current="page"{% endif %}><a href="/watch/{{ x | sermonSlug }}/">{{ x.title }}</a> <span class="muted">{{ x.scripture }}{% if not m.series and x.series %} · {{ x.series }}{% endif %}</span></li>
           {%- endfor %}
         </ol>
+        {%- if m.series and all.length > more.length %}
+        <p class="sermon-all"><a href="/watch/?series={{ m.series | urlencode }}#messages">See all {{ all.length }} in {{ m.series }} →</a></p>
+        {%- endif %}
       </aside>
     </div>
   </div>

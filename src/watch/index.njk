@@ -159,6 +159,16 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
     rows.forEach((r) => { r.hidden = r.dataset.by !== by; if (!r.hidden) choose(r, ''); });
   }));
   rows.forEach((r) => r.addEventListener('click', (e) => { const c = e.target.closest('.lib-chip'); if (c) choose(r, c.dataset.val); }));
+  // A link like /watch/?series=When%20In%20Romans opens the library on that series (or ?book= / ?speaker=)
+  const params = new URLSearchParams(location.search);
+  for (const key of ['series', 'book', 'speaker']) {
+    const want = params.get(key);
+    const row = [...rows].find((r) => r.dataset.by === key);
+    if (!want || !row || ![...row.querySelectorAll('.lib-chip')].some((c) => c.dataset.val === want)) continue;
+    tabs.forEach((t) => { if (t.dataset.by === key) t.click(); });
+    choose(row, want);
+    break;
+  }
 })();
 </script>
 

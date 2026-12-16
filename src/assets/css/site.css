@@ -205,6 +205,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .sermon-more a { font-weight: 700; }
 .sermon-more li[aria-current] a { color: var(--ink); }
 .sermon-more .muted { display: block; font-size: 15px; }
+.sermon-all { margin-top: 12px; font-size: 17px; font-weight: 700; }
 .sermon-notes { display: grid; gap: 28px 48px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 .sermon-questions { margin: 18px 0 0; padding-left: 24px; }
 .sermon-questions li { padding: 8px 0; font-size: 19px; }
@@ -217,7 +218,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .sermon-read { display: block; font-weight: 700; margin: 6px 0; }
 .lib-more { margin-top: 24px; }
 .lib-more[hidden] { display: none; }
-@media (max-width: 900px) { .sermon-notes { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .sermon-notes { grid-template-columns: minmax(0, 1fr); } .sermon-series .series-art { display: none; } .sermon-series .eyebrow { margin-top: 0 !important; } }
 .resi-frame { margin-top: 32px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #fff; }
 .series-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .art-sm { border-radius: 16px; background: var(--tint-2); color: var(--ink-soft); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 15px; }

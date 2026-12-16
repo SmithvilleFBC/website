@@ -40,6 +40,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("sermonSpeakers", (msgs) => [...new Set((msgs || []).map((m) => m.speaker).filter(Boolean))]);
   eleventyConfig.addFilter("paras", (x) => (Array.isArray(x) ? x : x ? [x] : []));
   eleventyConfig.addFilter("standalone", (msgs) => (msgs || []).filter((m) => !m.series));
+  // Up to n messages around cur (newer ones first), for long series on a sermon page
+  eleventyConfig.addFilter("around", (list, cur, n = 5) => {
+    const i = list.indexOf(cur);
+    if (list.length <= n || i < 0) return list;
+    const start = Math.max(0, Math.min(i - Math.floor(n / 2), list.length - n));
+    return list.slice(start, start + n);
+  });
   eleventyConfig.addFilter("sameSeries", (msgs, name) => (msgs || []).filter((m) => m.series === name));
   // The newest few other messages, for a standalone sermon's side list
   eleventyConfig.addFilter("recentAround", (msgs, cur) => (msgs || []).filter((m) => m !== cur).slice(0, 4));
