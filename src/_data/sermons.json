@@ -1,5 +1,5 @@
 {
-  "_howTo": "One entry per Sunday sermon, newest first. title is the sermon's own title, without the series name. scripture is the main passage (the Scripture tab files it under its book). videoId is the last part of the sermon's Resi Studio address: studio.resi.io/media/library/<video id>. The podcast audio is found by matching \"Series: Title\" to the podcast episode title, so nothing to add for it. summary and questions come from Resi Studio's AI; leave them out if there aren't any.",
+  "_howTo": "One entry per Sunday sermon, newest first. title is the sermon's own title, without the series name. scripture is the main passage (the Scripture tab files it under its book). videoId is the last part of the sermon's Resi Studio address: studio.resi.io/media/library/<video id>. The podcast audio is found by matching \"Series: Title\" to the podcast episode title, so nothing to add for it. summary (one or more paragraphs) and questions come from Resi Studio's AI; leave them out if there aren't any. Leave announcements and prayer requests out of the summary. A question can be plain text, or {label, text} for an icebreaker, or {label, quote, ref, text} for a Scripture reflection (CSB, checked word for word).",
   "series": [
     {
       "name": "Glory of God",
@@ -20,19 +20,78 @@
       "scripture": "Luke 2:15-19",
       "speaker": "Dr. Chad Ramsey",
       "videoId": "973706d2-f70c-11f1-87c3-c3fb6b2d1756",
-      "summary": "[Summary from Resi Studio's AI for this sermon.]",
+      "summary": [
+        "When Jesus was born, the good news went first to shepherds. People pushed them to the side, and the courts wouldn't even accept them as witnesses. But God chose them anyway. They weren't qualified by status or background. They were qualified because God sent them, and the same is true for us.",
+        "The shepherds hurried to Bethlehem talking the whole way. But when they saw King Jesus in the manger, the talking stopped. They didn't complain or offer God their opinions. Like Job standing before the Almighty, they were simply in awe. In Jesus' presence the noise fades, and we find the peace only He can give.",
+        "Then they went and told everyone what they had seen. Pastor Chad shares how children at our backpack ministry heard the Christmas story for the first time, right here in our own town. His challenge for the week: stop the babbling, lay your burdens down, fix your eyes on King Jesus, and go tell the story."
+      ],
       "questions": [
-        "[Discussion question 1 from Resi Studio's AI]",
-        "[Discussion question 2]",
-        "[Discussion question 3]"
+        {
+          "label": "Icebreaker",
+          "text": "Pastor Chad shared a humorous observation about how parents prepare differently for their first child compared to their second. What is a funny parenting habit, family Christmas tradition, or holiday preparation routine that you have seen or experienced in your own life?"
+        },
+        "Pastor Chad pointed out from Luke 2 that the good news of Jesus' birth was delivered first to shepherds—people who were culturally sidelined and legally disqualified from serving as witnesses in court. What does God's choice to entrust this message to social outcasts reveal about His character and the nature of the gospel?",
+        "In the sermon, Pastor Chad noted that after hearing the angels, the shepherds were \"babbling\" with excitement on the way to Bethlehem, but once they arrived before the newborn King, they were struck with quiet awe. Why do you think encountering the presence of God silences our natural tendency to complain, offer opinions, or make demands?",
+        "Pastor Chad reflected on how easy it is to become consumed by seasonal busyness—to-do lists, holiday events, and traditions—while neighbors and children right in our own community have never actually heard the real story of Jesus. Where do you observe our culture drifting away from the true meaning of Christmas, and how has that drift subtly influenced your own focus during the holidays?",
+        "Drawing a comparison to Job questioning God in Job 38–42, Pastor Chad described how being in God's presence brings true perspective to our hardships, griefs, and anxieties. When life feels chaotic or painful, what grievances or fears do you find yourself most tempted to voice, and what makes it difficult to surrender those burdens?",
+        {
+          "label": "Moment of silent reflection",
+          "quote": "Glory to God in the highest heaven, and peace on earth to people he favors!",
+          "ref": "Luke 2:14",
+          "text": "Take two minutes in silence. Bring your current worries, exhaustion, and to-do lists to mind, and consciously picture yourself laying them down before the throne of God. Allow the quiet reality of King Jesus to replace your mental noise with His promised peace."
+        },
+        "Once the shepherds experienced the peace of being in the King's presence, they hurried out to tell everyone what they had seen, leaving their hearers amazed. How might God be inviting you this week to step out of your comfort zone and share the good news of Jesus with someone in your everyday life who needs hope?",
+        "What is one concrete, practical step you will take in the coming days to slow down, \"stop babbling,\" and fix your eyes on the King so you can carry His peace into your home, workplace, or community?"
       ]
     },
-    { "title": "Shepherd's Calling", "series": "Glory of God", "date": "2026-12-06", "scripture": "Luke 2:8-20", "speaker": "Dr. Chad Ramsey" },
-    { "title": "Know the Team", "series": "When In Romans", "date": "2026-11-22", "scripture": "Romans 16:1-18", "speaker": "Dr. Chad Ramsey" },
-    { "title": "All Hail Jesus", "series": "When In Romans", "date": "2026-11-15", "scripture": "Romans 15:7-13", "speaker": "Dr. Chad Ramsey" },
-    { "title": "Not About Me", "series": "When In Romans", "date": "2026-11-08", "scripture": "Romans 15:1-6", "speaker": "Dr. Chad Ramsey" },
-    { "title": "Build Up Not Tear Down", "series": "When In Romans", "date": "2026-11-01", "scripture": "Romans 14:13-23", "speaker": "Dr. Chad Ramsey" },
-    { "title": "Big Picture Focus", "series": "When In Romans", "date": "2026-10-25", "scripture": "Romans 14:9-12", "speaker": "Dr. Chad Ramsey" },
-    { "title": "Clothe Yourself in Christ", "series": "When In Romans", "date": "2026-10-11", "scripture": "Romans 13:11-14", "speaker": "Daniel Leslie" }
+    {
+      "title": "Shepherd's Calling",
+      "series": "Glory of God",
+      "date": "2026-12-06",
+      "scripture": "Luke 2:8-20",
+      "speaker": "Dr. Chad Ramsey"
+    },
+    {
+      "title": "Know the Team",
+      "series": "When In Romans",
+      "date": "2026-11-22",
+      "scripture": "Romans 16:1-18",
+      "speaker": "Dr. Chad Ramsey"
+    },
+    {
+      "title": "All Hail Jesus",
+      "series": "When In Romans",
+      "date": "2026-11-15",
+      "scripture": "Romans 15:7-13",
+      "speaker": "Dr. Chad Ramsey"
+    },
+    {
+      "title": "Not About Me",
+      "series": "When In Romans",
+      "date": "2026-11-08",
+      "scripture": "Romans 15:1-6",
+      "speaker": "Dr. Chad Ramsey"
+    },
+    {
+      "title": "Build Up Not Tear Down",
+      "series": "When In Romans",
+      "date": "2026-11-01",
+      "scripture": "Romans 14:13-23",
+      "speaker": "Dr. Chad Ramsey"
+    },
+    {
+      "title": "Big Picture Focus",
+      "series": "When In Romans",
+      "date": "2026-10-25",
+      "scripture": "Romans 14:9-12",
+      "speaker": "Dr. Chad Ramsey"
+    },
+    {
+      "title": "Clothe Yourself in Christ",
+      "series": "When In Romans",
+      "date": "2026-10-11",
+      "scripture": "Romans 13:11-14",
+      "speaker": "Daniel Leslie"
+    }
   ]
 }

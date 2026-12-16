@@ -65,7 +65,7 @@ eleventyComputed:
     <div>
       <div class="eyebrow">Summary</div>
       <div class="rule"></div>
-      <p class="lead" style="margin-top:0">{{ m.summary }}</p>
+      {%- for para in m.summary | paras %}<p class="lead sermon-summary">{{ para }}</p>{% endfor %}
     </div>
     {%- endif %}
     {%- if m.questions %}
@@ -75,7 +75,9 @@ eleventyComputed:
       <h2 style="font-size:30px">Discussion questions</h2>
       <p class="muted" style="margin-top:8px">For your small group, your family, or your own time with God.</p>
       <ol class="sermon-questions">
-        {%- for q in m.questions %}<li>{{ q }}</li>{% endfor %}
+        {%- for q in m.questions %}
+        <li>{% if q.text %}{% if q.label %}<b>{{ q.label }}:</b> {% endif %}{% if q.quote %}<blockquote class="sermon-verse"><p>“{{ q.quote }}”</p><cite>{{ q.ref }} (CSB)</cite></blockquote>{% endif %}{{ q.text }}{% else %}{{ q }}{% endif %}</li>
+        {%- endfor %}
       </ol>
     </div>
     {%- endif %}
