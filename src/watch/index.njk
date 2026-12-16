@@ -100,6 +100,7 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
       <div class="lib-chips" data-by="series" role="group" aria-label="Series">
         <button type="button" class="lib-chip" aria-pressed="true" data-val="">All series</button>
         {%- for s in sermons.series %}<button type="button" class="lib-chip" aria-pressed="false" data-val="{{ s.name }}">{{ s.name }}</button>{% endfor %}
+        {%- if msgs | standalone | length %}<button type="button" class="lib-chip" aria-pressed="false" data-val="Stand-alone">Stand-alone sermons</button>{% endif %}
       </div>
       <div class="lib-chips" data-by="book" role="group" aria-label="Book of the Bible" hidden>
         <button type="button" class="lib-chip" aria-pressed="true" data-val="">All books</button>
@@ -113,11 +114,11 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
       <ul class="lib-grid">
         {%- for m in msgs %}
         {%- set s = sermons.series | seriesInfo(m.series) %}
-        <li data-series="{{ m.series }}" data-book="{{ m.scripture | sermonBook }}" data-speaker="{{ m.speaker }}">
+        <li data-series="{{ m.series or 'Stand-alone' }}" data-book="{{ m.scripture | sermonBook }}" data-speaker="{{ m.speaker }}">
           <a class="lib-card" href="/watch/{{ m | sermonSlug }}/">
-            <div class="art series-art lib-art">{% if s.art %}<img src="{{ s.art }}" alt="" loading="lazy">{% else %}{{ m.series }}{% endif %}</div>
+            <div class="art series-art lib-art">{% if s.art %}<img src="{{ s.art }}" alt="" loading="lazy">{% else %}<span class="lib-art-title">{{ m.series or m.title }}</span>{% endif %}</div>
             <div class="lib-card-body">
-              <div class="lib-series">{{ m.series }}</div>
+              <div class="lib-series">{{ m.series or "Stand-alone sermon" }}</div>
               <h3>{{ m.title }}</h3>
               <p>{{ m.scripture }} · {{ m.speaker }}</p>
               <p class="muted">{{ m.date | sermonDate }}</p>

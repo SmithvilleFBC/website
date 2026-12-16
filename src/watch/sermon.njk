@@ -7,8 +7,8 @@ pagination:
   alias: m
 permalink: "/watch/{{ m | sermonSlug }}/"
 eleventyComputed:
-  title: "{{ m.title }} · {{ m.series }}"
-  description: "{{ m.series }}: {{ m.title }} ({{ m.scripture }}), {{ m.speaker }}, {{ m.date | sermonDate }}. Watch or listen, with discussion questions."
+  title: "{{ m.title }}{% if m.series %} · {{ m.series }}{% endif %}"
+  description: "{% if m.series %}{{ m.series }}: {% endif %}{{ m.title }} ({{ m.scripture }}), {{ m.speaker }}, {{ m.date | sermonDate }}. Watch or listen, with discussion questions."
 ---
 {#- One page per sermon in src/_data/sermons.json. Video plays from Resi; audio comes from the podcast episode with the same "Series: Title". -#}
 {%- set s = sermons.series | seriesInfo(m.series) -%}
@@ -17,7 +17,7 @@ eleventyComputed:
   <div class="wrap">
     <p class="sermon-back"><a href="/watch/#messages">← All messages</a></p>
     <div class="watch-top">
-      <div class="watch-main" data-podcast-title="{{ m.series }}: {{ m.title }}" data-feed="{{ site.links.podcastFeed }}">
+      <div class="watch-main" data-podcast-title="{{ m.podcastTitle or ((m.series + ': ' + m.title) if m.series else m.title) }}" data-feed="{{ site.links.podcastFeed }}">
         <div class="pod-tabs watch-tabs" role="tablist" aria-label="Watch or listen"{% if not hasVideo %} hidden{% endif %}>
           <button type="button" role="tab" aria-selected="true" data-mode="watch">Watch</button>
           <button type="button" role="tab" aria-selected="false" data-mode="listen" hidden>Listen</button>
@@ -39,19 +39,27 @@ eleventyComputed:
         <p class="sermon-status muted">Finding the audio…</p>
         {%- endif %}
         <div class="watch-caption">
-          <div class="eyebrow" style="font-size:15px">{{ m.series }} · {{ m.date | sermonDate }}</div>
+          <div class="eyebrow" style="font-size:15px">{{ m.series or "Stand-alone sermon" }} · {{ m.date | sermonDate }}</div>
           <h1 class="sermon-title">{{ m.title }}</h1>
           <p>{{ m.scripture }} · {{ m.speaker }}</p>
         </div>
       </div>
       <aside class="card card-tint sermon-series">
+        {%- if m.series %}
         {%- if s.art %}<div class="art series-art"><img src="{{ s.art }}" alt="{{ s.artAlt }}" loading="lazy"></div>{% endif %}
         <div class="eyebrow" style="font-size:15px;margin-top:18px">More from this series</div>
         <h2 style="font-size:30px;margin-top:6px">{{ m.series }}</h2>
+        {%- set more = sermons.messages | sameSeries(m.series) %}
+        {%- else %}
+        {%- set others = sermons.messages | standalone %}
+        <div class="eyebrow" style="font-size:15px">{% if others.length > 1 %}More stand-alone sermons{% else %}Recent messages{% endif %}</div>
+        <h2 style="font-size:30px;margin-top:6px">Keep watching</h2>
+        {%- set more = others if others.length > 1 else (sermons.messages | recentAround(m)) %}
+        {%- endif %}
         <ol class="sermon-more">
-          {%- for x in sermons.messages %}{% if x.series == m.series %}
-          <li{% if x.title == m.title %} aria-current="page"{% endif %}><a href="/watch/{{ x | sermonSlug }}/">{{ x.title }}</a> <span class="muted">{{ x.scripture }}</span></li>
-          {%- endif %}{% endfor %}
+          {%- for x in more %}
+          <li{% if x.title == m.title and x.date == m.date %} aria-current="page"{% endif %}><a href="/watch/{{ x | sermonSlug }}/">{{ x.title }}</a> <span class="muted">{{ x.scripture }}{% if not m.series and x.series %} · {{ x.series }}{% endif %}</span></li>
+          {%- endfor %}
         </ol>
       </aside>
     </div>

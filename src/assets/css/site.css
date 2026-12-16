@@ -189,6 +189,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .lib-card { display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: var(--radius); overflow: hidden; color: var(--ink); border: 1px solid var(--line); transition: box-shadow .15s; }
 .lib-card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .lib-art { border-radius: 0; }
+.lib-art-title { padding: 0 24px; text-align: center; font-size: 26px; line-height: 1.1; color: #fff; }
 .lib-card-body { padding: 18px 20px 20px; }
 .lib-series { font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
 .lib-card h3 { font-size: 25px; margin-top: 6px; }

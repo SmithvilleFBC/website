@@ -34,6 +34,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("sermonBooks", (msgs) => [...new Set((msgs || []).map((m) => bookOf(m.scripture)).filter(Boolean))].sort((a, b) => (BOOKS.indexOf(a) + 1 || 99) - (BOOKS.indexOf(b) + 1 || 99)));
   eleventyConfig.addFilter("sermonSpeakers", (msgs) => [...new Set((msgs || []).map((m) => m.speaker).filter(Boolean))]);
   eleventyConfig.addFilter("paras", (x) => (Array.isArray(x) ? x : x ? [x] : []));
+  eleventyConfig.addFilter("standalone", (msgs) => (msgs || []).filter((m) => !m.series));
+  eleventyConfig.addFilter("sameSeries", (msgs, name) => (msgs || []).filter((m) => m.series === name));
+  // The newest few other messages, for a stand-alone sermon's side list
+  eleventyConfig.addFilter("recentAround", (msgs, cur) => (msgs || []).filter((m) => m !== cur).slice(0, 4));
   eleventyConfig.addFilter("seriesInfo", (series, name) => (series || []).find((s) => s.name === name) || {});
   eleventyConfig.addPassthroughCopy({ "src/favicon.png": "favicon.png", "src/apple-touch-icon.png": "apple-touch-icon.png", "src/_redirects": "_redirects" });
   return {
