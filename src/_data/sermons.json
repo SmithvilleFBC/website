@@ -1,5 +1,5 @@
 {
-  "_howTo": "One entry per Sunday sermon, newest first. title is the sermon's own title, without the series name. Leave series out for a stand-alone sermon. scripture is the main passage (the Scripture tab files it under its book). videoId is the last part of the sermon's Resi Studio address: studio.resi.io/media/library/<video id>. The podcast audio is found by matching \"Series: Title\" to the podcast episode title, so nothing to add for it (for a stand-alone sermon, its title alone; if the episode is titled differently, put the episode title in podcastTitle). summary (one or more paragraphs) and questions come from Resi Studio's AI; leave them out if there aren't any. Leave announcements and prayer requests out of the summary. A question can be plain text, or {label, text} for an icebreaker, or {label, quote, ref, text} for a Scripture reflection (CSB, checked word for word).",
+  "_howTo": "One entry per Sunday sermon, newest first. title is the sermon's own title, without the series name. Leave series out for a sermon in the Standalone Sermons playlist in Resi. scripture is the main passage (the Scripture tab files it under its book). videoId is the last part of the sermon's Resi Studio address: studio.resi.io/media/library/<video id>. The podcast audio is found by matching \"Series: Title\" to the podcast episode title, so nothing to add for it (for a standalone sermon, its title alone; if the episode is titled differently, put the episode title in podcastTitle). summary (one or more paragraphs) and questions come from Resi Studio's AI; leave them out if there aren't any. Leave announcements and prayer requests out of the summary. A question can be plain text, or {label, text} for an icebreaker, or {label, quote, ref, text} for a Scripture reflection (CSB, checked word for word).",
   "series": [
     {
       "name": "Glory of God",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "title": "All Hail Jesus",
+      "title": "Awakening Weekend: Next Level Faith",
       "podcastTitle": "When In Romans: All Hail Jesus",
       "date": "2026-11-15",
       "scripture": "Luke 17:11-19",

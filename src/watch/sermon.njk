@@ -39,7 +39,7 @@ eleventyComputed:
         <p class="sermon-status muted">Finding the audio…</p>
         {%- endif %}
         <div class="watch-caption">
-          <div class="eyebrow" style="font-size:15px">{{ m.series or "Stand-alone sermon" }} · {{ m.date | sermonDate }}</div>
+          <div class="eyebrow" style="font-size:15px">{{ m.series or "Standalone sermon" }} · {{ m.date | sermonDate }}</div>
           <h1 class="sermon-title">{{ m.title }}</h1>
           <p>{{ m.scripture }} · {{ m.speaker }}</p>
         </div>
@@ -52,7 +52,7 @@ eleventyComputed:
         {%- set more = sermons.messages | sameSeries(m.series) %}
         {%- else %}
         {%- set others = sermons.messages | standalone %}
-        <div class="eyebrow" style="font-size:15px">{% if others.length > 1 %}More stand-alone sermons{% else %}Recent messages{% endif %}</div>
+        <div class="eyebrow" style="font-size:15px">{% if others.length > 1 %}More standalone sermons{% else %}Recent messages{% endif %}</div>
         <h2 style="font-size:30px;margin-top:6px">Keep watching</h2>
         {%- set more = others if others.length > 1 else (sermons.messages | recentAround(m)) %}
         {%- endif %}

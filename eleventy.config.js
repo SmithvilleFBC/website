@@ -36,7 +36,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("paras", (x) => (Array.isArray(x) ? x : x ? [x] : []));
   eleventyConfig.addFilter("standalone", (msgs) => (msgs || []).filter((m) => !m.series));
   eleventyConfig.addFilter("sameSeries", (msgs, name) => (msgs || []).filter((m) => m.series === name));
-  // The newest few other messages, for a stand-alone sermon's side list
+  // The newest few other messages, for a standalone sermon's side list
   eleventyConfig.addFilter("recentAround", (msgs, cur) => (msgs || []).filter((m) => m !== cur).slice(0, 4));
   eleventyConfig.addFilter("seriesInfo", (series, name) => (series || []).find((s) => s.name === name) || {});
   eleventyConfig.addPassthroughCopy({ "src/favicon.png": "favicon.png", "src/apple-touch-icon.png": "apple-touch-icon.png", "src/_redirects": "_redirects" });
