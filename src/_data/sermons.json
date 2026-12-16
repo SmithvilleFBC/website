@@ -1,0 +1,38 @@
+{
+  "_howTo": "One entry per Sunday sermon, newest first. title is the sermon's own title, without the series name. scripture is the main passage (the Scripture tab files it under its book). videoId is the last part of the sermon's Resi Studio address: studio.resi.io/media/library/<video id>. The podcast audio is found by matching \"Series: Title\" to the podcast episode title, so nothing to add for it. summary and questions come from Resi Studio's AI; leave them out if there aren't any.",
+  "series": [
+    {
+      "name": "Glory of God",
+      "art": "https://lib.resi.media/9540536b-edc6-44d4-8205-01415f3b1e37/thumbnails/e85ac22c-55c3-4ed8-84a0-6cd57482ba68.jpg",
+      "artAlt": "Series graphic: the word BORN above a manger, with the line “The King Has Come.”"
+    },
+    {
+      "name": "When In Romans",
+      "art": "https://lib.resi.media/dc795a20-7897-4af9-b40c-b4c373a594ed/thumbnails/d114bda7-4eb5-4f76-bb75-3d4fb9eda850.jpg",
+      "artAlt": "Series graphic: “When In Romans, series on the foundations of the gospel” between Roman columns under a blue sky."
+    }
+  ],
+  "messages": [
+    {
+      "title": "Visiting the King",
+      "series": "Glory of God",
+      "date": "2026-12-13",
+      "scripture": "Luke 2:15-19",
+      "speaker": "Dr. Chad Ramsey",
+      "videoId": "973706d2-f70c-11f1-87c3-c3fb6b2d1756",
+      "summary": "[Summary from Resi Studio's AI for this sermon.]",
+      "questions": [
+        "[Discussion question 1 from Resi Studio's AI]",
+        "[Discussion question 2]",
+        "[Discussion question 3]"
+      ]
+    },
+    { "title": "Shepherd's Calling", "series": "Glory of God", "date": "2026-12-06", "scripture": "Luke 2:8-20", "speaker": "Dr. Chad Ramsey" },
+    { "title": "Know the Team", "series": "When In Romans", "date": "2026-11-22", "scripture": "Romans 16:1-18", "speaker": "Dr. Chad Ramsey" },
+    { "title": "All Hail Jesus", "series": "When In Romans", "date": "2026-11-15", "scripture": "Romans 15:7-13", "speaker": "Dr. Chad Ramsey" },
+    { "title": "Not About Me", "series": "When In Romans", "date": "2026-11-08", "scripture": "Romans 15:1-6", "speaker": "Dr. Chad Ramsey" },
+    { "title": "Build Up Not Tear Down", "series": "When In Romans", "date": "2026-11-01", "scripture": "Romans 14:13-23", "speaker": "Dr. Chad Ramsey" },
+    { "title": "Big Picture Focus", "series": "When In Romans", "date": "2026-10-25", "scripture": "Romans 14:9-12", "speaker": "Dr. Chad Ramsey" },
+    { "title": "Clothe Yourself in Christ", "series": "When In Romans", "date": "2026-10-11", "scripture": "Romans 13:11-14", "speaker": "Daniel Leslie" }
+  ]
+}

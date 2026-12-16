@@ -23,6 +23,17 @@ export default function (eleventyConfig) {
     const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
     return (events || []).filter((e) => (e.end || e.start).slice(0, 10) >= today).sort((x, y) => x.start.localeCompare(y.start));
   });
+  // Sermon library (src/_data/sermons.json)
+  const BOOKS = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth", "1 Samuel", "2 Samuel", "1 Kings", "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther", "Job", "Psalms", "Proverbs", "Ecclesiastes", "Song of Songs", "Isaiah", "Jeremiah", "Lamentations", "Ezekiel", "Daniel", "Hosea", "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi", "Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"];
+  const bookOf = (ref) => { const m = String(ref || "").trim().match(/^((?:[1-3]\s*)?[A-Za-z][A-Za-z ]*?)\s*\d/); const b = m ? m[1].replace(/\s+/g, " ") : String(ref || "").trim(); return b === "Psalm" ? "Psalms" : b; };
+  const slug = (s) => String(s).toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  eleventyConfig.addFilter("sermonBook", bookOf);
+  eleventyConfig.addFilter("sermonSlug", (m) => slug(`${m.series || ""} ${m.title}`));
+  eleventyConfig.addFilter("toSlug", slug);
+  eleventyConfig.addFilter("sermonDate", (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; });
+  eleventyConfig.addFilter("sermonBooks", (msgs) => [...new Set((msgs || []).map((m) => bookOf(m.scripture)).filter(Boolean))].sort((a, b) => (BOOKS.indexOf(a) + 1 || 99) - (BOOKS.indexOf(b) + 1 || 99)));
+  eleventyConfig.addFilter("sermonSpeakers", (msgs) => [...new Set((msgs || []).map((m) => m.speaker).filter(Boolean))]);
+  eleventyConfig.addFilter("seriesInfo", (series, name) => (series || []).find((s) => s.name === name) || {});
   eleventyConfig.addPassthroughCopy({ "src/favicon.png": "favicon.png", "src/apple-touch-icon.png": "apple-touch-icon.png", "src/_redirects": "_redirects" });
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
