@@ -28,10 +28,15 @@ export default function (eleventyConfig) {
   const bookOf = (ref) => { const m = String(ref || "").trim().match(/^((?:[1-3]\s*)?[A-Za-z][A-Za-z ]*?)\s*\d/); const b = m ? m[1].replace(/\s+/g, " ") : String(ref || "").trim(); return b === "Psalm" ? "Psalms" : b; };
   const slug = (s) => String(s).toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   eleventyConfig.addFilter("sermonBook", bookOf);
-  eleventyConfig.addFilter("sermonSlug", (m) => slug(`${m.series || ""} ${m.title}`));
+  eleventyConfig.addFilter("sermonSlug", (m) => m.slug || slug(`${m.series || ""} ${m.title}`));
   eleventyConfig.addFilter("toSlug", slug);
+  // "Romans 14:1-8 · Dr. Chad Ramsey", leaving out whichever is missing
+  eleventyConfig.addFilter("sermonLine", (m) => [m.scripture, m.speaker].filter(Boolean).join(" · "));
+  eleventyConfig.addFilter("bibleLink", (ref) => `https://www.biblegateway.com/passage/?search=${encodeURIComponent(ref)}&version=CSB`);
   eleventyConfig.addFilter("sermonDate", (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; });
   eleventyConfig.addFilter("sermonBooks", (msgs) => [...new Set((msgs || []).map((m) => bookOf(m.scripture)).filter(Boolean))].sort((a, b) => (BOOKS.indexOf(a) + 1 || 99) - (BOOKS.indexOf(b) + 1 || 99)));
+  // Series names, newest first (sermons are listed newest first)
+  eleventyConfig.addFilter("sermonSeries", (msgs) => [...new Set((msgs || []).map((m) => m.series).filter(Boolean))]);
   eleventyConfig.addFilter("sermonSpeakers", (msgs) => [...new Set((msgs || []).map((m) => m.speaker).filter(Boolean))]);
   eleventyConfig.addFilter("paras", (x) => (Array.isArray(x) ? x : x ? [x] : []));
   eleventyConfig.addFilter("standalone", (msgs) => (msgs || []).filter((m) => !m.series));

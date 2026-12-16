@@ -99,7 +99,7 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
       </div>
       <div class="lib-chips" data-by="series" role="group" aria-label="Series">
         <button type="button" class="lib-chip" aria-pressed="true" data-val="">All series</button>
-        {%- for s in sermons.series %}<button type="button" class="lib-chip" aria-pressed="false" data-val="{{ s.name }}">{{ s.name }}</button>{% endfor %}
+        {%- for s in msgs | sermonSeries %}<button type="button" class="lib-chip" aria-pressed="false" data-val="{{ s }}">{{ s }}</button>{% endfor %}
         {%- if msgs | standalone | length %}<button type="button" class="lib-chip" aria-pressed="false" data-val="Standalone">Standalone sermons</button>{% endif %}
       </div>
       <div class="lib-chips" data-by="book" role="group" aria-label="Book of the Bible" hidden>
@@ -114,13 +114,13 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
       <ul class="lib-grid">
         {%- for m in msgs %}
         {%- set s = sermons.series | seriesInfo(m.series) %}
-        <li data-series="{{ m.series or 'Standalone' }}" data-book="{{ m.scripture | sermonBook }}" data-speaker="{{ m.speaker }}">
+        <li{% if loop.index > 24 %} hidden{% endif %} data-series="{{ m.series or 'Standalone' }}" data-book="{{ m.scripture | sermonBook }}" data-speaker="{{ m.speaker }}">
           <a class="lib-card" href="/watch/{{ m | sermonSlug }}/">
             <div class="art series-art lib-art">{% if s.art %}<img src="{{ s.art }}" alt="" loading="lazy">{% else %}<span class="lib-art-title">{{ m.series or m.title }}</span>{% endif %}</div>
             <div class="lib-card-body">
               <div class="lib-series">{{ m.series or "Standalone sermon" }}</div>
               <h3>{{ m.title }}</h3>
-              <p>{{ m.scripture }} · {{ m.speaker }}</p>
+              {% if m | sermonLine %}<p>{{ m | sermonLine }}</p>{% endif %}
               <p class="muted">{{ m.date | sermonDate }}</p>
             </div>
           </a>
@@ -128,6 +128,7 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
         {%- endfor %}
       </ul>
     </div>
+    <button type="button" class="btn btn-outline lib-more"{% if msgs.length <= 24 %} hidden{% endif %}>Show more messages</button>
     <p class="muted" style="margin-top:28px">Looking for an older message? <a href="{{ site.links.watch }}">See everything on Resi</a>.</p>
   </div>
 </section>
@@ -138,14 +139,17 @@ description: Watch First Baptist Church Smithville live on Sundays at 10:00 AM, 
   if (!lib) return;
   const tabs = lib.querySelectorAll('[role=tab]'), rows = lib.querySelectorAll('.lib-chips');
   const items = lib.querySelectorAll('.lib-grid li'), count = lib.querySelector('.lib-count');
-  let by = 'series', val = '';
+  const more = document.querySelector('.lib-more'), PAGE = 24;
+  let by = 'series', val = '', shown = PAGE;
   function apply() {
     let n = 0;
-    items.forEach((li) => { const on = !val || li.dataset[by] === val; li.hidden = !on; if (on) n++; });
+    items.forEach((li) => { const on = !val || li.dataset[by] === val; if (on) n++; li.hidden = !on || n > shown; });
     count.textContent = n === 1 ? '1 message' : n + ' messages';
+    more.hidden = n <= shown;
   }
+  more.addEventListener('click', () => { shown += PAGE; apply(); });
   function choose(row, v) {
-    val = v;
+    val = v; shown = PAGE;
     row.querySelectorAll('.lib-chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.val === v)));
     apply();
   }

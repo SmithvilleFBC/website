@@ -8,7 +8,7 @@ pagination:
 permalink: "/watch/{{ m | sermonSlug }}/"
 eleventyComputed:
   title: "{{ m.title }}{% if m.series %} · {{ m.series }}{% endif %}"
-  description: "{% if m.series %}{{ m.series }}: {% endif %}{{ m.title }} ({{ m.scripture }}), {{ m.speaker }}, {{ m.date | sermonDate }}. Watch or listen, with discussion questions."
+  description: "{% if m.series %}{{ m.series }}: {% endif %}{{ m.title }} {% if m.scripture %}({{ m.scripture }}), {% endif %}{% if m.speaker %}{{ m.speaker }}, {% endif %}{{ m.date | sermonDate }}. Watch or listen, with discussion questions."
 ---
 {#- One page per sermon in src/_data/sermons.json. Video plays from Resi; audio comes from the podcast episode with the same "Series: Title". -#}
 {%- set s = sermons.series | seriesInfo(m.series) -%}
@@ -41,7 +41,7 @@ eleventyComputed:
         <div class="watch-caption">
           <div class="eyebrow" style="font-size:15px">{{ m.series or "Standalone sermon" }} · {{ m.date | sermonDate }}</div>
           <h1 class="sermon-title">{{ m.title }}</h1>
-          <p>{{ m.scripture }} · {{ m.speaker }}</p>
+          {% if m | sermonLine %}<p>{{ m | sermonLine }}</p>{% endif %}
         </div>
       </div>
       <aside class="card card-tint sermon-series">
@@ -84,7 +84,7 @@ eleventyComputed:
       <p class="muted" style="margin-top:8px">For your small group, your family, or your own time with God.</p>
       <ol class="sermon-questions">
         {%- for q in m.questions %}
-        <li>{% if q.text %}{% if q.label %}<b>{{ q.label }}:</b> {% endif %}{% if q.quote %}<blockquote class="sermon-verse"><p>“{{ q.quote }}”</p><cite>{{ q.ref }} (CSB)</cite></blockquote>{% endif %}{{ q.text }}{% else %}{{ q }}{% endif %}</li>
+        <li>{% if q.text %}{% if q.label %}<b>{{ q.label }}:</b> {% endif %}{% if q.quote %}<blockquote class="sermon-verse"><p>“{{ q.quote }}”</p><cite>{{ q.ref }} (CSB)</cite></blockquote>{% elif q.ref %}<a class="sermon-read" href="{{ q.ref | bibleLink }}">Read {{ q.ref }} (CSB) ↗</a> {% endif %}{{ q.text }}{% else %}{{ q }}{% endif %}</li>
         {%- endfor %}
       </ol>
     </div>
