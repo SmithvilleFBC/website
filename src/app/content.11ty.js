@@ -58,6 +58,22 @@ const sermonList = (site, sermons, page) => {
   }));
 };
 
+const recentSeries = (site, sermons, page, n) => {
+  const current = (site.currentSeries?.name || "").trim().toLowerCase();
+  const names = [];
+  for (const m of sermons.messages) {
+    if (m.series && !names.includes(m.series) && m.series.trim().toLowerCase() !== current) names.push(m.series);
+  }
+  return names.slice(0, n).map((name) => {
+    const art = (sermons.series || []).find((x) => x.name === name)?.art;
+    return clean({
+      title: name,
+      image: art ? (art.startsWith("http") ? art : page(art)) : undefined,
+      url: page(`/watch/?series=${encodeURIComponent(name)}#messages`),
+    });
+  });
+};
+
 export const data = {
   permalink: "/app/content.json",
   eleventyExcludeFromCollections: true,
@@ -100,7 +116,12 @@ export function render({ site, wednesday, events, sermons }) {
       image: real(site.currentSeries.art) ? site.currentSeries.art : undefined,
       url: site.currentSeries.url || watch,
     }),
-    moreSeries: (site.currentSeries.recent || []).map((s) => clean({ title: s.name, image: real(s.art) ? s.art : undefined, url: s.url || watch })),
+    // The six series before the current one, newest first, from the sermon
+    // library, so this row keeps itself up to date. The app opens each one in
+    // its library. (Falls back to site.currentSeries.recent without a library.)
+    moreSeries: sermons?.messages?.length
+      ? recentSeries(site, sermons, page, 6)
+      : (site.currentSeries.recent || []).map((s) => clean({ title: s.name, image: real(s.art) ? s.art : undefined, url: s.url || watch })),
     // The app's "Latest videos" list: the same latest message the website's
     // Sermons page plays. The weekly podcast task updates latestMessage in
     // site.json, so the website and the app change together.
