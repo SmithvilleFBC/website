@@ -1,0 +1,133 @@
+---
+layout: layouts/base.njk
+section: watch
+pagination:
+  data: sermons.messages
+  size: 1
+  alias: m
+permalink: "/watch/{{ m | sermonSlug }}/"
+eleventyComputed:
+  title: "{{ m.title }}{% if m.series %} · {{ m.series }}{% endif %}"
+  description: "{% if m.series %}{{ m.series }}: {% endif %}{{ m.title }} {% if m.scripture %}({{ m.scripture }}), {% endif %}{% if m.speaker %}{{ m.speaker }}, {% endif %}{{ m.date | sermonDate }}. Watch or listen, with discussion questions."
+---
+{#- One page per sermon in src/_data/sermons.json. Video plays from Resi; audio comes from the podcast episode with the same "Series: Title". -#}
+{%- set s = sermons.series | seriesInfo(m.series or 'Standalone Sermons') -%}
+{%- set hasVideo = m.videoId and site.resi.accountId -%}
+<section class="section sermon">
+  <div class="wrap">
+    <p class="sermon-back"><a href="/watch/#messages">← All messages</a></p>
+    <div class="watch-top">
+      <div class="watch-main" data-podcast-title="{{ m.podcastTitle or ((m.series + ': ' + m.title) if m.series else m.title) }}" data-feed="{{ site.links.podcastFeed }}">
+        <div class="pod-tabs watch-tabs" role="tablist" aria-label="Watch or listen"{% if not hasVideo %} hidden{% endif %}>
+          <button type="button" role="tab" aria-selected="true" data-mode="watch">Watch</button>
+          <button type="button" role="tab" aria-selected="false" data-mode="listen" hidden>Listen</button>
+        </div>
+        {%- if hasVideo %}
+        <div class="watch-player" data-mode="watch">
+          <iframe src="https://control.resi.io/webplayer/video.html?id={{ m.videoId | resiVideoId(site.resi.accountId) }}&type=library&autoplay=false" title="Video: {{ m.title }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>
+        {%- endif %}
+        <div class="pod-player sermon-audio" data-mode="listen" hidden>
+          {% if m.art or s.art %}<img class="pod-player-art" src="{{ m.art or s.art }}" alt="">{% endif %}
+          <div class="pod-player-main">
+            <div class="pod-now">Listen</div>
+            <div class="pod-player-title">{{ m.title }}</div>
+            <audio controls preload="none"></audio>
+          </div>
+        </div>
+        {%- if not hasVideo %}
+        <p class="sermon-status muted">Finding the audio…</p>
+        {%- endif %}
+        <div class="watch-caption">
+          <div class="eyebrow" style="font-size:15px">{{ m.series or "Standalone sermon" }} · {{ m.date | sermonDate }}</div>
+          <h1 class="sermon-title">{{ m.title }}</h1>
+          {% if m | sermonLine %}<p>{{ m | sermonLine }}</p>{% endif %}
+        </div>
+      </div>
+      <aside class="card card-tint sermon-series">
+        {%- if m.series %}
+        {%- if s.art %}<div class="art series-art"><img src="{{ s.art }}" alt="{{ s.artAlt }}" loading="lazy"></div>{% endif %}
+        <div class="eyebrow" style="font-size:15px;margin-top:18px">More from this series</div>
+        <h2 style="font-size:30px;margin-top:6px">{{ m.series }}</h2>
+        {%- set all = sermons.messages | sameSeries(m.series) %}
+        {%- set more = all | around(m, 5) %}
+        {%- else %}
+        {%- if m.art %}<div class="art series-art" style="margin-bottom:18px"><img src="{{ m.art }}" alt="{{ m.artAlt }}" loading="lazy"></div>{% endif %}
+        {%- set others = sermons.messages | standalone %}
+        <div class="eyebrow" style="font-size:15px">{% if others.length > 1 %}More standalone sermons{% else %}Recent messages{% endif %}</div>
+        <h2 style="font-size:30px;margin-top:6px">Keep watching</h2>
+        {%- set more = others if others.length > 1 else (sermons.messages | recentAround(m)) %}
+        {%- endif %}
+        <ol class="sermon-more">
+          {%- for x in more %}
+          <li{% if x.title == m.title and x.date == m.date %} aria-current="page"{% endif %}><a href="/watch/{{ x | sermonSlug }}/">{{ x.title }}</a> <span class="muted">{{ x.scripture }}{% if not m.series and x.series %} · {{ x.series }}{% endif %}</span></li>
+          {%- endfor %}
+        </ol>
+        {%- if m.series and all.length > more.length %}
+        <p class="sermon-all"><a href="/watch/?series={{ m.series | urlencode }}#messages">See all {{ all.length }} in {{ m.series }} →</a></p>
+        {%- endif %}
+      </aside>
+    </div>
+  </div>
+</section>
+
+{%- if m.summary or m.questions %}
+<section class="section section-tint">
+  <div class="wrap sermon-notes">
+    {%- if m.summary %}
+    <div>
+      <div class="eyebrow">Summary</div>
+      <div class="rule"></div>
+      {%- for para in m.summary | paras %}<p class="lead sermon-summary">{{ para }}</p>{% endfor %}
+    </div>
+    {%- endif %}
+    {%- if m.questions %}
+    <div class="card">
+      <div class="eyebrow">Talk it over</div>
+      <div class="rule"></div>
+      <h2 style="font-size:30px">Discussion questions</h2>
+      <p class="muted" style="margin-top:8px">For your small group, your family, or your own time with God.</p>
+      <ol class="sermon-questions">
+        {%- for q in m.questions %}
+        <li>{% if q.text %}{% if q.label %}<b>{{ q.label }}:</b> {% endif %}{% if q.quote %}<blockquote class="sermon-verse"><p>“{{ q.quote }}”</p><cite>{{ q.ref }} (CSB)</cite></blockquote>{% elif q.ref %}<a class="sermon-read" href="{{ q.ref | bibleLink }}">Read {{ q.ref }} (CSB) ↗</a> {% endif %}{{ q.text }}{% else %}{{ q }}{% endif %}</li>
+        {%- endfor %}
+      </ol>
+    </div>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}
+
+<script>
+(() => {
+  const root = document.querySelector('.watch-main');
+  if (!root) return;
+  const tabs = root.querySelector('.watch-tabs'), listenTab = tabs.querySelector('[data-mode=listen]');
+  const audioBox = root.querySelector('.sermon-audio'), audio = audioBox.querySelector('audio');
+  const status = root.querySelector('.sermon-status'), video = root.querySelector('.watch-player');
+  const norm = (t) => (t || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  function show(mode) {
+    tabs.querySelectorAll('[role=tab]').forEach((t) => t.setAttribute('aria-selected', String(t.dataset.mode === mode)));
+    if (video) video.hidden = mode !== 'watch';
+    audioBox.hidden = mode !== 'listen';
+    if (mode === 'listen' && video) { const f = video.querySelector('iframe'); f.src = f.src; } // stop the video
+    if (mode === 'watch') audio.pause();
+  }
+  tabs.querySelectorAll('[role=tab]').forEach((t) => t.addEventListener('click', () => show(t.dataset.mode)));
+  const want = norm(root.dataset.podcastTitle);
+  fetch(root.dataset.feed)
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then((xml) => {
+      const doc = new DOMParser().parseFromString(xml, 'text/xml');
+      const item = [...doc.querySelectorAll('item')].find((it) => norm(it.querySelector('title')?.textContent) === want);
+      const url = item?.querySelector('enclosure')?.getAttribute('url');
+      if (!url) throw new Error('no episode');
+      audio.src = url;
+      listenTab.hidden = false;
+      if (!video) { tabs.hidden = true; audioBox.hidden = false; if (status) status.hidden = true; }
+    })
+    .catch(() => {
+      if (status) status.innerHTML = 'This message isn’t on the podcast yet. <a href="{{ site.links.watch }}">Look for it on Resi</a>.';
+    });
+})();
+</script>

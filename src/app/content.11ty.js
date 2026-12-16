@@ -31,12 +31,55 @@ const latestVideo = (site) => {
   })];
 };
 
+// Sermon library (src/_data/sermons.json). The list goes in content.json;
+// each sermon's summary and discussion questions are a small separate file,
+// /app/sermons/<id>.json (built by src/app/sermon-notes.11ty.js), that the
+// app loads when someone opens that sermon.
+export const sermonSlug = (m) => m.slug || `${m.series || ""} ${m.title}`.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const sermonList = (site, sermons, page) => {
+  const art = (m) => {
+    const name = m.series || "Standalone Sermons";
+    const s = (sermons.series || []).find((x) => x.name === name) || {};
+    const a = m.art || s.art;
+    return a ? (a.startsWith("http") ? a : page(a)) : undefined;
+  };
+  return (sermons.messages || []).map((m) => clean({
+    id: sermonSlug(m),
+    title: m.title,
+    series: m.series,
+    date: m.date,
+    scripture: m.scripture,
+    speaker: m.speaker,
+    image: art(m),
+    video: m.videoId && site.resi?.accountId ? `https://control.resi.io/webplayer/video.html?id=${Buffer.from(`${site.resi.accountId}:${m.videoId}`).toString("base64")}&type=library&autoplay=false` : undefined,
+    podcastTitle: m.podcastTitle || (m.series ? `${m.series}: ${m.title}` : m.title),
+    notes: m.summary || m.questions ? true : undefined,
+    web: page(`/watch/${sermonSlug(m)}/`),
+  }));
+};
+
+const recentSeries = (site, sermons, page, n) => {
+  const current = (site.currentSeries?.name || "").trim().toLowerCase();
+  const names = [];
+  for (const m of sermons.messages) {
+    if (m.series && !names.includes(m.series) && m.series.trim().toLowerCase() !== current) names.push(m.series);
+  }
+  return names.slice(0, n).map((name) => {
+    const art = (sermons.series || []).find((x) => x.name === name)?.art;
+    return clean({
+      title: name,
+      image: art ? (art.startsWith("http") ? art : page(art)) : undefined,
+      url: page(`/watch/?series=${encodeURIComponent(name)}#messages`),
+    });
+  });
+};
+
 export const data = {
   permalink: "/app/content.json",
   eleventyExcludeFromCollections: true,
 };
 
-export function render({ site, wednesday, events }) {
+export function render({ site, wednesday, events, sermons }) {
   const sunday = site.sunday || [];
   const worship = sunday.find((s) => /worship/i.test(s.what) && s.guestFacing) || sunday[sunday.length - 1];
   const others = sunday.filter((s) => s !== worship).sort((a, b) => Number(b.guestFacing) - Number(a.guestFacing)).map((s) => `${s.what} ${shortTime(s.time)}${s.guestFacing ? "" : ` in ${s.where.replace(/^the /, "the ")}`}`);
@@ -64,6 +107,8 @@ export function render({ site, wednesday, events }) {
       podcastSpotify: real(site.links.podcastSpotify) ? site.links.podcastSpotify : undefined,
       // Home screen "FBC Café" card. Remove the link to hide the card.
       cafe: real(site.links.cafe) ? site.links.cafe : undefined,
+      // Folder of per-sermon notes files (summary and discussion questions).
+      sermonNotes: page("/app/sermons/"),
     }),
     currentSeries: clean({
       title: site.currentSeries.name,
@@ -71,11 +116,18 @@ export function render({ site, wednesday, events }) {
       image: real(site.currentSeries.art) ? site.currentSeries.art : undefined,
       url: site.currentSeries.url || watch,
     }),
-    moreSeries: (site.currentSeries.recent || []).map((s) => clean({ title: s.name, image: real(s.art) ? s.art : undefined, url: s.url || watch })),
+    // The six series before the current one, newest first, from the sermon
+    // library, so this row keeps itself up to date. The app opens each one in
+    // its library. (Falls back to site.currentSeries.recent without a library.)
+    moreSeries: sermons?.messages?.length
+      ? recentSeries(site, sermons, page, 6)
+      : (site.currentSeries.recent || []).map((s) => clean({ title: s.name, image: real(s.art) ? s.art : undefined, url: s.url || watch })),
     // The app's "Latest videos" list: the same latest message the website's
     // Sermons page plays. The weekly podcast task updates latestMessage in
     // site.json, so the website and the app change together.
     episodes: latestVideo(site),
+    // Every sermon in the library, newest first (the app's Sermons screens).
+    sermons: sermonList(site, sermons || {}, page),
     events: (events || []).map(clean),
     weekly: [
       {
