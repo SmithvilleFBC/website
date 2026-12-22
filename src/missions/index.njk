@@ -82,6 +82,7 @@ description: Mission trips and community days at First Baptist Church Smithville
         <h3>{{ t.title }}</h3>
         <p class="event-when">{{ t.when }}</p>
         <p>{{ t.about }}</p>
+        {% if t.registerUrl %}<div class="btn-row"><a class="btn btn-blue" href="{{ t.registerUrl }}">{{ t.registerLabel or "Register" }}</a></div>{% endif %}
       </article>
       {% endfor %}
     </div>
