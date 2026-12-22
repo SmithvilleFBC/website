@@ -1,0 +1,124 @@
+---
+layout: layouts/base.njk
+title: Missions
+section: connect
+description: Mission trips and community days at First Baptist Church Smithville. See what's coming up, which trips are good for first-timers, and how to go.
+---
+<section class="hero hero-short on-dark">
+  <div class="wrap hero-split">
+    <div>
+      <div class="eyebrow">Missions</div>
+      <div class="rule"></div>
+      <h1>From here<br>to all nations</h1>
+      <p class="lead">“Go, therefore, and make disciples of all nations…” <span class="cite">Matthew 28:19</span></p>
+      <p class="lead">You don't need experience to start. <b>You just need to say yes.</b></p>
+      <div class="btn-row">
+        <a class="btn btn-white" href="#trips">See upcoming trips</a>
+        <a class="btn btn-outline-light" href="{{ site.links.connectCard }}">I'm interested</a>
+      </div>
+    </div>
+    <svg class="rings" viewBox="0 0 460 460" role="img" aria-label="Circles spreading out from Smithville to Tennessee, the country and the nations.">
+      <g fill="none" stroke="#fff">
+        <circle cx="230" cy="230" r="212" stroke-opacity=".3" stroke-width="2"/>
+        <circle cx="230" cy="230" r="156" stroke-opacity=".45" stroke-width="2"/>
+        <circle cx="230" cy="230" r="100" stroke-opacity=".7" stroke-width="2"/>
+      </g>
+      <image href="/assets/img/logo-192.png" x="184" y="184" width="92" height="92"/>
+      <g class="rings-label" text-anchor="middle">
+        <text x="230" y="300">Smithville</text>
+        <text x="230" y="136">Tennessee</text>
+        <text x="230" y="80">Our country</text>
+        <text x="230" y="24">The nations</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+{% set trips = events | upcomingEvents | missionTrips %}
+{% set abroad = events | upcomingEvents | missionTrips(true) %}
+<section class="section" id="trips">
+  <div class="wrap">
+    <div class="eyebrow">Coming up</div>
+    <div class="rule"></div>
+    <h2 class="h2">Trips and community days</h2>
+    <p class="lead">Never been on a mission trip? Look for a <b>101</b>. <a href="#levels" style="font-weight:700">How the levels work →</a></p>
+    <div class="trips"{% if not trips.length %} hidden{% endif %}>
+      {% for e in trips %}
+      <article class="trip" id="{{ e.id }}" data-last-day="{{ (e.end or e.start) | truncate(10, true, '') }}">
+        <div class="event-date" aria-hidden="true"><span>{{ e.start | eventMonthShort }}</span><b>{{ e.start | eventDayNum }}</b></div>
+        <div class="trip-body">
+          <h3>{{ e.title }}</h3>
+          <p class="event-when">{{ e | eventWhen }}</p>
+          <p>{{ e.about or e.summary }}</p>
+          {% if e.registerUrl %}<p><a href="{{ e.registerUrl }}" style="font-weight:700">{{ e.registerLabel or "Register" }} →</a></p>{% endif %}
+        </div>
+        <span class="level level-{{ e.level }}">{{ e.level }}</span>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="lead trips-none"{% if trips.length %} hidden{% endif %}>The next trips are being scheduled. Check back soon!</p>
+  </div>
+</section>
+
+<section class="section section-tint" id="international">
+  <div class="wrap">
+    <div class="eyebrow">International trips</div>
+    <div class="rule"></div>
+    <h2 class="h2">Start planning early</h2>
+    <p class="lead">We go overseas and across the border every year. These trips cost more and take longer to get ready for, so we post them well ahead. New to missions? A 101 trip or a community day is your first step.</p>
+    <div class="grid abroad">
+      {% for e in abroad %}
+      <article class="card card-top blue" id="{{ e.id }}" data-last-day="{{ (e.end or e.start) | truncate(10, true, '') }}">
+        <span class="level level-{{ e.level }}">{{ e.level }}</span>
+        <h3>{{ e.location or e.title }}</h3>
+        <p class="event-when">{{ e | eventWhen }}</p>
+        <p>{{ e.about or e.summary }}{% if e.registerUrl %} Telling us you're interested isn't a commitment. We'll follow up about cost, training and next steps.{% endif %}</p>
+        {% if e.registerUrl %}<div class="btn-row"><a class="btn btn-blue" href="{{ e.registerUrl }}">{{ e.registerLabel or "Register" }}</a></div>{% endif %}
+      </article>
+      {% endfor %}
+      {% for t in missions.datesComing %}
+      <article class="card card-top blue">
+        <span class="level level-{{ t.level }}">{{ t.level }}</span>
+        <h3>{{ t.title }}</h3>
+        <p class="event-when">{{ t.when }}</p>
+        <p>{{ t.about }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="levels">
+  <div class="wrap">
+    <div class="eyebrow">How the levels work</div>
+    <div class="rule"></div>
+    <h2 class="h2">One step at a time</h2>
+    <p class="lead">Every trip has a level, so you know what you're signing up for. Each one gets you ready for the next.</p>
+    <ol class="stairs">
+      {% for l in missions.levels %}
+      <li class="stair stair-{{ l.level }}"><b class="stair-num">{{ l.level }}</b><h3>{{ l.name }}</h3><p>{{ l.text }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section-tint" id="where">
+  <div class="wrap">
+    <div class="eyebrow">Where we serve</div>
+    <div class="rule"></div>
+    <h2 class="h2">Close by and far away</h2>
+    <div class="where-cols">
+      {% for w in missions.where %}
+      <div><h3>{{ w.name }}</h3><p>{{ w.text }}</p><ul>{% for i in w.list %}<li>{{ i }}</li>{% endfor %}</ul></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band-green cta-band" id="go">
+  <div class="wrap">
+    <div style="flex:1 1 560px"><div class="big">Ready to go? Tell us.</div><p style="margin-top:10px">Fill out a connect card and check “Missions.” We'll get you in touch with {{ missions.director }}, our missions director. Or call the office at <a href="{{ site.phoneLink }}" style="color:inherit;text-decoration:underline">{{ site.phone }}</a>.</p></div>
+    <a class="btn btn-ink" href="{{ site.links.connectCard }}">I'm interested</a>
+  </div>
+</section>
+{% include "partials/hide-past.njk" %}

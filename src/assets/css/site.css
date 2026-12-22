@@ -380,6 +380,66 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
   .swipe-hint { display: block; }
 }
 
+/* ---------- Missions, Men and Women pages ---------- */
+.cite { display: block; margin-top: 6px; font-size: 17px; font-weight: 700; letter-spacing: .06em; color: var(--green); }
+.rings { flex: 0 1 460px; min-width: 0; width: 100%; height: auto; }
+.rings-label text { font-family: var(--font); font-weight: 700; font-size: 19px; letter-spacing: .06em; fill: #fff; paint-order: stroke; stroke: #0d4a77; stroke-width: 14px; stroke-linejoin: round; }
+.level { flex: 0 0 auto; align-self: center; display: inline-block; font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: .04em; padding: 10px 16px; border-radius: 999px; }
+.level-101 { background: var(--green); color: var(--ink); }
+.level-201 { background: var(--blue); color: #fff; }
+.level-301 { background: var(--ink); color: #fff; }
+.trips { margin-top: 40px; border-top: 1px solid var(--line); }
+.trips[hidden], .trip[hidden], .trips-none[hidden], .next-up[hidden], .abroad .card[hidden] { display: none; }
+.trip { display: flex; gap: 28px; align-items: flex-start; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.trip-body { flex: 1; min-width: 0; }
+.trip-body h3 { font-size: 27px; }
+.trip-body p { margin-top: 6px; max-width: 640px; }
+.trip-solo { border: 0; background: #fff; border-radius: var(--radius); padding: 24px; margin-top: 28px; gap: 20px; }
+.abroad { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.abroad .card { position: relative; padding: 32px; }
+.abroad .card h3 { font-size: 32px; padding-right: 90px; }
+.abroad .card p { font-size: 18px; margin-top: 10px; }
+.abroad .card .level { position: absolute; top: 26px; right: 26px; }
+.abroad .btn-row { margin-top: 22px; }
+.stairs { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; }
+.stair { padding: 30px 30px 34px; }
+.stair-101 { background: var(--green); color: var(--ink); border-radius: var(--radius) 0 0 var(--radius); min-height: 250px; }
+.stair-201 { background: var(--blue); color: #fff; border-radius: var(--radius) 0 0 0; min-height: 320px; }
+.stair-301 { background: var(--ink); color: #fff; border-radius: var(--radius) var(--radius) var(--radius) 0; min-height: 390px; }
+.stair-num { font-family: var(--font-display); font-weight: 400; font-size: 64px; line-height: 1; }
+.stair h3 { font-size: 27px; margin-top: 10px; }
+.stair p { margin-top: 10px; font-size: 18px; }
+.where-cols { display: grid; gap: 40px 48px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 40px; }
+.where-cols h3 { font-size: 27px; }
+.where-cols p { margin-top: 10px; }
+.where-cols ul { list-style: none; margin: 18px 0 0; padding: 0; font-weight: 700; }
+.where-cols li { padding: 10px 0; border-top: 1px solid var(--line); }
+.next-up .wrap { display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center; padding-top: 34px; padding-bottom: 34px; }
+.next-body { flex: 1 1 420px; min-width: 0; }
+.next-body h2 { font-size: clamp(28px, 3.4vw, 38px); margin: 6px 0; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; margin: 24px 0 0; }
+.facts dt { font-weight: 700; color: var(--blue); }
+.facts dd { margin: 0; }
+.dg-steps { list-style: none; counter-reset: dg; margin: 44px 0 0; padding: 0; display: grid; gap: 32px 40px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dg-steps li { counter-increment: dg; border-top: 6px solid var(--green); padding-top: 18px; }
+.dg-steps h3 { font-size: 27px; }
+.dg-steps h3::before { content: counter(dg) ". "; color: var(--blue); }
+.dg-steps p { margin-top: 8px; }
+.seasons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 44px; background: var(--tint); border-radius: var(--radius); }
+.seasons > div { padding: 32px; border-left: 1px solid var(--line); }
+.seasons > div:first-child { border-left: 0; }
+.seasons span { font-weight: 700; color: var(--blue); }
+.seasons h3 { font-size: 30px; margin-top: 6px; }
+.study-card { flex: 0 1 470px; background: #fff; color: var(--ink); border-radius: 28px; padding: 38px; box-shadow: 0 24px 60px rgba(4,24,40,.45); }
+.on-dark .study-card .eyebrow { color: var(--blue); }
+.study-card h2 { font-size: 38px; margin-top: 10px; }
+.study-card p { margin-top: 14px; }
+.study-ask { padding-top: 16px; border-top: 1px solid var(--line); font-size: 17px; }
+.study-ask a { font-weight: 700; white-space: nowrap; }
+.verse { margin: 44px 0 0; padding: 4px 0 4px 24px; border-left: 6px solid var(--green); }
+.verse p { font-weight: 700; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.25; max-width: 760px; }
+.verse cite { display: block; font-style: normal; margin-top: 8px; color: var(--ink-soft); }
+.wide-photo { width: 100%; border-radius: 28px; }
 /* =================================================================
    Ministry pages: Kids, Students, Preschool
    Each ministry has its own style from the Smithville FBC design
@@ -584,3 +644,21 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .prio { margin: 14px 0 0; padding-left: 24px; font-size: 18px; }
 .prio li { padding: 4px 0; }
 .prio li::marker { font-weight: 700; color: var(--blue); }
+
+/* Missions, Men and Women pages on phones */
+@media (max-width: 760px) {
+  .rings { display: none; }
+  .trip { gap: 18px; flex-wrap: wrap; position: relative; }
+  .trip-body { flex: 1 1 200px; }
+  .trip .event-date { flex: 0 0 76px; display: block; padding: 9px 0 11px; }
+  .trip .event-date b { font-size: 34px; }
+  .trip:not(.trip-solo) { min-height: 158px; }
+  .trip .level { position: absolute; left: 0; top: 112px; width: 76px; text-align: center; font-size: 17px; padding: 8px 0; }
+  .stairs, .dg-steps, .seasons { grid-template-columns: minmax(0, 1fr); }
+  .stair { min-height: 0; padding: 24px; border-radius: 0; }
+  .stair-101 { border-radius: var(--radius) var(--radius) 0 0; }
+  .stair-301 { border-radius: 0 0 var(--radius) var(--radius); }
+  .seasons > div { padding: 22px 24px; border-left: 0; border-top: 1px solid var(--line); }
+  .seasons > div:first-child { border-top: 0; }
+  .study-card { flex: 1 1 100%; padding: 26px; }
+}

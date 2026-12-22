@@ -1,3 +1,5 @@
+import { isPosted, churchToday } from "./lib/event-window.js";
+
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
@@ -20,9 +22,13 @@ export default function (eleventyConfig) {
   });
   // Upcoming events, soonest first. An event stays listed through its last day.
   eleventyConfig.addFilter("upcomingEvents", (events) => {
-    const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
-    return (events || []).filter((e) => (e.end || e.start).slice(0, 10) >= today).sort((x, y) => x.start.localeCompare(y.start));
+    const today = churchToday();
+    return (events || []).filter((e) => (e.end || e.start).slice(0, 10) >= today && isPosted(e, today)).sort((x, y) => x.start.localeCompare(y.start));
   });
+  // Missions, Men and Women pages: mission events have a "level" (101, 201, 301)
+  eleventyConfig.addFilter("missionTrips", (events, international = false) => (events || []).filter((e) => e.level && Boolean(e.international) === international));
+  eleventyConfig.addFilter("forAudience", (events, who) => (events || []).filter((e) => e.audience === who));
+  eleventyConfig.addFilter("groupNamed", (smallGroups, name) => smallGroups.sections.flatMap((s) => s.groups).find((g) => g.name === name));
   // Sermon library (src/_data/sermons.json)
   const BOOKS = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth", "1 Samuel", "2 Samuel", "1 Kings", "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther", "Job", "Psalms", "Proverbs", "Ecclesiastes", "Song of Songs", "Isaiah", "Jeremiah", "Lamentations", "Ezekiel", "Daniel", "Hosea", "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi", "Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"];
   const bookOf = (ref) => { const m = String(ref || "").trim().match(/^((?:[1-3]\s*)?[A-Za-z][A-Za-z ]*?)\s*\d/); const b = m ? m[1].replace(/\s+/g, " ") : String(ref || "").trim(); return b === "Psalm" ? "Psalms" : b; };

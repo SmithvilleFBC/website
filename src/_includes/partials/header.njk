@@ -20,9 +20,12 @@
         <button type="button" class="nav-parent{% if section == 'connect' %} is-current{% endif %}" aria-expanded="false" aria-controls="sub-connect">Get Connected<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="subnav" id="sub-connect">
           <a href="/small-groups/" {% if page.url == '/small-groups/' %}aria-current="page"{% endif %}>Small Groups</a>
+          <a href="/men/" {% if page.url == '/men/' %}aria-current="page"{% endif %}>Men</a>
+          <a href="/women/" {% if page.url == '/women/' %}aria-current="page"{% endif %}>Women</a>
           <a href="/kids/" {% if page.url == '/kids/' %}aria-current="page"{% endif %}>FaithKids</a>
           <a href="/students/" {% if page.url == '/students/' %}aria-current="page"{% endif %}>FBC Students</a>
           <a href="/preschool/" {% if page.url == '/preschool/' %}aria-current="page"{% endif %}>Preschool</a>
+          <a href="/missions/" {% if page.url == '/missions/' %}aria-current="page"{% endif %}>Missions</a>
           <a href="/resources/" {% if page.url == '/resources/' %}aria-current="page"{% endif %}>Resources</a>
         </div>
       </div>

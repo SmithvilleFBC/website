@@ -1,0 +1,76 @@
+---
+layout: layouts/base.njk
+title: Women
+section: connect
+description: Women's ministry at First Baptist Church Smithville. Tuesday morning Bible study, a Sunday group, D-Groups and ways to serve together.
+---
+{% set group = smallGroups | groupNamed(women.smallGroup) %}
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap hero-split">
+    <div>
+      <div class="eyebrow">Women</div>
+      <div class="rule"></div>
+      <h1>Better<br>together</h1>
+      <p class="lead">Study God's Word, make real friends, and serve side by side. Whatever season you're in, <b>there's a seat for you.</b></p>
+    </div>
+    <div class="study-card">
+      <div class="eyebrow">{{ women.study.when }}</div>
+      <h2>{{ women.study.name }}</h2>
+      <p>We study, catch up and grow together all through the school year. We pick a new study each semester, so there's always a fresh place to jump in.</p>
+      <dl class="facts"><dt>Where</dt><dd>{{ women.study.where }}</dd><dt>Led by</dt><dd>{{ women.study.leader }}</dd></dl>
+      <p class="study-ask">Want to know what we're studying now? Call the office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>.</p>
+    </div>
+  </div>
+</section>
+
+{% if women.photo %}
+<section class="section" style="padding-bottom:0"><div class="wrap"><img class="wide-photo" src="{{ women.photo }}" alt="{{ women.photoAlt }}"></div></section>
+{% endif %}
+
+<section class="section" id="d-groups">
+  <div class="wrap">
+    <div class="eyebrow">D-Groups</div>
+    <div class="rule"></div>
+    <h2 class="h2">A few women who'll walk with you</h2>
+    <p class="lead">A D-Group is three to five women who help each other grow. It's a place to pray, study and be real with each other.</p>
+    {% include "partials/dgroups.njk" %}
+    <blockquote class="verse"><p>“And let us consider one another in order to provoke love and good works.”</p><cite>Hebrews 10:24</cite></blockquote>
+    <div class="btn-row" style="margin-top:32px"><a class="btn btn-blue" href="{{ site.links.connectCard }}">Find me a D-Group</a></div>
+    <p class="muted" style="margin-top:12px;font-size:17px">Check “D-Groups” on the connect card and tell us a little about yourself. {{ women.dgroupContact }} helps match women with a group that fits.</p>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap split" style="align-items:flex-start">
+    <div>
+      <div class="eyebrow">Every Sunday · 9:00 AM</div>
+      <div class="rule"></div>
+      <h2 class="h2">Can't do Tuesdays?</h2>
+      <p class="lead">Our {{ group.name }} meets Sunday mornings before worship. There's nothing to sign up for. Just come.</p>
+      <dl class="facts"><dt>Where</dt><dd>{{ group.where }}</dd><dt>Led by</dt><dd>{{ group.leader }}</dd></dl>
+      <p style="margin-top:20px"><a href="/small-groups/#adults" style="font-weight:700">See every small group →</a></p>
+    </div>
+    <div>
+      <div class="eyebrow">Women on mission</div>
+      <div class="rule"></div>
+      <h2 class="h2">Serve side by side</h2>
+      <p class="lead">Sometimes it's diapers for a new mom. Sometimes it's packing blessing bags for our 3rd–5th graders headed to camp. It's always better with friends.</p>
+      {% for e in events | upcomingEvents | forAudience("women") %}{% if loop.first %}
+      <article class="trip trip-solo" data-last-day="{{ (e.end or e.start) | truncate(10, true, '') }}">
+        <div class="event-date" aria-hidden="true"><span>{{ e.start | eventMonthShort }}</span><b>{{ e.start | eventDayNum }}</b></div>
+        <div class="trip-body"><h3>{{ e.title }}</h3><p class="event-when">{{ e | eventWhen }}</p><p>{{ e.about or e.summary }}</p></div>
+      </article>
+      {% endif %}{% endfor %}
+      <p style="margin-top:20px"><a href="/missions/" style="font-weight:700">More ways to serve →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band-green cta-band">
+  <div class="wrap">
+    <div style="flex:1 1 560px"><div class="big">We'd love to get you connected</div><p style="margin-top:10px">Not sure where you fit? Tell us a little about yourself and we'll help you find your people.</p></div>
+    <a class="btn btn-ink" href="{{ site.links.connectCard }}">Get connected</a>
+  </div>
+</section>
+{% include "partials/hide-past.njk" %}

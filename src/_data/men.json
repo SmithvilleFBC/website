@@ -1,0 +1,10 @@
+{
+  "leader": "Jim Bell",
+  "leaderRole": "men's coordinator",
+  "smallGroup": "Men's Group",
+  "year": [
+    { "season": "Spring", "name": "Man-Up Dinner" },
+    { "season": "Summer", "name": "Golf Retreat" },
+    { "season": "Fall", "name": "Hiking Trip" }
+  ]
+}

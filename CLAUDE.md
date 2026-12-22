@@ -21,6 +21,9 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Events shown in the app (date, time, place, register link) | `src/_data/events.json` |
 | Resources page (RightNow Media, Logos, and any new ones) | `src/_data/resources.json` |
 | FaithKids, FBC Students and Preschool pages (times, rooms, contacts, tuition) | `src/_data/kids.json`, `src/_data/students.json`, `src/_data/preschool.json` (FaithKids' Wednesday times come from `wednesday.json`) |
+| Mission trips and community days (Missions page; also the "next up" on the Men and Women pages) | `src/_data/events.json`. Give it a `level` ("101", "201", "301") and an `about` line. Add `"audience": "men"` or `"women"` to show it on that page, and `"international": true` for an international trip. Trips appear on their own six months ahead; international trips always show. |
+| Missions page: where we serve, partners, trips with no dates yet | `src/_data/missions.json` |
+| Men's and Women's pages (studies, leaders, yearly gatherings) | `src/_data/men.json`, `src/_data/women.json` (their Sunday groups come from `smallGroups.json`; the D-Groups steps are in `src/_data/dgroups.json`) |
 | Home page sections and wording | `src/index.njk` |
 | I'm New, Small Groups, Resources, About, Español pages | `src/<page>/index.njk` |
 | Campus map and floor plans (LEC, new kids building) | `src/_includes/maps/` (drawn as SVG) and `src/campus-map/` |

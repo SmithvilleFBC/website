@@ -1,0 +1,12 @@
+<script>
+  // Hide trips and events that ended since the site was last published.
+  (function () {
+    var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+    document.querySelectorAll('[data-last-day]').forEach(function (el) {
+      if (el.getAttribute('data-last-day') < today) el.hidden = true;
+    });
+    document.querySelectorAll('.trips').forEach(function (list) {
+      if (!list.querySelector('.trip:not([hidden])')) { list.hidden = true; var n = list.nextElementSibling; if (n && n.matches('.trips-none')) n.hidden = false; }
+    });
+  })();
+</script>

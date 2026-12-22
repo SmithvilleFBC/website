@@ -4,6 +4,8 @@
 // Placeholders ([brackets] or #TODO links) are left out so the app never
 // shows them.
 
+import { isPosted } from "../../lib/event-window.js";
+
 const real = (v) => typeof v === "string" && v.trim() && !v.includes("[") && !v.startsWith("#TODO");
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
 const shortTime = (t) => t.replace(/:00 (AM|PM)$/, ":00").replace(/ (AM|PM)$/, "");
@@ -128,7 +130,7 @@ export function render({ site, wednesday, events, sermons }) {
     episodes: latestVideo(site),
     // Every sermon in the library, newest first (the app's Sermons screens).
     sermons: sermonList(site, sermons || {}, page),
-    events: (events || []).map(clean),
+    events: (events || []).filter((e) => isPosted(e)).map(clean),
     weekly: [
       {
         day: "WED",

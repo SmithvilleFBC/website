@@ -23,7 +23,9 @@
     "end": "2027-01-15T23:59:00",
     "allDay": true,
     "summary": "Mission trip · 201",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "201",
+    "about": "A construction team headed to Detroit, Michigan."
   },
   {
     "id": "new-tazewell-2027",
@@ -32,7 +34,9 @@
     "allDay": true,
     "location": "New Tazewell, TN",
     "summary": "Mission trip · 201",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "201",
+    "about": "A medical mission here in East Tennessee."
   },
   {
     "id": "mens-community-day-2027",
@@ -40,7 +44,10 @@
     "start": "2027-03-13T00:00:00",
     "allDay": true,
     "summary": "Oil changes and car washes · 101",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "101",
+    "audience": "men",
+    "about": "Oil changes and car washes for neighbors who could use a hand."
   },
   {
     "id": "copper-basin-2027",
@@ -49,7 +56,9 @@
     "end": "2027-04-13T23:59:00",
     "allDay": true,
     "summary": "Mission trip · 101",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "101",
+    "about": "Low impact physically, high impact spiritually. A great trip if heavy lifting isn't your thing."
   },
   {
     "id": "colorado-2027",
@@ -58,7 +67,9 @@
     "end": "2027-04-30T23:59:00",
     "allDay": true,
     "summary": "Mission trip · 201",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "201",
+    "about": "A construction team headed to Colorado."
   },
   {
     "id": "womens-community-day-2027",
@@ -66,7 +77,22 @@
     "start": "2027-05-08T00:00:00",
     "allDay": true,
     "summary": "Pregnancy center, diapers, resources for families · 101",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "101",
+    "audience": "women",
+    "about": "Serving the pregnancy center, with diapers and resources for women and families."
+  },
+  {
+    "id": "townsend-2027",
+    "title": "Townsend Family Mission Trip",
+    "start": "2027-06-06T00:00:00",
+    "end": "2027-06-11T23:59:00",
+    "allDay": true,
+    "location": "Townsend, TN",
+    "summary": "Family mission trip · 101",
+    "category": "Missions",
+    "level": "101",
+    "about": "Bring the whole family and serve together in the Smokies."
   },
   {
     "id": "calgary-2027",
@@ -79,6 +105,30 @@
     "description": "Join us in Calgary, Alberta, Canada, July 10–17! This is an international (201-level) mission trip. Filling out the interest form isn't a commitment. It just lets us know you're interested, so we can follow up with details about cost, training and next steps.",
     "category": "Missions",
     "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1389988",
-    "registerLabel": "I'm interested"
+    "registerLabel": "I'm interested",
+    "level": "201",
+    "international": true,
+    "about": "Our summer international trip."
+  },
+  {
+    "id": "detroit-oct-2027",
+    "title": "Detroit Mission Trip",
+    "start": "2027-10-14T00:00:00",
+    "end": "2027-10-17T23:59:00",
+    "allDay": true,
+    "summary": "Mission trip · 201",
+    "category": "Missions",
+    "level": "201",
+    "about": "Back to Detroit, Michigan. Details are on the way."
+  },
+  {
+    "id": "fall-community-day-2027",
+    "title": "Fall Community Day",
+    "start": "2027-11-20T00:00:00",
+    "allDay": true,
+    "summary": "Holiday meals and coats · 101",
+    "category": "Missions",
+    "level": "101",
+    "about": "Holiday meals and coats for our neighbors."
   }
 ]
