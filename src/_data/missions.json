@@ -1,0 +1,35 @@
+{
+  "director": "Jim Bell",
+  "datesComing": [
+    {
+      "title": "Germany",
+      "when": "October 2027 · dates coming",
+      "level": "301",
+      "about": "Our fall international trip. It takes the most training, so now is a good time to start working toward it.",
+      "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1395059",
+      "registerLabel": "I'm interested"
+    }
+  ],
+  "levels": [
+    { "level": "101", "name": "Start here", "text": "Little to no training. Every community day is a 101, and so are our simplest trips. Anyone can jump in." },
+    { "level": "201", "name": "Go further", "text": "Some training before you leave. Do a 101 first." },
+    { "level": "301", "name": "Go all in", "text": "The most training, for our most demanding trips. Do a 201 first." }
+  ],
+  "where": [
+    {
+      "name": "Here at home",
+      "text": "A few times a year the whole church turns out for a Community Day to meet needs right here. In between, there's always somewhere to help.",
+      "list": ["Angel Tree", "Soup Ministry", "The Hope Center", "Haven of Hope"]
+    },
+    {
+      "name": "Across the country",
+      "text": "We send teams to build, serve and share the gospel, and we work alongside people who are already there.",
+      "list": ["CHARM Ministries in Townsend, TN", "Salem Baptist Association", "Our state Baptist convention", "North American Mission Board"]
+    },
+    {
+      "name": "Around the world",
+      "text": "We believe Jesus calls all of us to the ends of the earth. We go, and we pack shoeboxes for children all year long.",
+      "list": ["A church in Germany", "A church in Guatemala", "A church in Puerto Rico", "Sozo Ministries in Uganda"]
+    }
+  ]
+}

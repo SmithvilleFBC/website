@@ -23,7 +23,9 @@
     "end": "2027-01-15T23:59:00",
     "allDay": true,
     "summary": "Mission trip · 201",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "201",
+    "about": "A construction team headed to Detroit, Michigan."
   },
   {
     "id": "new-tazewell-2027",
@@ -32,7 +34,62 @@
     "allDay": true,
     "location": "New Tazewell, TN",
     "summary": "Mission trip · 201",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "201",
+    "about": "A medical mission here in East Tennessee.",
+    "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1395065",
+    "registerLabel": "I'm interested"
+  },
+  {
+    "id": "ignite-2027",
+    "title": "Ignite Conference",
+    "start": "2027-02-05T00:00:00",
+    "end": "2027-02-07T23:59:00",
+    "allDay": true,
+    "location": "The LEC and the Harvester",
+    "summary": "Feb 5–7 · The LEC and the Harvester",
+    "description": "A weekend of worship and God's Word with John Green from Wallace Memorial Church in Knoxville. Josh and Kendal Windlan from Long Hollow Baptist Church lead worship. Everyone's welcome, and there's no registration needed.",
+    "schedule": [
+      [
+        "Friday, 6:00 PM",
+        "Worship in the LEC"
+      ],
+      [
+        "Saturday, 10:00 AM",
+        "Women's Brunch and worship with Kandi Gallaty, in the Harvester"
+      ],
+      [
+        "Saturday, 6:00 PM",
+        "Man-Up Dinner and worship with Ralph Reagan, in the Harvester"
+      ],
+      [
+        "Sunday, 10:00 AM",
+        "Worship in the LEC"
+      ]
+    ],
+    "category": "Conference"
+  },
+  {
+    "id": "ignite-womens-brunch-2027",
+    "title": "Women's Brunch at Ignite",
+    "start": "2027-02-06T10:00:00",
+    "location": "The Harvester",
+    "address": "206 W. Main St., Smithville, TN 37166",
+    "summary": "10:00 AM · The Harvester",
+    "description": "Brunch and worship with Kandi Gallaty from Long Hollow Baptist Church. It's part of our Ignite conference, Feb 5–7. No registration needed.",
+    "category": "Women",
+    "audience": "women"
+  },
+  {
+    "id": "ignite-man-up-dinner-2027",
+    "title": "Man-Up Dinner at Ignite",
+    "start": "2027-02-06T18:00:00",
+    "location": "The Harvester",
+    "address": "206 W. Main St., Smithville, TN 37166",
+    "summary": "6:00 PM · The Harvester",
+    "description": "Dinner and worship with Ralph Reagan of Crossville. It's part of our Ignite conference, Feb 5–7. No registration needed.",
+    "category": "Men",
+    "audience": "men"
   },
   {
     "id": "mens-community-day-2027",
@@ -40,7 +97,10 @@
     "start": "2027-03-13T00:00:00",
     "allDay": true,
     "summary": "Oil changes and car washes · 101",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "101",
+    "audience": "men",
+    "about": "Oil changes and car washes for neighbors who could use a hand."
   },
   {
     "id": "copper-basin-2027",
@@ -49,7 +109,11 @@
     "end": "2027-04-13T23:59:00",
     "allDay": true,
     "summary": "Mission trip · 101",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "101",
+    "about": "Low impact physically, high impact spiritually. A great trip if heavy lifting isn't your thing.",
+    "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1395067",
+    "registerLabel": "I'm interested"
   },
   {
     "id": "colorado-2027",
@@ -58,7 +122,11 @@
     "end": "2027-04-30T23:59:00",
     "allDay": true,
     "summary": "Mission trip · 201",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "201",
+    "about": "A construction team headed to Colorado.",
+    "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1395068",
+    "registerLabel": "I'm interested"
   },
   {
     "id": "womens-community-day-2027",
@@ -66,7 +134,24 @@
     "start": "2027-05-08T00:00:00",
     "allDay": true,
     "summary": "Pregnancy center, diapers, resources for families · 101",
-    "category": "Missions"
+    "category": "Missions",
+    "level": "101",
+    "audience": "women",
+    "about": "Serving the pregnancy center, with diapers and resources for women and families."
+  },
+  {
+    "id": "townsend-2027",
+    "title": "Townsend Family Mission Trip",
+    "start": "2027-06-06T00:00:00",
+    "end": "2027-06-11T23:59:00",
+    "allDay": true,
+    "location": "Townsend, TN",
+    "summary": "Family mission trip · 101",
+    "category": "Missions",
+    "level": "101",
+    "about": "Bring the whole family and serve together in the Smokies.",
+    "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1395069",
+    "registerLabel": "I'm interested"
   },
   {
     "id": "calgary-2027",
@@ -79,6 +164,32 @@
     "description": "Join us in Calgary, Alberta, Canada, July 10–17! This is an international (201-level) mission trip. Filling out the interest form isn't a commitment. It just lets us know you're interested, so we can follow up with details about cost, training and next steps.",
     "category": "Missions",
     "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1389988",
+    "registerLabel": "I'm interested",
+    "level": "201",
+    "international": true,
+    "about": "Our summer international trip."
+  },
+  {
+    "id": "detroit-oct-2027",
+    "title": "Detroit Mission Trip",
+    "start": "2027-10-14T00:00:00",
+    "end": "2027-10-17T23:59:00",
+    "allDay": true,
+    "summary": "Mission trip · 201",
+    "category": "Missions",
+    "level": "201",
+    "about": "Back to Detroit, Michigan. Details are on the way.",
+    "registerUrl": "https://smithville-fbc-381146.churchcenter.com/people/forms/1395071",
     "registerLabel": "I'm interested"
+  },
+  {
+    "id": "fall-community-day-2027",
+    "title": "Fall Community Day",
+    "start": "2027-11-20T00:00:00",
+    "allDay": true,
+    "summary": "Holiday meals and coats · 101",
+    "category": "Missions",
+    "level": "101",
+    "about": "Holiday meals and coats for our neighbors."
   }
 ]

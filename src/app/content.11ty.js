@@ -4,6 +4,8 @@
 // Placeholders ([brackets] or #TODO links) are left out so the app never
 // shows them.
 
+import { isPosted } from "../../lib/event-window.js";
+
 const real = (v) => typeof v === "string" && v.trim() && !v.includes("[") && !v.startsWith("#TODO");
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
 const shortTime = (t) => t.replace(/:00 (AM|PM)$/, ":00").replace(/ (AM|PM)$/, "");
@@ -15,6 +17,11 @@ const seriesArt = (site, name) => {
   const hit = all.find((x) => x.name && name && x.name.trim().toLowerCase() === name.trim().toLowerCase());
   return hit && real(hit.art) ? hit.art : undefined;
 };
+
+// A multi-part event's schedule ("schedule" in events.json) becomes lines at
+// the end of its description, since the app shows only the description.
+const withSchedule = ({ schedule, ...e }) =>
+  schedule ? { ...e, description: [e.description, schedule.map(([when, what]) => `${when}: ${what}`).join("\n")].filter(Boolean).join("\n\n") } : e;
 
 // Same Resi player the website's Sermons page uses (see resiVideoId in eleventy.config.js).
 const latestVideo = (site) => {
@@ -128,7 +135,7 @@ export function render({ site, wednesday, events, sermons }) {
     episodes: latestVideo(site),
     // Every sermon in the library, newest first (the app's Sermons screens).
     sermons: sermonList(site, sermons || {}, page),
-    events: (events || []).map(clean),
+    events: (events || []).filter((e) => isPosted(e)).map(withSchedule).map(clean),
     weekly: [
       {
         day: "WED",

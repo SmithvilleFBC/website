@@ -1,0 +1,5 @@
+<ol class="dg-steps">
+  {% for s in dgroups.steps %}
+  <li><h3>{{ s.name }}</h3><p>{{ s.text }}</p></li>
+  {% endfor %}
+</ol>

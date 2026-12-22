@@ -23,3 +23,6 @@
 /preschool          /preschool/              301
 /facility-reservations   /facility-reservations/  301
 /harvester              /facility-reservations/#spaces  301
+/men                    /men/                    301
+/women                  /women/                  301
+/missions               /missions/               301

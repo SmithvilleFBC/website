@@ -1,0 +1,71 @@
+---
+layout: layouts/base.njk
+title: Men
+section: connect
+description: Men's ministry at First Baptist Church Smithville. A Sunday morning group, D-Groups, serving together and a few good trips a year.
+---
+{% set group = smallGroups | groupNamed(men.smallGroup) %}
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Men</div>
+    <div class="rule"></div>
+    <h1>Stand firm<br>in the faith</h1>
+    <p class="lead">“Be alert, stand firm in the faith, be courageous, be strong. Do everything in love.” <span class="cite">1 Corinthians 16:13–14</span></p>
+    <p class="lead">Nobody does that alone. <b>Come do it with us.</b></p>
+  </div>
+</section>
+
+{% set nextUp = events | upcomingEvents | forAudience("men") %}
+{% include "partials/next-up.njk" %}
+
+<section class="section">
+  <div class="wrap split" style="align-items:flex-start">
+    <div>
+      <div class="eyebrow">Every Sunday · 9:00 AM</div>
+      <div class="rule"></div>
+      <h2 class="h2">The easiest place to start</h2>
+      <p class="lead">Our {{ group.name }} meets before worship. There's nothing to sign up for. Just come.</p>
+      <dl class="facts"><dt>Where</dt><dd>{{ group.where }}</dd><dt>Led by</dt><dd>{{ group.leader }}</dd></dl>
+      <p style="margin-top:20px"><a href="/small-groups/#adults" style="font-weight:700">See every small group →</a></p>
+    </div>
+    <div class="callout">
+      <div class="eyebrow">Serve</div>
+      <div class="big">There's always something to fix</div>
+      <p style="margin-top:16px">We change oil for single moms, widows and older neighbors on community days. We take on small projects for church members who need a hand. And we show up for young men who need somebody to look up to.</p>
+      <p style="margin-top:16px"><b>If you can turn a wrench, or hold the flashlight, we can use you.</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="d-groups">
+  <div class="wrap">
+    <div class="eyebrow">D-Groups</div>
+    <div class="rule"></div>
+    <h2 class="h2">Three to five men who know you</h2>
+    <p class="lead">Jesus had twelve disciples, and he pulled three in close: Peter, James and John. A D-Group works the same way. It's a few men who study Scripture, trust each other and keep each other honest.</p>
+    {% include "partials/dgroups.njk" %}
+    <div class="btn-row" style="margin-top:36px"><a class="btn btn-blue" href="{{ site.links.menForm }}">Find me a D-Group</a></div>
+    <p class="muted" style="margin-top:12px;font-size:17px">{{ men.dgroupCoordinator }}, our men's D-Groups coordinator, will help you find a group that fits.</p>
+  </div>
+</section>
+
+<section class="section" id="year">
+  <div class="wrap">
+    <div class="eyebrow">Through the year</div>
+    <div class="rule"></div>
+    <h2 class="h2">Put these on the calendar</h2>
+    <p class="lead">We post dates on the <a href="{{ site.links.calendar }}" style="font-weight:700">Events page</a> as they're set.</p>
+    <div class="seasons">
+      {% for y in men.year %}<div><span>{{ y.season }}</span><h3>{{ y.name }}</h3><p>{{ y.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="hero on-dark cta-band">
+  <div class="wrap">
+    <div style="flex:1 1 560px"><div class="big">Want in?</div><p style="margin-top:10px">Tell us what you're interested in and we'll {% if men.leader %}get you in touch with {{ men.leader }}, our {{ men.leaderRole }}{% else %}help you get plugged in{% endif %}. Or call the office at <a href="{{ site.phoneLink }}" style="color:#fff;text-decoration:underline">{{ site.phone }}</a>.</p></div>
+    <a class="btn btn-green" href="{{ site.links.menForm }}">Get connected</a>
+  </div>
+</section>
+{% include "partials/hide-past.njk" %}
