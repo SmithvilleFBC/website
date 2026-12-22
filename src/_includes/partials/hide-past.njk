@@ -5,6 +5,9 @@
     document.querySelectorAll('[data-last-day]').forEach(function (el) {
       if (el.getAttribute('data-last-day') < today) el.hidden = true;
     });
+    document.querySelectorAll('.next-up').forEach(function (band) {
+      if (!band.querySelector('.next-item:not([hidden])')) band.hidden = true;
+    });
     document.querySelectorAll('.trips').forEach(function (list) {
       if (!list.querySelector('.trip:not([hidden])')) { list.hidden = true; var n = list.nextElementSibling; if (n && n.matches('.trips-none')) n.hidden = false; }
     });

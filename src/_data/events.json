@@ -39,6 +39,30 @@
     "about": "A medical mission here in East Tennessee."
   },
   {
+    "id": "ignite-womens-brunch-2027",
+    "title": "Women's Brunch at Ignite",
+    "start": "2027-02-06T00:00:00",
+    "allDay": true,
+    "location": "The Harvester",
+    "address": "206 W. Main St., Smithville, TN 37166",
+    "summary": "Saturday morning · The Harvester",
+    "description": "Saturday morning brunch and worship with Kandi Gallaty from Long Hollow Baptist Church. It's part of our Ignite conference, Feb 5–7. No registration needed. We'll post the time soon.",
+    "category": "Women",
+    "audience": "women"
+  },
+  {
+    "id": "ignite-man-up-dinner-2027",
+    "title": "Man-Up Dinner at Ignite",
+    "start": "2027-02-06T00:00:00",
+    "allDay": true,
+    "location": "The Harvester",
+    "address": "206 W. Main St., Smithville, TN 37166",
+    "summary": "Saturday evening · The Harvester",
+    "description": "Saturday evening dinner and worship with Ralph Reagan of Crossville. It's part of our Ignite conference, Feb 5–7. No registration needed. We'll post the time soon.",
+    "category": "Men",
+    "audience": "men"
+  },
+  {
     "id": "mens-community-day-2027",
     "title": "Men's Community Day",
     "start": "2027-03-13T00:00:00",

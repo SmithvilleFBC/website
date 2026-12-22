@@ -394,7 +394,6 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .trip-body { flex: 1; min-width: 0; }
 .trip-body h3 { font-size: 27px; }
 .trip-body p { margin-top: 6px; max-width: 640px; }
-.trip-solo { border: 0; background: #fff; border-radius: var(--radius); padding: 24px; margin-top: 28px; gap: 20px; }
 .abroad { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .abroad .card { position: relative; padding: 32px; }
 .abroad .card h3 { font-size: 32px; padding-right: 90px; }
@@ -414,9 +413,14 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .where-cols p { margin-top: 10px; }
 .where-cols ul { list-style: none; margin: 18px 0 0; padding: 0; font-weight: 700; }
 .where-cols li { padding: 10px 0; border-top: 1px solid var(--line); }
-.next-up .wrap { display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center; padding-top: 34px; padding-bottom: 34px; }
-.next-body { flex: 1 1 420px; min-width: 0; }
-.next-body h2 { font-size: clamp(28px, 3.4vw, 38px); margin: 6px 0; }
+.next-up .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px 48px; padding-top: 38px; padding-bottom: 38px; }
+.next-item { display: flex; gap: 22px; align-items: flex-start; }
+.next-item[hidden] { display: none; }
+.next-item .event-date { flex: 0 0 84px; }
+.next-body { flex: 1; min-width: 0; }
+.next-body h2 { font-size: 28px; }
+.next-body p { margin-top: 6px; }
+.next-when { font-weight: 700; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; margin: 24px 0 0; }
 .facts dt { font-weight: 700; color: var(--blue); }
 .facts dd { margin: 0; }
@@ -430,6 +434,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .seasons > div:first-child { border-left: 0; }
 .seasons span { font-weight: 700; color: var(--blue); }
 .seasons h3 { font-size: 30px; margin-top: 6px; }
+.seasons p { margin-top: 8px; font-size: 18px; }
 .study-card { flex: 0 1 470px; background: #fff; color: var(--ink); border-radius: 28px; padding: 38px; box-shadow: 0 24px 60px rgba(4,24,40,.45); }
 .on-dark .study-card .eyebrow { color: var(--blue); }
 .study-card h2 { font-size: 38px; margin-top: 10px; }
@@ -650,9 +655,9 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
   .rings { display: none; }
   .trip { gap: 18px; flex-wrap: wrap; position: relative; }
   .trip-body { flex: 1 1 200px; }
-  .trip .event-date { flex: 0 0 76px; display: block; padding: 9px 0 11px; }
-  .trip .event-date b { font-size: 34px; }
-  .trip:not(.trip-solo) { min-height: 158px; }
+  .trip .event-date, .next-item .event-date { flex: 0 0 76px; display: block; padding: 9px 0 11px; }
+  .trip .event-date b, .next-item .event-date b { font-size: 34px; }
+  .trip { min-height: 158px; }
   .trip .level { position: absolute; left: 0; top: 112px; width: 76px; text-align: center; font-size: 17px; padding: 8px 0; }
   .stairs, .dg-steps, .seasons { grid-template-columns: minmax(0, 1fr); }
   .stair { min-height: 0; padding: 24px; border-radius: 0; }

@@ -16,15 +16,8 @@ description: Men's ministry at First Baptist Church Smithville. A Sunday morning
   </div>
 </section>
 
-{% for e in events | upcomingEvents | forAudience("men") %}{% if loop.first %}
-<section class="band-green next-up" data-last-day="{{ (e.end or e.start) | truncate(10, true, '') }}">
-  <div class="wrap">
-    <div class="event-date" aria-hidden="true"><span>{{ e.start | eventMonthShort }}</span><b>{{ e.start | eventDayNum }}</b></div>
-    <div class="next-body"><div class="eyebrow">Next up · {{ e | eventWhen }}</div><h2>{{ e.title }}</h2><p>{{ e.about or e.summary }}</p></div>
-    <a class="btn btn-ink" href="{{ e.registerUrl or site.links.connectCard }}">{{ e.registerLabel or "I'll help" }}</a>
-  </div>
-</section>
-{% endif %}{% endfor %}
+{% set nextUp = events | upcomingEvents | forAudience("men") %}
+{% include "partials/next-up.njk" %}
 
 <section class="section">
   <div class="wrap split" style="align-items:flex-start">
@@ -52,8 +45,8 @@ description: Men's ministry at First Baptist Church Smithville. A Sunday morning
     <h2 class="h2">Three to five men who know you</h2>
     <p class="lead">Jesus had twelve disciples, and he pulled three in close: Peter, James and John. A D-Group works the same way. It's a few men who study Scripture, trust each other and keep each other honest.</p>
     {% include "partials/dgroups.njk" %}
-    <div class="btn-row" style="margin-top:36px"><a class="btn btn-blue" href="{{ site.links.connectCard }}">Find me a D-Group</a></div>
-    <p class="muted" style="margin-top:12px;font-size:17px">On the connect card, check “D-Groups.”</p>
+    <div class="btn-row" style="margin-top:36px"><a class="btn btn-blue" href="{{ site.links.menForm }}">Find me a D-Group</a></div>
+    <p class="muted" style="margin-top:12px;font-size:17px">{{ men.dgroupCoordinator }}, our men's D-Groups coordinator, will help you find a group that fits.</p>
   </div>
 </section>
 
@@ -62,17 +55,17 @@ description: Men's ministry at First Baptist Church Smithville. A Sunday morning
     <div class="eyebrow">Through the year</div>
     <div class="rule"></div>
     <h2 class="h2">Put these on the calendar</h2>
-    <p class="lead">A good meal, a round of golf and a long walk in the woods. We post dates on the <a href="{{ site.links.calendar }}" style="font-weight:700">Events page</a> as they're set.</p>
+    <p class="lead">We post dates on the <a href="{{ site.links.calendar }}" style="font-weight:700">Events page</a> as they're set.</p>
     <div class="seasons">
-      {% for y in men.year %}<div><span>{{ y.season }}</span><h3>{{ y.name }}</h3></div>{% endfor %}
+      {% for y in men.year %}<div><span>{{ y.season }}</span><h3>{{ y.name }}</h3><p>{{ y.text }}</p></div>{% endfor %}
     </div>
   </div>
 </section>
 
 <section class="hero on-dark cta-band">
   <div class="wrap">
-    <div style="flex:1 1 560px"><div class="big">Want in?</div><p style="margin-top:10px">Send us a connect card and mention the men's ministry. We'll get you in touch with {{ men.leader }}, our {{ men.leaderRole }}. Or call the office at <a href="{{ site.phoneLink }}" style="color:#fff;text-decoration:underline">{{ site.phone }}</a>.</p></div>
-    <a class="btn btn-green" href="{{ site.links.connectCard }}">Get connected</a>
+    <div style="flex:1 1 560px"><div class="big">Want in?</div><p style="margin-top:10px">Tell us what you're interested in and we'll get you in touch with {{ men.leader }}, our {{ men.leaderRole }}. Or call the office at <a href="{{ site.phoneLink }}" style="color:#fff;text-decoration:underline">{{ site.phone }}</a>.</p></div>
+    <a class="btn btn-green" href="{{ site.links.menForm }}">Get connected</a>
   </div>
 </section>
 {% include "partials/hide-past.njk" %}

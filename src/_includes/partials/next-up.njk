@@ -1,0 +1,13 @@
+{# The next two events for this page. Set "nextUp" before including. #}
+{% if nextUp.length %}
+<section class="band-green next-up" aria-label="Coming up">
+  <div class="wrap">
+    {% for e in nextUp %}{% if loop.index <= 2 %}
+    <article class="next-item" id="{{ e.id }}" data-last-day="{{ (e.end or e.start) | truncate(10, true, '') }}">
+      <div class="event-date" aria-hidden="true"><span>{{ e.start | eventMonthShort }}</span><b>{{ e.start | eventDayNum }}</b></div>
+      <div class="next-body"><h2>{{ e.title }}</h2><p class="next-when">{{ e | eventWhen }}{% if e.location %} · {{ e.location }}{% endif %}</p><p>{{ e.about or e.description or e.summary }}</p></div>
+    </article>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+{% endif %}
