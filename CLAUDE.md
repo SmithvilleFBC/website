@@ -18,7 +18,7 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Staff names, roles, photos | `src/_data/staff.json` (photos go in `src/assets/img/staff/`) |
 | Small groups (leaders, rooms, descriptions) and the "Updated" date | `src/_data/smallGroups.json` |
 | Wednesday night schedule | `src/_data/wednesday.json` |
-| Events shown in the app (date, time, place, register link) | `src/_data/events.json` |
+| Events on the Events page and in the app (date, time, place, register link) | `src/_data/events.json`. For a weekend with several parts, add a `schedule` list (see Ignite). |
 | Resources page (RightNow Media, Logos, and any new ones) | `src/_data/resources.json` |
 | FaithKids, FBC Students and Preschool pages (times, rooms, contacts, tuition) | `src/_data/kids.json`, `src/_data/students.json`, `src/_data/preschool.json` (FaithKids' Wednesday times come from `wednesday.json`) |
 | Mission trips and community days (Missions page; also the "next up" on the Men and Women pages) | `src/_data/events.json`. Give it a `level` ("101", "201", "301") and an `about` line. Add `"audience": "men"` or `"women"` to show it on that page, and `"international": true` for an international trip. Trips appear on their own six months ahead; international trips always show. |

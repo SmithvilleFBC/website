@@ -18,6 +18,11 @@ const seriesArt = (site, name) => {
   return hit && real(hit.art) ? hit.art : undefined;
 };
 
+// A multi-part event's schedule ("schedule" in events.json) becomes lines at
+// the end of its description, since the app shows only the description.
+const withSchedule = ({ schedule, ...e }) =>
+  schedule ? { ...e, description: [e.description, schedule.map(([when, what]) => `${when}: ${what}`).join("\n")].filter(Boolean).join("\n\n") } : e;
+
 // Same Resi player the website's Sermons page uses (see resiVideoId in eleventy.config.js).
 const latestVideo = (site) => {
   const m = site.latestMessage || {};
@@ -130,7 +135,7 @@ export function render({ site, wednesday, events, sermons }) {
     episodes: latestVideo(site),
     // Every sermon in the library, newest first (the app's Sermons screens).
     sermons: sermonList(site, sermons || {}, page),
-    events: (events || []).filter((e) => isPosted(e)).map(clean),
+    events: (events || []).filter((e) => isPosted(e)).map(withSchedule).map(clean),
     weekly: [
       {
         day: "WED",

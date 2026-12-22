@@ -610,6 +610,10 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .event-body h3 { font-size: 28px; margin-top: 4px; }
 .event-when { font-weight: 700; color: var(--blue); margin-top: 6px; }
 .event-body p + p { margin-top: 8px; }
+.event-schedule { display: grid; grid-template-columns: auto 1fr; gap: 8px 22px; margin: 16px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.event-schedule dt { font-weight: 700; }
+.event-schedule dd { margin: 0; }
+@media (max-width: 640px) { .event-schedule { grid-template-columns: minmax(0, 1fr); gap: 0; } .event-schedule dd { margin-bottom: 10px; } }
 @media (max-width: 640px) { .event { flex-direction: column; gap: 14px; padding: 20px; } .event-date { flex: none; display: flex; gap: 10px; align-items: baseline; padding: 8px 16px; } .event-date b { font-size: 28px; } }
 
 /* ---------- Facility reservations ---------- */

@@ -64,7 +64,7 @@ description: Men's ministry at First Baptist Church Smithville. A Sunday morning
 
 <section class="hero on-dark cta-band">
   <div class="wrap">
-    <div style="flex:1 1 560px"><div class="big">Want in?</div><p style="margin-top:10px">Tell us what you're interested in and we'll get you in touch with {{ men.leader }}, our {{ men.leaderRole }}. Or call the office at <a href="{{ site.phoneLink }}" style="color:#fff;text-decoration:underline">{{ site.phone }}</a>.</p></div>
+    <div style="flex:1 1 560px"><div class="big">Want in?</div><p style="margin-top:10px">Tell us what you're interested in and we'll {% if men.leader %}get you in touch with {{ men.leader }}, our {{ men.leaderRole }}{% else %}help you get plugged in{% endif %}. Or call the office at <a href="{{ site.phoneLink }}" style="color:#fff;text-decoration:underline">{{ site.phone }}</a>.</p></div>
     <a class="btn btn-green" href="{{ site.links.menForm }}">Get connected</a>
   </div>
 </section>

@@ -18,7 +18,7 @@ description: Women's ministry at First Baptist Church Smithville. Tuesday mornin
       <div class="eyebrow">{{ women.study.when }}</div>
       <h2>{{ women.study.name }}</h2>
       <p>We study, catch up and grow together all through the school year. We pick a new study each semester, so there's always a fresh place to jump in.</p>
-      <dl class="facts"><dt>Where</dt><dd>{{ women.study.where }}</dd><dt>Led by</dt><dd>{{ women.study.leader }}</dd></dl>
+      <dl class="facts"><dt>Where</dt><dd>{{ women.study.where }}</dd>{% if women.study.leader %}<dt>Led by</dt><dd>{{ women.study.leader }}</dd>{% endif %}</dl>
       <p class="study-ask">Want to know what we're studying now? Call the office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>.</p>
     </div>
   </div>
