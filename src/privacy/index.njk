@@ -1,0 +1,82 @@
+---
+layout: layouts/base.njk
+title: Privacy policy
+description: Privacy policy for the Smithville FBC app (SmithvilleFBC) and website, from Smithville FBC, First Baptist Church Smithville in Smithville, Tennessee.
+---
+{# Google Play and the App Store link to this page as the app's privacy policy.
+   It must name the app and the developer exactly as the store listings do ("Smithville FBC"),
+   and describe everything the app collects. Update it whenever the app starts using something new. #}
+{% set updated = "December 19, 2026" %}
+<section class="hero hero-short on-dark">
+  <img class="watermark" src="/assets/img/watermark.png" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Smithville FBC app &amp; website</div>
+    <div class="rule"></div>
+    <h1>Privacy policy</h1>
+    <p class="lead">This policy covers the <b>Smithville FBC</b> app (it shows up as <b>SmithvilleFBC</b> on your phone) on Google Play and the App Store, and our website. The app and website are run by <b>Smithville FBC</b>, which is <b>First Baptist Church Smithville</b>, {{ site.office.address }}, {{ site.office.cityStateZip }}.</p>
+    <p style="margin-top:14px;font-size:15px">Last updated {{ updated }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap policy">
+    <div class="callout" style="margin-bottom:36px">
+      <div class="eyebrow">The short version</div>
+      <p style="margin-top:10px">We don't sell your information, we don't show ads, and we don't track you across other apps or websites. You don't need an account to use the app. If you send us something, like a prayer request, it goes to our church staff so they can care for you.</p>
+    </div>
+
+    <h2>What the app collects</h2>
+
+    <h3>Notifications</h3>
+    <p>If you allow notifications, your phone gives the app a <b>push token</b>, a random code that lets us send notifications to that phone. We save the token, the groups you chose to hear from, whether it's an iPhone or Android phone, and the date. It doesn't include your name, phone number or email address.</p>
+    <p>Tokens are stored on our notification service, which runs on Cloudflare. Notifications are delivered through Expo's push service and then Apple's or Google's notification service (Apple Push Notification service or Firebase Cloud Messaging), which is how every app sends notifications.</p>
+    <p>You can change your groups or turn notifications off in the app or in your phone's settings. When you remove the app, its token is deleted from our list automatically the next time we send a notification.</p>
+
+    <h3>Adding events to your calendar</h3>
+    <p>When you tap <b>Add to calendar</b> on an event, your phone asks your permission and then saves that event in your calendar. The app doesn't read your calendar or send us anything from it.</p>
+
+    <h3>Things saved only on your phone</h3>
+    <p>The app remembers where you stopped in each sermon or podcast, which notification groups you picked, and copies of sermon notes so you can read them offline. These stay on your phone and are never sent to us.</p>
+
+    <h3>Church content</h3>
+    <p>The app loads our events, sermons and podcast from our website, from Resi (our video service) and from RSS.com (our podcast host). Like any website or app, those services see basic technical information, such as your phone's internet address, when content is loaded, and may keep it in short-term security logs.</p>
+
+    <h3>What the app doesn't collect</h3>
+    <p>The app doesn't ask for or collect your location, contacts, photos, camera, microphone or advertising ID. It has no ads, no analytics and no tracking.</p>
+
+    <h2>When you use other church services</h2>
+    <p>Some buttons in the app and on our website open services we use to run our ministry. What you enter there goes to that service and to our church staff, and each service has its own privacy policy.</p>
+    <ul>
+      <li><b>Giving, forms and registrations</b> (Plan a Visit, Connect Card, Prayer Request and others): Planning Center and Church Center. We use what you send to follow up with you, pray for you and keep our church records.</li>
+      <li><b>Live stream and sermon videos:</b> Resi.</li>
+      <li><b>Podcast:</b> RSS.com, plus the podcast app you choose.</li>
+      <li><b>FBC Café ordering:</b> Square.</li>
+      <li><b>Maps, directions and calendars on our website:</b> Google Maps and Google Calendar.</li>
+    </ul>
+
+    <h2>How we use and share information</h2>
+    <p>We use information only to do what you asked: send the notifications you signed up for, respond to forms you send, and serve our church family. We never sell or rent it, and we don't share it with anyone for advertising. We share it only with the services listed above that run these tools for us, or when the law requires it.</p>
+
+    <h2>Our website</h2>
+    <p>Our website doesn't use advertising or tracking cookies, and it has no analytics. It's hosted by Cloudflare, which keeps standard short-term logs to keep the site running and secure. Video players and calendars from Resi and Google that appear on some pages follow those companies' policies.</p>
+
+    <h2>Children</h2>
+    <p>The app is for our whole church family. It doesn't ask for personal information, and we don't knowingly collect personal information from children under 13 through it. If you think a child has sent us personal information, contact us and we'll delete it.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Turn notifications off, or change your groups, at any time.</li>
+      <li>Remove the app to remove its information from your phone.</li>
+      <li>Ask us what information we have about you, or ask us to correct or delete it, by emailing <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</li>
+      <li>If you made an account in the older version of our app, built by Subsplash, you can <a href="/delete-account/">ask us to delete it</a>.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>If the app or website starts using information in a new way, we'll update this page and the date at the top.</p>
+
+    <h2>Contact us</h2>
+    <p>Smithville FBC (First Baptist Church Smithville)<br>
+    {{ site.office.address }}, {{ site.office.cityStateZip }}<br>
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
+  </div>
+</section>

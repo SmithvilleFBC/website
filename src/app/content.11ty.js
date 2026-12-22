@@ -174,6 +174,7 @@ export function render({ site, wednesday, events, sermons }) {
           { title: "About us", detail: "Mission, beliefs, staff", url: page("/about/"), icon: "info" },
           { title: "Resources", detail: "RightNow Media, Logos and more", url: page("/resources/"), icon: "play" },
           { title: "Contact", detail: site.phone, url: site.phoneLink, icon: "phone" },
+          { title: "Privacy policy", url: page("/privacy/"), icon: "info" },
         ],
       },
     ],

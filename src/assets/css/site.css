@@ -671,3 +671,11 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
   .seasons > div:first-child { border-top: 0; }
   .study-card { flex: 1 1 100%; padding: 26px; }
 }
+/* Privacy policy and other long reading pages */
+.policy{max-width:760px}
+.policy h2{font-size:clamp(28px,4vw,38px);line-height:1.1;margin:48px 0 14px}
+.policy .callout + h2{margin-top:0}
+.policy h3{font-size:20px;margin:28px 0 6px}
+.policy p{margin:0 0 14px}
+.policy ul{margin:0 0 14px;padding-left:22px}
+.policy li{margin-bottom:8px}
