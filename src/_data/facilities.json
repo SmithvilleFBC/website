@@ -4,7 +4,7 @@
   "officeEmail": "jgendreau@smithvillefbc.org",
   "officeHours": "weekdays, 9:00 AM–2:00 PM",
   "lecForm": "https://smithville-fbc-381146.churchcenter.com/calendar/forms/33802",
-  "publicEvents": ["Sunday Mornings", "Wednesday Nights", "Pickleball Nights", "Ignite Conference"],
+  "publicEvents": ["Sunday Mornings", "Wednesday Nights", "Pickleball Nights", "Ignite Conference", "LEC Closed"],
   "rooms": [
     {
       "key": "lec",

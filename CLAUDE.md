@@ -59,7 +59,7 @@ The calendar on the Facility Reservations page shows what's booked in Planning C
 
 - `worker/` reads one view-only iCal feed per building and answers `/rooms.json`. The feed links are the Cloudflare secrets `LEC_FEED` and `HARVESTER_FEED`. **Never put them in a file:** this code is public, and the feeds include renters' event names. To replace one, copy the new link from Planning Center (Calendar → Events → settings → iCal feeds) into the secret.
 - Only the church's own events show by name: the ones in `publicEvents` in `facilities.json`, `events.json` and `everyWeek.json`. Everything else shows as "Reserved". Never add a renter's event to that list.
-- If Planning Center can't be reached, the page shows the office phone number instead of a calendar, so a taken date never looks open.
+- If Planning Center can't be reached, the page shows the office phone number instead of a calendar, so a taken date never looks open. Open `/rooms.json` on the site to see the reason.
 - `npm start` can't read the feeds, so it shows that phone message. To see the calendar on your computer, put the two links in a file named `.dev.vars` (git ignores it) and run `npm run build && npx wrangler dev`.
 
 ## At launch (when smithvillefbc.org moves here)
