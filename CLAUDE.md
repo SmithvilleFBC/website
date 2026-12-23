@@ -21,6 +21,7 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Wednesday night schedule | `src/_data/wednesday.json` |
 | Events on the Events page and in the app (date, time, place, register link) | `src/_data/events.json`. For a weekend with several parts, add a `schedule` list (see Ignite). |
 | "Every week" on the Events page (Pickleball, FBC Café) | `src/_data/everyWeek.json`. Add `"app": { "day": "TU/TH", "time": "6:00" }` to list one in the app too. |
+| Facility Reservations page: spaces, prices, rules (closed days, notice needed), request form links | `src/_data/facilities.json`. Booked times are **not** here: they come from Planning Center Calendar on their own (see "Room calendars" below). |
 | Resources page (RightNow Media, Logos, and any new ones) | `src/_data/resources.json` |
 | FaithKids, FBC Students and Preschool pages (times, rooms, contacts, tuition) | `src/_data/kids.json`, `src/_data/students.json`, `src/_data/preschool.json` (FaithKids' Wednesday times come from `wednesday.json`) |
 | Mission trips and community days (Missions page; also the "next up" on the Men and Women pages) | `src/_data/events.json`. Give it a `level` ("101", "201", "301") and an `about` line. Add `"audience": "men"` or `"women"` to show it on that page, and `"international": true` for an international trip. Trips appear on their own four months ahead (`MONTHS_AHEAD` in `lib/event-window.js`); international trips always show. Every trip links to its own interest form in Planning Center (duplicate another trip's form to start a new one) with `registerUrl` and `"registerLabel": "I'm interested"`. When the Missions team opens registration for a trip, change that trip's `registerUrl` to the registration page and `registerLabel` to "Register". When a team is set, remove both lines and close the form. |
@@ -52,9 +53,18 @@ Prefer editing the data files. The SmithvilleFBC app reads the same data, so a c
 - Spanish text: mark it with `lang="es"`, use the polite "usted" form, and note in the pull request that a Spanish speaker (Rich and Perla Rico or the Spanish ministry) should read it.
 - Every image needs real alt text. Text must stay readable (contrast 4.5:1).
 
+## Room calendars (the LEC and the Harvester)
+
+The calendar on the Facility Reservations page shows what's booked in Planning Center Calendar. To change a booking, change it there. The page picks it up within a few minutes.
+
+- `worker/` reads one view-only iCal feed per building and answers `/rooms.json`. The feed links are the Cloudflare secrets `LEC_FEED` and `HARVESTER_FEED`. **Never put them in a file:** this code is public, and the feeds include renters' event names. To replace one, copy the new link from Planning Center (Calendar → Events → settings → iCal feeds) into the secret.
+- Only the church's own events show by name: the ones in `publicEvents` in `facilities.json`, `events.json` and `everyWeek.json`. Everything else shows as "Reserved". Never add a renter's event to that list.
+- If Planning Center can't be reached, the page shows the office phone number instead of a calendar, so a taken date never looks open.
+- `npm start` can't read the feeds, so it shows that phone message. To see the calendar on your computer, put the two links in a file named `.dev.vars` (git ignores it) and run `npm run build && npx wrangler dev`.
+
 ## At launch (when smithvillefbc.org moves here)
 
-- **Before the switch:** replace `requestForm` in `src/_data/facilities.json` with a Planning Center form. The current one is a page on the old smithvillefbc.org site, so it stops working when the address moves. `harvesterForm` is also a Subsplash form and stops when Subsplash ends (March 2027).
+- **Before the switch:** replace `requestForm` in `src/_data/facilities.json` (used for the Café, Activities Building and Chapel) with a Planning Center form. The current one is a page on the old smithvillefbc.org site, so it stops working when the address moves.
 - Delete `appPagesUrl` from `src/_data/site.json`. Until then, the app's links to website pages go to the Cloudflare address, because smithvillefbc.org still shows the old Subsplash site.
 
 ## Placeholders
