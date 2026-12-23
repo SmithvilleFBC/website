@@ -240,6 +240,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .staff { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 30px; margin-top: 40px; }
 .staff-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .staff .photo { aspect-ratio: 1; border-radius: 50%; background: var(--tint-2); display: flex; align-items: center; justify-content: center; color: var(--ink-soft); font-size: 15px; overflow: hidden; }
+.staff .photo-initials { font-weight: 700; font-size: 44px; letter-spacing: .02em; color: var(--blue); }
 .staff .photo img { width: 100%; height: 100%; object-fit: cover; }
 .staff .name { font-weight: 700; font-size: 20px; margin-top: 14px; text-align: center; }
 .staff .role { font-size: 16px; text-align: center; color: var(--blue); }
