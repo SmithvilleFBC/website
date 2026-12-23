@@ -4,7 +4,7 @@
 // Placeholders ([brackets] or #TODO links) are left out so the app never
 // shows them.
 
-import { isPosted } from "../../lib/event-window.js";
+import { churchToday, isPosted } from "../../lib/event-window.js";
 
 const real = (v) => typeof v === "string" && v.trim() && !v.includes("[") && !v.startsWith("#TODO");
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ""));
@@ -126,6 +126,9 @@ export function render({ site, wednesday, events, sermons, everyWeek, notices })
       // Folder of per-sermon notes files (summary and discussion questions).
       sermonNotes: page("/app/sermons/"),
     }),
+    // Banner at the top of the app's Home screen (src/_data/notices.json). The
+    // app shows each one only from its "from" day through its "until" day.
+    notices: (notices || []).filter((n) => n.until >= churchToday()).map(clean),
     currentSeries: clean({
       title: site.currentSeries.name,
       blurb: real(site.currentSeries.blurb) ? site.currentSeries.blurb : undefined,
@@ -170,6 +173,17 @@ export function render({ site, wednesday, events, sermons, everyWeek, notices })
           { title: "Prayer request", url: site.links.prayer, icon: "prayer" },
           { title: "Connect card", url: site.links.connectCard, icon: "card" },
         ].filter((i) => real(i.url)),
+      },
+      {
+        section: "MINISTRIES",
+        items: [
+          { title: "FaithKids", detail: "Kids through 5th grade", url: page("/kids/"), icon: "kids" },
+          { title: "FBC Students", detail: "6th–12th grade", url: page("/students/"), icon: "students" },
+          { title: "Preschool", detail: "Mondays and Wednesdays", url: page("/preschool/"), icon: "preschool" },
+          { title: "Men", url: page("/men/"), icon: "person" },
+          { title: "Women", url: page("/women/"), icon: "person" },
+          { title: "Missions", detail: "Trips and community days", url: page("/missions/"), icon: "globe" },
+        ],
       },
       {
         section: "FIND YOUR WAY",
