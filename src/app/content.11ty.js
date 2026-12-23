@@ -95,7 +95,7 @@ export const data = {
   eleventyExcludeFromCollections: true,
 };
 
-export function render({ site, wednesday, events, sermons }) {
+export function render({ site, wednesday, events, sermons, everyWeek, notices }) {
   const sunday = site.sunday || [];
   const worship = sunday.find((s) => /worship/i.test(s.what) && s.guestFacing) || sunday[sunday.length - 1];
   const others = sunday.filter((s) => s !== worship).sort((a, b) => Number(b.guestFacing) - Number(a.guestFacing)).map((s) => `${s.what} ${shortTime(s.time)}${s.guestFacing ? "" : ` in ${s.where.replace(/^the /, "the ")}`}`);
@@ -152,6 +152,8 @@ export function render({ site, wednesday, events, sermons }) {
         title: "Wednesday Nights",
         detail: wednesday.map((w) => w.name.replace(/ Classes$/, "").replace(/^FBC /, "")).join(" · "),
       },
+      // From everyWeek.json: the ones with an "app" day and time. (The café has its own card on Home.)
+      ...(everyWeek || []).filter((w) => w.app).map((w) => ({ day: w.app.day, time: w.app.time, title: w.title, detail: `${w.where} · ${w.about.replace(/\.$/, "")}` })),
       {
         day: "SUN",
         time: shortTime(worship.time),

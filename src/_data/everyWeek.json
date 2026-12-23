@@ -3,7 +3,8 @@
     "title": "Pickleball Nights",
     "when": "Tuesdays and Thursdays, 6:00 PM",
     "where": "The LEC",
-    "about": "Come play with us."
+    "about": "Come play with us.",
+    "app": { "day": "TU/TH", "time": "6:00" }
   },
   {
     "title": "FBC Café",
