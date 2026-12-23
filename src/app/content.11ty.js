@@ -23,6 +23,15 @@ const seriesArt = (site, name) => {
 const withSchedule = ({ schedule, ...e }) =>
   schedule ? { ...e, description: [e.description, schedule.map(([when, what]) => `${when}: ${what}`).join("\n")].filter(Boolean).join("\n\n") } : e;
 
+// Mission trips describe themselves in "about" (used on the Missions page). The
+// app's event screen shows only the description, so send it as one there, with
+// a trip's kind and level under it. A description written for the event wins.
+const withAbout = (e) => (e.about && !e.description ? { ...e, description: [e.about, /trip/i.test(e.summary || "") ? e.summary : ""].filter(Boolean).join("\n\n") } : e);
+
+// An all-day event with no end is over at the end of its day. Without this, app
+// version 7.0.0 build 3020 and earlier hide it at 1:00 that morning.
+const withLastMinute = (e) => (e.allDay && !e.end ? { ...e, end: `${e.start.slice(0, 10)}T23:59:00` } : e);
+
 // Same Resi player the website's Sermons page uses (see resiVideoId in eleventy.config.js).
 const latestVideo = (site) => {
   const m = site.latestMessage || {};
@@ -135,7 +144,7 @@ export function render({ site, wednesday, events, sermons }) {
     episodes: latestVideo(site),
     // Every sermon in the library, newest first (the app's Sermons screens).
     sermons: sermonList(site, sermons || {}, page),
-    events: (events || []).filter((e) => isPosted(e)).map(withSchedule).map(clean),
+    events: (events || []).filter((e) => isPosted(e)).map(withAbout).map(withLastMinute).map(withSchedule).map(clean),
     weekly: [
       {
         day: "WED",
