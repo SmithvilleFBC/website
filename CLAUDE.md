@@ -49,6 +49,8 @@ Prefer editing the data files. The SmithvilleFBC app reads the same data, so a c
 ## Voice and design
 
 - Follow the Smithville FBC design system (blue `#0f76b5`, green `#8dc63f`, ink `#0a3557`, Blue Highway type). Use the existing CSS classes; don't add new colors. The FaithKids, Students and Preschool pages are the exception: each uses its own ministry style from the design system (KidsSlide, StudentsSlide, the Preschool page), and those colors live only inside `.m-kids`, `.m-students` and `.m-preschool` in `site.css`.
+- The full guide is "Voice: how we talk" in the Smithville FBC design system. Read it before writing. A few words to keep the same everywhere: "supper," not "meal"; the kids' service during worship is "FaithKids Worship" (explain it as our children's church); the first time a guest would see "D-Group," say "small discipleship group."
+- The Live, Grow and Go boxes on the About page are blank on purpose. Pastor Chad is writing those. Don't fill them in.
 - Write warmly and plainly, the way the church talks: "We'd love to get you connected." "We'll meet you at the door." Short sentences. No jargon.
 - Spanish text: mark it with `lang="es"`, use the polite "usted" form, and note in the pull request that a Spanish speaker (Rich and Perla Rico or the Spanish ministry) should read it.
 - Every image needs real alt text. Text must stay readable (contrast 4.5:1).
