@@ -32,6 +32,8 @@ This is the website for First Baptist Church Smithville (smithvillefbc.org). Chu
 | Top strip, menu, footer, phone bar | `src/_includes/partials/` and `src/_includes/layouts/base.njk` |
 | Colors, fonts, spacing | `src/assets/css/site.css` (colors come from the Smithville FBC design system) |
 | Old Subsplash links that should still work | `src/_redirects` |
+| "Get the app" page (`/app/`) and the store links | `src/app/index.njk`; the links are `appStore` and `googlePlay` in `src/_data/site.json` |
+| The picture that shows when someone shares a link | `src/assets/img/share.jpg` (1200×630). Sermon pages use their series art. |
 | The app's content file (`/app/content.json`) | Built automatically from the data files above by `src/app/content.11ty.js`. Edit the data files, not this. |
 
 Prefer editing the data files. The SmithvilleFBC app reads the same data, so a change here updates the app too (the next time someone opens it). A change like "Jesus & Joe now starts at 6:15" is one line in `wednesday.json`, and it updates the home page automatically.
@@ -52,6 +54,7 @@ Prefer editing the data files. The SmithvilleFBC app reads the same data, so a c
 
 ## At launch (when smithvillefbc.org moves here)
 
+- **Before the switch:** replace `requestForm` in `src/_data/facilities.json` with a Planning Center form. The current one is a page on the old smithvillefbc.org site, so it stops working when the address moves. `harvesterForm` is also a Subsplash form and stops when Subsplash ends (March 2027).
 - Delete `appPagesUrl` from `src/_data/site.json`. Until then, the app's links to website pages go to the Cloudflare address, because smithvillefbc.org still shows the old Subsplash site.
 
 ## Placeholders

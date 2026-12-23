@@ -140,6 +140,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .pod { margin-top: 34px; background: #fff; border-radius: var(--radius); padding: 26px; }
 .pod-tabs { display: inline-flex; background: var(--tint); border-radius: 999px; padding: 4px; gap: 4px; }
 .pod-tabs button { font: inherit; font-weight: 700; font-size: 16px; letter-spacing: .06em; text-transform: uppercase; border: 0; background: none; color: var(--ink); padding: 10px 20px; border-radius: 999px; cursor: pointer; }
+@media (max-width: 360px) { .pod-tabs button { padding: 10px 12px; font-size: 15px; letter-spacing: .03em; } }
 .pod-tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
 .pod-player { display: flex; gap: 18px; align-items: center; margin-top: 20px; padding: 16px; border-radius: 16px; background: linear-gradient(to top right, var(--navy-900), var(--navy-700) 60%, var(--blue-400)); color: #fff; }
 .pod-player[hidden] { display: none; }
@@ -291,7 +292,7 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 /* ---------- Small groups ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: 10px; }
 .filters button { font-family: var(--font); font-weight: 700; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; padding: 12px 24px; border-radius: 999px; border: 2px solid rgba(10,53,87,.25); background: #fff; color: var(--ink); cursor: pointer; }
-.filters button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+.filters button[aria-pressed="true"], .filters button[aria-selected="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
 .group-section { margin-top: 56px; }
 .group-section[hidden] { display: none; }
 .group-head { display: flex; align-items: center; gap: 16px; }

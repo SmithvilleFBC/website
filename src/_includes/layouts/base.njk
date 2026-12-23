@@ -5,7 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
 <meta name="description" content="{{ description or 'A Baptist church in downtown Smithville, Tennessee. Sunday worship at 10:00 AM in the LEC, 201 W. Church St.' }}">
-<link rel="icon" href="/favicon.png">
+{% if page.url != '/404.html' %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{# What shows when someone shares a page in a text or on Facebook. Sermon pages set shareImage to their series art. #}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ description or 'A Baptist church in downtown Smithville, Tennessee. Sunday worship at 10:00 AM in the LEC, 201 W. Church St.' }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+{% set img = shareImage or '/assets/img/share.jpg' %}<meta property="og:image" content="{% if not ('http' in img) %}{{ site.url }}{% endif %}{{ img }}">
+<meta name="twitter:card" content="summary_large_image">
+{% endif %}<link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/BlueHighway-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">

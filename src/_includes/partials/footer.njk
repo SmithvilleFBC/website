@@ -3,7 +3,7 @@
     <div>
       <a class="brand" href="/" style="flex-grow:0"><img src="/assets/img/logo-96.png" alt="" width="44" height="44"><span class="wordmark">SMITHVILLE<span>FBC</span></span></a>
       <p style="margin-top:16px"><b style="color:#fff">{% if lang == 'es' %}Adoración los domingos{% else %}Sunday worship{% endif %}</b><br>The LEC, {{ site.worship.address }}<br>{{ site.worship.cityStateZip }}<br><a class="green" href="{{ site.worship.directions }}">{% if lang == 'es' %}Cómo llegar →{% else %}Get directions →{% endif %}</a></p>
-      <p style="margin-top:14px"><b style="color:#fff">{% if lang == 'es' %}Oficina{% else %}Church office{% endif %}</b><br>{{ site.office.address }} · <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
+      <p id="contact" style="margin-top:14px"><b style="color:#fff">{% if lang == 'es' %}Oficina{% else %}Church office{% endif %}</b><br>{{ site.office.address }} · <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
     </div>
     <div>
       <h2>{% if lang == 'es' %}Domingos{% else %}Sundays{% endif %}</h2>
@@ -37,6 +37,7 @@
         <li><a href="{{ site.links.prayerGroup }}">Prayer group on Facebook</a></li>
         <li><a href="{{ site.links.instagram }}">Instagram</a></li>
         <li><a href="{{ site.links.watchPage }}">Sermons</a></li>
+        <li><a href="/app/">Get the app</a></li>
       </ul>
     </div>
   </div>

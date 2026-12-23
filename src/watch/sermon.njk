@@ -5,8 +5,10 @@ pagination:
   data: sermons.messages
   size: 1
   alias: m
+  addAllPagesToCollections: true
 permalink: "/watch/{{ m | sermonSlug }}/"
 eleventyComputed:
+  shareImage: "{% set s = sermons.series | seriesInfo(m.series or 'Standalone Sermons') %}{{ m.art or s.art }}"
   title: "{{ m.title }}{% if m.series %} · {{ m.series }}{% endif %}"
   description: "{% if m.series %}{{ m.series }}: {% endif %}{{ m.title }} {% if m.scripture %}({{ m.scripture }}), {% endif %}{% if m.speaker %}{{ m.speaker }}, {% endif %}{{ m.date | sermonDate }}. Watch or listen, with discussion questions."
 ---
