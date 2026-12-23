@@ -1,16 +1,30 @@
 {
   "requestForm": "https://smithvillefbc.org/form/48a6dc6c-e105-4190-bef2-727327a44816",
-  "harvesterForm": "https://subsplash.com/u/-N4G4HZ/forms/d/ccba25d0-ad3f-4869-9cfa-ca0fe380e005",
+  "harvesterForm": "https://smithville-fbc-381146.churchcenter.com/calendar/forms/33797",
   "officeEmail": "jgendreau@smithvillefbc.org",
   "officeHours": "weekdays, 9:00 AM–2:00 PM",
-  "calendars": [
+  "lecForm": "https://smithville-fbc-381146.churchcenter.com/calendar/forms/33802",
+  "publicEvents": ["Sunday Mornings", "Wednesday Nights", "Pickleball Nights", "Ignite Conference"],
+  "rooms": [
     {
+      "key": "lec",
       "name": "The LEC",
-      "id": "c_t0ll2j7q0o28sf91dkoq3345ks@group.calendar.google.com"
+      "form": "https://smithville-fbc-381146.churchcenter.com/calendar/forms/33802",
+      "button": "Request the LEC",
+      "note": "Open for reservations any day except Wednesdays and Sunday mornings.",
+      "closed": { "3": "The LEC can't be reserved on Wednesdays." },
+      "days": {
+        "6": "Saturdays take extra planning because that's when we set up for Sunday. Please call the office before you send a request."
+      }
     },
     {
+      "key": "harvester",
       "name": "The Harvester",
-      "id": "c_cbf97e0823a5b194ae02e6c720faef81a2dc369b184679144e7f025955ebc605@group.calendar.google.com"
+      "form": "https://smithville-fbc-381146.churchcenter.com/calendar/forms/33797",
+      "button": "Request the Harvester",
+      "note": "Open to members and non-members any day except Wednesdays. Please ask at least 2 weeks ahead.",
+      "closed": { "3": "The Harvester can't be reserved on Wednesdays." },
+      "leadDays": 14
     }
   ],
   "spaces": [

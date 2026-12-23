@@ -49,7 +49,7 @@ description: Church members can reserve space at First Baptist Church Smithville
         <p>{{ s.about }}</p>
         <div class="space-act">
           {% if s.form == 'harvester' %}<a href="#harvester">Rules &amp; prices →</a>
-          {% elif s.form == 'lec' %}<a href="{{ f.requestForm }}">Request this space →</a><br><a href="{{ site.phoneLink }}">Saturday? Call {{ site.phone }} →</a>
+          {% elif s.form == 'lec' %}<a href="#availability" data-cal="lec">See open dates →</a><br><a href="{{ f.lecForm }}">Request this space →</a><br><a href="{{ site.phoneLink }}">Saturday? Call {{ site.phone }} →</a>
           {% else %}<a href="{{ f.requestForm }}">Request this space →</a>{% endif %}
         </div>
       </article>
@@ -64,7 +64,7 @@ description: Church members can reserve space at First Baptist Church Smithville
     <div class="eyebrow">The Harvester</div>
     <div class="rule"></div>
     <h2 class="h2">Renting the Harvester</h2>
-    <p class="lead">Room for 150, open to members and non-members. Set-up is included in every rental.</p>
+    <p class="lead">Room for 150, open to members and non-members any day except Wednesdays. Set-up is included in every rental.</p>
 
     <div class="fee-grid">
       {% for g in f.harvester.fees %}
@@ -102,7 +102,7 @@ description: Church members can reserve space at First Baptist Church Smithville
     </div>
     <div class="btn-row" style="margin-top:40px">
       <a class="btn btn-blue" href="{{ f.harvesterForm }}">Request the Harvester</a>
-      <a class="btn btn-outline" href="#availability" data-cal="cal-tab-2">Check its calendar</a>
+      <a class="btn btn-outline" href="#availability" data-cal="harvester">Check its calendar</a>
     </div>
   </div>
 </section>
@@ -115,21 +115,26 @@ description: Church members can reserve space at First Baptist Church Smithville
         <div class="rule"></div>
         <h2 class="h2">Check the calendar</h2>
       </div>
-      <div class="filters cal-tabs" role="tablist" aria-label="Choose a calendar">
-        {% for c in f.calendars %}
-        <button type="button" role="tab" id="cal-tab-{{ loop.index }}" aria-controls="cal-{{ loop.index }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ c.name }}</button>
+      <div class="filters cal-tabs" role="group" aria-label="Choose a building">
+        {% for r in f.rooms %}
+        <button type="button" data-room="{{ r.key }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ r.name }}</button>
         {% endfor %}
       </div>
     </div>
-    <div class="cal-box">
-      {% for c in f.calendars %}
-      <div class="cal-panel" id="cal-{{ loop.index }}" role="tabpanel" aria-labelledby="cal-tab-{{ loop.index }}"{% if not loop.first %} hidden{% endif %}>
-        <iframe title="{{ c.name }} reservation calendar" loading="lazy"
-          data-month="https://calendar.google.com/calendar/embed?src={{ c.id | urlencode }}&ctz=America%2FChicago&wkst=1&bgcolor=%23ffffff&showTitle=0&showPrint=0&showCalendars=0&showTz=0&mode=MONTH"
-          data-agenda="https://calendar.google.com/calendar/embed?src={{ c.id | urlencode }}&ctz=America%2FChicago&wkst=1&bgcolor=%23ffffff&showTitle=0&showPrint=0&showCalendars=0&showTz=0&mode=AGENDA"
-          src="https://calendar.google.com/calendar/embed?src={{ c.id | urlencode }}&ctz=America%2FChicago&wkst=1&bgcolor=%23ffffff&showTitle=0&showPrint=0&showCalendars=0&showTz=0&mode=MONTH"></iframe>
+    <p class="rcal-msg" id="cal-msg" role="status">Loading the calendar…</p>
+    <noscript><p class="rcal-msg">To check a date, call the church office at <a href="{{ site.phoneLink }}">{{ site.phone }}</a>.</p></noscript>
+    <div class="rcal" id="cal" hidden>
+      <div class="rcal-month">
+        <div class="rcal-head">
+          <button type="button" class="rcal-nav" id="cal-prev" aria-label="Previous month"><span aria-hidden="true">‹</span></button>
+          <h3 id="cal-title" aria-live="polite"></h3>
+          <button type="button" class="rcal-nav" id="cal-next" aria-label="Next month"><span aria-hidden="true">›</span></button>
+        </div>
+        <div class="rcal-dow" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        <div class="rcal-grid" id="cal-grid"></div>
+        <p class="rcal-key"><span><i class="k-open"></i>Open</span><span><i class="k-booked"></i>Booked</span><span class="k-note">Each bar runs from 7 AM to 10 PM.</span></p>
       </div>
-      {% endfor %}
+      <div class="rcal-day" id="cal-day" aria-live="polite"></div>
     </div>
     <p class="muted" style="margin-top:18px;font-size:17px">The Café, Activities Building and Chapel aren't on a public calendar yet. Send your request and we'll check the date for you.</p>
   </div>
@@ -162,8 +167,9 @@ description: Church members can reserve space at First Baptist Church Smithville
         <p>Tell us the date, time, space and how many people you're expecting. We'll get back to you within one business day. For the Harvester, send your request at least 2 weeks ahead.</p>
       </div>
       <div class="reserve-acts">
-        <a class="btn btn-green" href="{{ f.requestForm }}">Request a space</a>
-        <a class="btn btn-outline-light" href="{{ f.harvesterForm }}">Request the Harvester</a>
+        <a class="btn btn-green" href="{{ f.lecForm }}">Request the LEC</a>
+        <a class="btn btn-green" href="{{ f.harvesterForm }}">Request the Harvester</a>
+        <p><a href="{{ f.requestForm }}">Request the Café, Activities Building or Chapel</a></p>
         <p>LEC on a Saturday? Call <a href="{{ site.phoneLink }}">{{ site.phone }}</a></p>
       </div>
     </div>
@@ -171,24 +177,135 @@ description: Church members can reserve space at First Baptist Church Smithville
   </div>
 </section>
 
+<script type="application/json" id="cal-data">{"rooms":{{ f.rooms | dump | safe }}}</script>
 <script>
-  // Calendar tabs, and the agenda view on phones (the month grid is too small there)
+  // Availability calendar for the LEC and the Harvester. Booked times come from
+  // Planning Center through /rooms.json (see worker/). Times are church time (Central).
   (function () {
-    var tabs = document.querySelectorAll('.cal-tabs [role="tab"]');
-    tabs.forEach(function (t) {
-      t.addEventListener('click', function () {
-        tabs.forEach(function (o) {
-          var on = o === t;
-          o.setAttribute('aria-selected', on ? 'true' : 'false');
-          document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
-        });
-      });
-    });
-    document.querySelectorAll('[data-cal]').forEach(function (a) {
-      a.addEventListener('click', function () { var t = document.getElementById(a.getAttribute('data-cal')); if (t) t.click(); });
-    });
-    if (window.matchMedia('(max-width: 640px)').matches) {
-      document.querySelectorAll('.cal-panel iframe').forEach(function (f) { f.src = f.getAttribute('data-agenda'); });
+    var data = JSON.parse(document.getElementById('cal-data').textContent), bookings = null;
+    var box = document.getElementById('cal'), msg = document.getElementById('cal-msg');
+    var grid = document.getElementById('cal-grid'), panel = document.getElementById('cal-day'), title = document.getElementById('cal-title');
+    var prev = document.getElementById('cal-prev'), next = document.getElementById('cal-next');
+    var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    var FROM = 7 * 60, TO = 22 * 60; // what each bar covers
+    var pad = function (n) { return String(n).padStart(2, '0'); };
+    var key = function (d) { return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate()); };
+    var date = function (k) { var p = k.split('-'); return new Date(Date.UTC(+p[0], p[1] - 1, +p[2])); };
+    var add = function (k, n) { var d = date(k); d.setUTCDate(d.getUTCDate() + n); return key(d); };
+    var long = function (k) { var d = date(k); return DAYS[d.getUTCDay()] + ', ' + MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
+    var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date());
+    var mins = function (t) { var p = t.split(':'); return p[0] * 60 + +p[1]; };
+    var clock = function (m) { var h = Math.floor(m / 60) % 24; return ((h + 11) % 12 + 1) + ':' + pad(m % 60); };
+    var half = function (m) { return m % 1440 < 720 ? 'AM' : 'PM'; };
+    var span = function (b) {
+      if (b.all) return 'All day';
+      return clock(b.a) + (half(b.a) === half(b.z) ? '' : ' ' + half(b.a)) + '–' + clock(b.z) + ' ' + half(b.z);
+    };
+    var short = function (b) { return span(b).replace(/:00/g, ''); }; // "6–8 PM", to fit in a day
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+
+    var room = data.rooms[0], picked = null;
+    var first = today.slice(0, 7), last = add(first + '-01', 366).slice(0, 7);
+    // Near the end of a month, open on the next one
+    var month = add(today, 10).slice(0, 7);
+
+    function booked(k) {
+      return (bookings[room.key] || []).filter(function (b) { return b.start.slice(0, 10) <= k && b.end.slice(0, 10) >= k; }).map(function (b) {
+        var a = b.start.slice(0, 10) < k ? 0 : mins(b.start.slice(11)), z = b.end.slice(0, 10) > k ? 1440 : mins(b.end.slice(11));
+        return { a: a, z: z, all: a <= FROM && z >= TO, name: b.name || 'Reserved' };
+      }).filter(function (b) { return b.z > b.a; }).sort(function (x, y) { return x.a - y.a; });
     }
+    var closed = function (k) { return (room.closed || {})[date(k).getUTCDay()]; };
+    var soon = function (k) { return room.leadDays && k < add(today, room.leadDays); };
+
+    function bar(k) {
+      var b = el('span', 'rbar'); b.setAttribute('aria-hidden', 'true');
+      (closed(k) ? [{ a: FROM, z: TO }] : booked(k)).forEach(function (x) {
+        var a = Math.max(x.a, FROM), z = Math.min(x.z, TO), i = el('i');
+        if (z <= a) return;
+        i.style.left = (a - FROM) / (TO - FROM) * 100 + '%'; i.style.width = (z - a) / (TO - FROM) * 100 + '%';
+        b.appendChild(i);
+      });
+      return b;
+    }
+
+    function drawMonth() {
+      var y = +month.slice(0, 4), m = +month.slice(5) - 1;
+      title.textContent = MONTHS[m] + ' ' + y;
+      prev.disabled = month <= first; next.disabled = month >= last;
+      grid.textContent = '';
+      var lead = new Date(Date.UTC(y, m, 1)).getUTCDay(), n = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+      for (var i = 0; i < lead; i++) grid.appendChild(el('span', 'rcell-blank'));
+      for (var d = 1; d <= n; d++) (function (k) {
+        var c = el('button', 'rcell'), list = booked(k), shut = closed(k);
+        c.type = 'button'; c.dataset.k = k; if (k >= today && soon(k)) c.classList.add('rsoon');
+        c.appendChild(el('span', 'rnum', String(+k.slice(8))));
+        if (k < today) { c.disabled = true; c.setAttribute('aria-label', long(k) + ', past'); grid.appendChild(c); return; }
+        c.appendChild(bar(k));
+        var t = el('span', 'rtimes'); t.setAttribute('aria-hidden', 'true');
+        if (shut) t.appendChild(el('span', '', 'Closed'));
+        else list.slice(0, 2).forEach(function (b) { t.appendChild(el('span', '', short(b))); });
+        c.appendChild(t);
+        c.setAttribute('aria-label', long(k) + '. ' + (shut || (list.length ? 'Booked ' + list.map(span).join(' and ') : 'Open')));
+        c.setAttribute('aria-pressed', k === picked ? 'true' : 'false');
+        c.addEventListener('click', function () { picked = k; mark(); drawDay(); if (matchMedia('(max-width: 900px)').matches) panel.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+        grid.appendChild(c);
+      })(month + '-' + pad(d));
+    }
+    function mark() { grid.querySelectorAll('.rcell:not(:disabled)').forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.k === picked ? 'true' : 'false'); }); }
+
+    function drawDay() {
+      panel.textContent = '';
+      panel.appendChild(el('div', 'rday-room', room.name));
+      var ask = true, note = function (t) { panel.appendChild(el('p', 'rday-note', t)); };
+      if (!picked) {
+        panel.appendChild(el('h3', '', 'Pick a date'));
+        panel.appendChild(el('p', '', 'Choose any day to see what\'s booked and what\'s open.'));
+        note(room.note);
+      } else {
+        var list = booked(picked), shut = closed(picked), full = list.some(function (b) { return b.all; });
+        panel.appendChild(el('h3', '', long(picked)));
+        if (shut) { panel.appendChild(el('p', '', shut)); ask = false; }
+        else {
+          var big = bar(picked); big.classList.add('rbar-big'); panel.appendChild(big);
+          var h = el('div', 'rhours'); h.setAttribute('aria-hidden', 'true');
+          [['7 AM', 0], ['Noon', 33.33], ['5 PM', 66.67], ['10 PM', 100]].forEach(function (x) { var s = el('span', '', x[0]); s.style.left = x[1] + '%'; h.appendChild(s); });
+          panel.appendChild(h);
+          if (list.length) {
+            var ul = el('ul', 'rlist');
+            list.forEach(function (b) { var li = el('li'); li.appendChild(el('b', '', span(b))); li.appendChild(el('span', '', b.name)); ul.appendChild(li); });
+            panel.appendChild(ul);
+          }
+          if (full) ask = false;
+          else panel.appendChild(el('p', 'rday-open', list.length ? 'The rest of the day is open.' : 'Nothing is booked. The whole day is open.'));
+          if (!full && soon(picked)) { note('This date is less than 2 weeks away. The first date you can request is ' + long(add(today, room.leadDays)) + '.'); ask = false; }
+          else if (!full && (room.days || {})[date(picked).getUTCDay()]) note(room.days[date(picked).getUTCDay()]);
+        }
+      }
+      if (ask) {
+        var a = el('a', 'btn btn-blue', room.button); a.href = room.form; panel.appendChild(a);
+        if (picked) panel.appendChild(el('p', 'rday-fine', 'Your date is set once we confirm it.'));
+      }
+    }
+
+    function show(k) {
+      room = data.rooms.filter(function (r) { return r.key === k; })[0] || room;
+      document.querySelectorAll('.cal-tabs [data-room]').forEach(function (t) { t.setAttribute('aria-pressed', t.dataset.room === room.key ? 'true' : 'false'); });
+      if (bookings) { drawMonth(); drawDay(); }
+    }
+    function step(n) { var d = date(month + '-01'); d.setUTCMonth(d.getUTCMonth() + n); month = key(d).slice(0, 7); picked = null; drawMonth(); drawDay(); }
+    prev.addEventListener('click', function () { step(-1); });
+    next.addEventListener('click', function () { step(1); });
+    document.querySelectorAll('.cal-tabs [data-room]').forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.room); }); });
+    document.querySelectorAll('[data-cal]').forEach(function (a) { a.addEventListener('click', function () { show(a.dataset.cal); }); });
+    // If the booked times can't load, show no calendar at all, so a taken date never looks open
+    fetch('/rooms.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+      if (!data.rooms.every(function (r) { return Array.isArray(d.bookings[r.key]); })) throw new Error('missing building');
+      bookings = d.bookings; msg.hidden = true; box.hidden = false; show(room.key);
+    }).catch(function () {
+      msg.textContent = 'The calendar isn\'t loading right now. To check a date, call the church office at ';
+      var a = el('a', '', '{{ site.phone }}'); a.href = '{{ site.phoneLink }}'; msg.appendChild(a); msg.appendChild(document.createTextNode('.'));
+    });
   })();
 </script>

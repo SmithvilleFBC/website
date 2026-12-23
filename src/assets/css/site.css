@@ -630,16 +630,70 @@ a.card:hover { color: var(--ink); box-shadow: 0 10px 30px rgba(8,44,73,.12); }
 .fact { display: inline-block; font-weight: 700; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; background: var(--tint-2); color: var(--ink); }
 .fact-green { background: var(--green); }
 .space-act { margin-top: auto; padding-top: 16px; font-weight: 700; font-size: 16px; letter-spacing: .08em; text-transform: uppercase; }
-.cal-box { margin-top: 32px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-.cal-panel iframe { display: block; width: 100%; height: 620px; border: 0; }
-.cal-panel[hidden] { display: none; }
+/* Availability calendar. Each day has a bar (7 AM to 10 PM): green is open, ink is booked. */
+.rcal-msg { margin-top: 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+.rcal[hidden], .rcal-msg[hidden] { display: none; }
+.rcal { margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) 360px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.rcal-month { padding: 28px; }
+.rcal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rcal-head h3 { font-size: 28px; text-align: center; }
+.rcal-nav { width: 46px; height: 46px; flex: none; border-radius: 50%; border: 2px solid rgba(10,53,87,.25); background: #fff; color: var(--ink); font: 700 28px/1 var(--font); padding: 0 0 4px; cursor: pointer; }
+.rcal-nav:hover { border-color: var(--blue); color: var(--blue); }
+.rcal-nav:disabled { opacity: .35; cursor: default; border-color: rgba(10,53,87,.25); color: var(--ink); }
+.rcal-dow, .rcal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.rcal-dow { margin: 22px 0 8px; font-weight: 700; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+.rcal-dow span { padding-left: 10px; }
+.rcell { display: flex; flex-direction: column; align-items: stretch; min-width: 0; min-height: 92px; padding: 8px; border: 2px solid transparent; border-radius: 12px; background: var(--tint); color: var(--ink); font: 400 14px/1.3 var(--font); text-align: left; cursor: pointer; }
+.rcell:hover { border-color: var(--blue); }
+.rcell[aria-pressed="true"] { border-color: var(--blue); background: #fff; box-shadow: 0 0 0 1px var(--blue); }
+.rcell:disabled { background: none; color: var(--ink-soft); opacity: .6; cursor: default; border-color: transparent; }
+.rnum { font-weight: 700; font-size: 20px; line-height: 1.1; }
+.rtimes { margin-top: 6px; }
+.rtimes span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rbar { position: relative; display: block; flex: none; height: 9px; margin-top: 7px; border-radius: 5px; background: var(--green); overflow: hidden; }
+.rbar i { position: absolute; top: 0; bottom: 0; background: var(--ink); }
+.rsoon .rnum { color: var(--ink-soft); font-weight: 400; } .rsoon .rbar { opacity: .4; }
+.rcal-key { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 18px; font-size: 16px; }
+.rcal-key span { display: inline-flex; align-items: center; gap: 8px; }
+.rcal-key i { width: 26px; height: 9px; border-radius: 5px; background: var(--green); }
+.rcal-key .k-booked { background: var(--ink); }
+.k-note { color: var(--ink-soft); }
+.rcal-day { padding: 32px 28px; border-left: 1px solid var(--line); }
+.rday-room { font-weight: 700; font-size: 15px; letter-spacing: .15em; text-transform: uppercase; color: var(--blue); }
+.rcal-day h3 { font-size: 30px; margin: 8px 0 0; }
+.rcal-day p { margin-top: 16px; font-size: 18px; }
+.rbar-big { height: 20px; margin-top: 24px; border-radius: 10px; }
+.rhours { position: relative; height: 24px; margin-top: 4px; font-size: 14px; color: var(--ink-soft); }
+.rhours span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
+.rhours span:first-child { transform: none; }
+.rhours span:last-child { transform: translateX(-100%); }
+.rlist { list-style: none; margin: 14px 0 0; padding: 0; }
+.rlist li { padding: 12px 0; border-top: 1px solid var(--line); }
+.rlist li:last-child { border-bottom: 1px solid var(--line); }
+.rlist b { display: block; font-size: 20px; }
+.rlist span { color: var(--ink-soft); font-size: 17px; }
+.rcal-day .rday-open { font-weight: 700; }
+.rcal-day .rday-note { background: var(--tint); border-radius: 12px; padding: 14px 16px; font-size: 17px; }
+.rcal-day .btn { width: 100%; margin-top: 24px; }
+.rcal-day .rday-fine { font-size: 16px; color: var(--ink-soft); text-align: center; margin-top: 10px; }
+@media (max-width: 900px) { .rcal { grid-template-columns: minmax(0, 1fr); } .rcal-day { border-left: 0; border-top: 1px solid var(--line); scroll-margin-bottom: 90px; } }
+@media (max-width: 640px) {
+  .rcal-month { padding: 18px 12px; }
+  .rcal-dow, .rcal-grid { gap: 4px; }
+  .rcal-dow { font-size: 13px; letter-spacing: .02em; }
+  .rcal-dow span { padding: 0; text-align: center; }
+  .rcell { min-height: 56px; padding: 7px 5px; align-items: center; justify-content: flex-start; }
+  .rcell .rbar { width: 100%; height: 8px; }
+  .rtimes { display: none; }
+  .rcal-day { padding: 24px 20px; }
+}
 .reserve { display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between; }
 .reserve > div:first-child { flex: 1 1 420px; min-width: 0; }
 .reserve p { margin-top: 12px; color: var(--text-on-dark); max-width: 560px; }
 .reserve-acts { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
 .reserve-acts p { margin-top: 4px; font-size: 17px; text-align: center; }
 .reserve-acts a:not(.btn) { color: #fff; text-decoration: underline; }
-@media (max-width: 640px) { .cal-panel iframe { height: 520px; } .callout.reserve { padding: 30px; } .reserve-acts { width: 100%; } }
+@media (max-width: 640px) { .callout.reserve { padding: 30px; } .reserve-acts { width: 100%; } }
 .fee-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 36px; }
 .fee-card { background: var(--tint); border-radius: var(--radius); padding: 26px; }
 .fee-card h3 { font-size: 26px; }
