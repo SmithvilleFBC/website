@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Pickleball Nights",
+    "when": "Tuesdays and Thursdays, 6:00 PM",
+    "where": "The LEC",
+    "about": "Come play with us.",
+    "app": { "day": "TU/TH", "time": "6:00" }
+  },
+  {
+    "title": "FBC Café",
+    "when": "Sundays, 8:30–9:55 AM · Wednesdays, 5:30–6:15 PM",
+    "where": "The Harvester",
+    "about": "Coffee, Lotus Energy drinks and Smithville Donuts. Every purchase supports our student ministry.",
+    "url": "https://fbc-cafe.square.site/",
+    "label": "Order ahead"
+  }
+]
