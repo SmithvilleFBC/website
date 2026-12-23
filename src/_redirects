@@ -13,8 +13,9 @@
 /campus-map         /campus-map/             301
 /rightnow           /resources/#rightnow     301
 /resources          /resources/              301
-/watch              https://sites.resi.io/smithvillefbc   302
-/sermons            https://sites.resi.io/smithvillefbc   302
+/sermons            /watch/                  301
+/media              /watch/                  301
+/contact            /#contact                301
 /faithkids          /kids/                   301
 /kids               /kids/                   301
 /fbcstudents        /students/               301
@@ -26,3 +27,13 @@
 /men                    /men/                    301
 /women                  /women/                  301
 /missions               /missions/               301
+
+# Old pages that are now Church Center forms and giving. These repeat the links in
+# src/_data/site.json, so if one changes there, change it here too.
+/give               https://smithville-fbc-381146.churchcenter.com/giving                 302
+/connect            https://smithville-fbc-381146.churchcenter.com/people/forms/1384492   302
+/connect-card-new   https://smithville-fbc-381146.churchcenter.com/people/forms/1384492   302
+/prayer-request     https://smithville-fbc-381146.churchcenter.com/people/forms/1384517   302
+
+# Old sermon and series pages (rules with a * go last)
+/media/*            /watch/                  301

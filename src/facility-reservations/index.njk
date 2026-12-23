@@ -117,7 +117,7 @@ description: Church members can reserve space at First Baptist Church Smithville
       </div>
       <div class="filters cal-tabs" role="tablist" aria-label="Choose a calendar">
         {% for c in f.calendars %}
-        <button type="button" role="tab" id="cal-tab-{{ loop.index }}" aria-controls="cal-{{ loop.index }}" aria-selected="{{ 'true' if loop.first else 'false' }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ c.name }}</button>
+        <button type="button" role="tab" id="cal-tab-{{ loop.index }}" aria-controls="cal-{{ loop.index }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ c.name }}</button>
         {% endfor %}
       </div>
     </div>
@@ -180,7 +180,6 @@ description: Church members can reserve space at First Baptist Church Smithville
         tabs.forEach(function (o) {
           var on = o === t;
           o.setAttribute('aria-selected', on ? 'true' : 'false');
-          o.setAttribute('aria-pressed', on ? 'true' : 'false');
           document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
         });
       });

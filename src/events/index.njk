@@ -31,7 +31,7 @@ description: Upcoming events, mission trips and community days at First Baptist 
           {% if e.category %}<div class="eyebrow" style="font-size:14px">{{ e.category }}</div>{% endif %}
           <h3>{{ e.title }}</h3>
           <p class="event-when">{{ e | eventWhen }}{% if e.location %} · {{ e.location }}{% endif %}</p>
-          {% if e.description %}<p>{{ e.description }}</p>{% elif e.summary %}<p>{{ e.summary }}</p>{% endif %}
+          {% if e.description %}<p>{{ e.description }}</p>{% elif e.about %}<p>{{ e.about }}</p>{% if "trip" in (e.summary | lower) %}<p class="muted">{{ e.summary }}</p>{% endif %}{% elif e.summary %}<p>{{ e.summary }}</p>{% endif %}
           {% if e.schedule %}<dl class="event-schedule">{% for s in e.schedule %}<dt>{{ s[0] }}</dt><dd>{{ s[1] }}</dd>{% endfor %}</dl>{% endif %}
           {% if e.registerUrl %}<div class="btn-row" style="margin-top:18px"><a class="btn btn-blue" href="{{ e.registerUrl }}">{{ e.registerLabel or "Register" }}</a></div>{% endif %}
         </div>
