@@ -56,20 +56,40 @@ export function readFeed(text, now = new Date()) {
 // The feed links are Cloudflare secrets, because this code is public.
 const FEEDS = { lec: "LEC_FEED", harvester: "HARVESTER_FEED" };
 
+// A reason that's safe to show in /rooms.json. It names the secret, never what's in it.
+class Problem extends Error {}
+
+async function bookingsFrom(env, secret) {
+  // Forgives a link pasted with quotes around it, or still starting with webcal:
+  const url = String(env[secret] || "").trim().replace(/^["']|["']$/g, "").replace(/^webcal:/i, "https:");
+  if (!url) throw new Problem(`${secret} is not set`);
+  if (!/^https?:\/\/\S+$/.test(url)) throw new Problem(`${secret} is not a link`);
+  let res, text;
+  try {
+    res = await fetch(url, { cf: { cacheEverything: true, cacheTtl: 300 }, signal: AbortSignal.timeout(10000) });
+    text = await res.text();
+  } catch {
+    throw new Problem(`${secret} could not be reached`);
+  }
+  if (!res.ok) throw new Problem(`${secret} answered ${res.status}`);
+  try {
+    return readFeed(text);
+  } catch (e) {
+    throw new Problem(`${secret}: ${e.message}`);
+  }
+}
+
 export async function rooms(env) {
   const headers = { "content-type": "application/json; charset=utf-8", "x-robots-tag": "noindex" };
   try {
     const bookings = {};
     await Promise.all(Object.entries(FEEDS).map(async ([room, secret]) => {
-      const url = String(env[secret] || "").trim().replace(/^webcal:/i, "https:");
-      if (!url) throw new Error(`${secret} is not set`);
-      const res = await fetch(url, { cf: { cacheEverything: true, cacheTtl: 300 }, signal: AbortSignal.timeout(10000) });
-      if (!res.ok) throw new Error(`${secret} answered ${res.status}`);
-      bookings[room] = readFeed(await res.text());
+      bookings[room] = await bookingsFrom(env, secret);
     }));
     return new Response(JSON.stringify({ bookings }), { headers: { ...headers, "cache-control": "public, max-age=60" } });
   } catch (e) {
-    console.error("Room calendar:", e.message);
-    return new Response('{"error":"unavailable"}', { status: 503, headers: { ...headers, "cache-control": "no-store" } });
+    const reason = e instanceof Problem ? e.message : "unknown";
+    console.error("Room calendar:", reason);
+    return new Response(JSON.stringify({ error: "unavailable", reason }), { status: 503, headers: { ...headers, "cache-control": "no-store" } });
   }
 }
