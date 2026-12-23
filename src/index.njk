@@ -50,7 +50,7 @@ section: home
       <div style="flex:1 1 340px">
         <div class="eyebrow">Current series</div>
         <h3 style="font-size:46px;margin-top:10px">{{ site.currentSeries.name }}</h3>
-        <p class="lead"><span class="placeholder">{{ site.currentSeries.blurb }}</span></p>
+        {% if site.currentSeries.blurb and not ('[' in site.currentSeries.blurb) %}<p class="lead">{{ site.currentSeries.blurb }}</p>{% endif %}
         <div class="btn-row" style="margin-top:24px">
           <a class="btn btn-blue" href="{{ site.currentSeries.url }}">Watch the series</a>
           <a class="btn btn-outline" href="{{ site.links.watchPage }}#listen">Listen</a>
@@ -78,7 +78,7 @@ section: home
       <a class="card card-top" href="/small-groups/"><h3>Small Groups</h3><p>18 groups for every age, Sundays at 9:00. Find your group →</p></a>
       <div class="card card-top"><h3>Men &amp; Women</h3><p>Studies, gatherings and D-Groups.<br><a href="/men/"><b>Men →</b></a> &nbsp; <a href="/women/"><b>Women →</b></a></p></div>
       <a class="card card-top blue" href="/missions/"><h3>Missions</h3><p>Make the name of Jesus great among all nations. See upcoming trips →</p></a>
-      <a class="card card-top blue" href="/espanol/"><h3 lang="es">Español</h3><p>Our Spanish ministry. <span class="placeholder">[Meeting time]</span></p></a>
+      <a class="card card-top blue" href="/espanol/"><h3 lang="es">Español</h3><p>Bible study in Spanish on Sundays at 9:00, and live Spanish translation of worship at 10:00.</p></a>
       <a class="card card-top blue" href="/preschool/"><h3>Preschool</h3><p>A day school for ages 18 months to 5 years, Mondays and Wednesdays.</p></a>
       <a class="card card-top blue" href="{{ site.links.cafe }}"><h3>FBC Café</h3><p>Supporting student ministry. Order ahead →</p></a>
     </div>
@@ -118,7 +118,7 @@ section: home
     </div>
     <div class="staff staff-3" style="margin-top:0">
       {% for p in staff %}
-      <div><div class="photo">{% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}">{% else %}[Photo]{% endif %}</div><div class="name">{{ p.name }}</div><div class="role">{{ p.role }}</div></div>
+      <div><div class="photo">{% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}">{% else %}<span class="photo-initials" aria-hidden="true">{% for w in p.name.split(" ") %}{{ w | first }}{% endfor %}</span>{% endif %}</div><div class="name">{{ p.name }}</div><div class="role">{{ p.role }}</div></div>
       {% endfor %}
     </div>
   </div>
