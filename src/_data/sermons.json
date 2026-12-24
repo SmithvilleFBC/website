@@ -1666,7 +1666,6 @@
     {
       "title": "Lottie Moon Sunday",
       "date": "2025-12-14",
-      "speaker": "Dr. Chad Ramsey",
       "videoId": "15854316-f5b0-11f1-87c3-733d415ba2ce",
       "art": "/assets/img/sermons/lottie-moon.jpg",
       "artAlt": "International Mission Board logo.",
@@ -1726,7 +1725,7 @@
     {
       "title": "Gideon Sunday",
       "date": "2025-11-30",
-      "speaker": "Dr. Chad Ramsey",
+      "speaker": "Luke Judkins",
       "videoId": "bfd8b33f-f5bd-11f1-853d-15c2c248da22",
       "art": "/assets/img/sermons/gideon-sunday.jpg",
       "artAlt": "The Gideons International logo.",
@@ -1990,7 +1989,7 @@
       ]
     },
     {
-      "title": "Thyatira",
+      "title": "Sardis",
       "series": "Love My Church",
       "date": "2025-09-21",
       "scripture": "Revelation 3:1-6",
@@ -2020,7 +2019,6 @@
     },
     {
       "title": "Thyatira",
-      "slug": "love-my-church-thyatira-2025-09-14",
       "series": "Love My Church",
       "date": "2025-09-14",
       "scripture": "Revelation 2:18-29",
